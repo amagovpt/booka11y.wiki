@@ -14,7 +14,8 @@ Em Mac a tecla ALT é a tecla OPTION
 ## NVDA - ligar/desligar
 
 <table>
-<tbody><tr>
+<tbody>
+<tr>
 <th>Nome</th>
 <th>Comando de Teclado Desktop</th>
 <th>Comando de Teclado Laptop</th>
