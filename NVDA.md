@@ -67,6 +67,8 @@ Para ler uma tabela de dados use as seguintes teclas de atalho do NVDA.
 
 ## Modo Foco, modo navegação
 
+Por norma, trabalhará com aplicações que usam comandos que movem o [foco](https://www.nvaccess.org/files/nvda/releases/stable/documentation/pt_PT/userGuide.html#SystemFocus) e o [cursor](https://www.nvaccess.org/files/nvda/releases/stable/documentation/pt_PT/userGuide.html#SystemCaret). Contudo, poderá querer explorar algumas vezes a aplicação actual ou o sistema operativo, sem mover o foco ou o cursor. Também poderá querer trabalhar com [objectos](https://www.nvaccess.org/files/nvda/releases/stable/documentation/pt_PT/userGuide.html#Objects) que não podem ser acedidos normalmente através do teclado.
+
 | Tecla | Ação |
 |:-----:|:-----|
 | NVDA+Espaço | Alterna entre Navegação / Foco |
