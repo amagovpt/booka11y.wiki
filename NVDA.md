@@ -44,13 +44,14 @@ A marcação correta da semântica dos conteúdos de uma página Web é fundamen
 | B | Botão |
 | R | Botão de rádio |
 | X | Caixa de verificação (chackbox) |
-| C | Caixa de lista (listbox, combobox)
+| C | Caixa de lista (listbox, combobox) |
+| NVDA+F7 | Lista de elementos: links, Cabeçalhos, Elementos de formulário, Botões, Secções (inclui Landmarks) |
 
 ## Modo Foco, modo navegação
 
 | Tecla | Ação |
 |:-----:|:-----|
-| INSERT+Escape | Alterna entre Navegação / Foco |
+| INSERT+Espaço | Alterna entre Navegação / Foco |
 
 ## Pesquisa com NVDA
 
