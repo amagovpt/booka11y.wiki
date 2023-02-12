@@ -5,7 +5,11 @@
 
 INSERT | Tecla modificadora. 
 
+## Tecla modificadora em Mac
+
 Em portáteis Mac o INSERT faz-se com as teclas fn+Enter. Será a tecla "0" da parte numérica, caso se use um teclado externo com bloco numérico.
+
+Em Mac a tecla ALT é a tecla OPTION
 
 ## NVDA - ligar/desligar
 
