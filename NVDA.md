@@ -15,9 +15,10 @@ ALT é a tecla OPTION em Mac
 
 | Teclas   | ação           |
 |:----------:|:---------------|
-| INSERT+q seguido de Enter  | sair NVDA  |
+| NVDA+q seguido de Enter  | sair NVDA  |
 | CTRL+ALT+n ou CTRL+OPTION+n | (re)iniciar NVDA |
-| INSERT+1 | Ajuda comandos NVDA |
+| NVDA+1 | Ajuda comandos NVDA |
+| NVDA+F2 | Passar a próxima tecla diretamente para a aplicação |
 
 ## Auditoria de elementos HTML com NVDA
 
@@ -51,12 +52,12 @@ A marcação correta da semântica dos conteúdos de uma página Web é fundamen
 
 | Tecla | Ação |
 |:-----:|:-----|
-| INSERT+Espaço | Alterna entre Navegação / Foco |
+| NVDA+Espaço | Alterna entre Navegação / Foco |
 
 ## Pesquisa com NVDA
 
 | Tecla | Ação |
 |:-----:|:-----|
-| INSERT+CTRL+F | Pesquisar |
-| INSERT+F3 | Localizar seguinte |
-| INSERT+SHIFT+F3 | Localizar anterior |
+| NVDA+CTRL+F | Pesquisar |
+| NVDA+F3 | Localizar seguinte |
+| NVDA+SHIFT+F3 | Localizar anterior |
