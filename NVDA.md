@@ -22,11 +22,11 @@ ALT é a tecla OPTION em Mac
 
 ## Auditoria de elementos HTML com NVDA
 
-No modo de navegação é possível saltar entre os elementos semânticos HTML usando apenas uma tecla. Utilize estas teclas para inspecionar a estrutura semântica dos seus conteúdos. Por exemplo, identificou a semântica das várias regiões da sua página HTML? Verifique se as regiões do cabeçalho (header), do corpo principal da página (main), do rodapé (footer), dos menus de navegação (nav), da pesquisa (search), estão corretamente identificados. 
+No modo de navegação é possível saltar entre os elementos semânticos HTML usando apenas uma tecla. Utilize estas teclas para inspecionar a estrutura semântica dos seus conteúdos. Por exemplo, identificou a semântica das várias regiões da sua página HTML? Verifique se as regiões do cabeçalho da página (header), do corpo principal da página (main), do rodapé da página (footer), dos menus de navegação (nav), da pesquisa (search), estão corretamente identificadas.
 
 Aproveite e verifique se aquilo que visualmente parece um botão tem semântica de botão e se aquilo que parece visualmente um link tem semântica de link.
 
-A marcação correta da semântica dos conteúdos de uma página Web é fundamental para quem utiliza tecnologias de apoio. A diversidade de elementos e o seu aspeto visual diversificado facilita a visão a dar saltos na leitura de uma página Web. A diversidade semântica e a sua correta marcação proporcionam o mesmo a quem utiliza tecnologias de apoio, mesmo aqueles que não usam a visão para ler uma página. É através dela que uma pessoa cega pode solicitar à sua tecnologia de apoio (leitores de ecrã) coisas como "Lê os cabeçalhos desta página!", ou "Encontra-me o motor de pesquisa!", ou "Vai para o próximo menu de navegação!".  
+A marcação correta da semântica dos conteúdos de uma página Web é fundamental para quem utiliza tecnologias de apoio. A diversidade de elementos e o seu aspeto visual diversificado facilita os utilizadores que usam a visão para ler o ecrã a dar saltos na leitura de uma página Web. A diversidade semântica e a sua correta marcação proporcionam o mesmo a quem utiliza tecnologias de apoio, mesmo àqueles utilizadores que não usam a visão para ler uma página. É através dela - da semântica dos elementos - que uma pessoa cega pode solicitar à sua tecnologia de apoio (leitores de ecrã) coisas como "Lê os cabeçalhos desta página!", ou "Encontra-me o motor de pesquisa!", ou "Vai para o próximo menu de navegação!". 
 
 
 
