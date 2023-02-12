@@ -1,3 +1,9 @@
+<style type="css">
+table {
+ border:2px;
+}
+</style>
+
 ## Manual de Utilizador do NVDA
 - [Manual de Utilizador do NVDA](https://www.nvaccess.org/files/nvda/releases/stable/documentation/pt_PT/userGuide.html).
 
@@ -13,7 +19,7 @@ Em Mac a tecla ALT é a tecla OPTION
 
 ## NVDA - ligar/desligar
 
-<table border="1" cellpadding="4">
+<table cellpadding="4">
 <tbody><tr>
 <th>Nome</th>
 <th>Comando de Teclado Desktop</th>
