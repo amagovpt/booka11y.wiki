@@ -48,6 +48,24 @@ A marcação correta da semântica dos conteúdos de uma página Web é fundamen
 | C | Caixa de lista (listbox, combobox) |
 | NVDA+F7 | Lista de elementos: links, Cabeçalhos, Elementos de formulário, Botões, Secções (inclui Landmarks) |
 
+## Leitura de Tabelas de Dados
+
+Para ler uma tabela de dados use as seguintes teclas de atalho do NVDA.
+
+| Tecla | Ação |
+|:-----:|:-----|
+| Move cursor do sistema para a coluna anterior | CTRL+ALT+Seta Esquerda |
+| Move cursor do sistema para a coluna seguinte | CTRL+ALT+Seta Direita |
+| Move cursor do sistema para a linha anterior | CTRL+ALT+Seta Cima |
+| Move cursor do sistema para a linha seguinte | CTRL+ALT+Seta Baixo |
+| Move cursor do sistema para a primeira coluna | CTRL+ALT+pageUP |
+| Move cursor do sistema para a última coluna | CTRL+ALT+pageDown |
+| Leitura contínua em coluna sem mover o cursor do sistema | NVDA+CTRL+ALT+Seta Baixo |
+| Leitura contínua em linha sem mover o cursor do sistema | NVDA+CTRL+ALT+Seta Direita |
+| Lé toda a coluna sem mover o cursor do sistema | NVDA+CTRL+ALT+Seta Cima |
+| Lê toda a linha sem mover o cursor do sistema | NVDA+CTRL+ALT+Seta Esquerda |
+
+
 ## Modo Foco, modo navegação
 
 | Tecla | Ação |
@@ -61,3 +79,5 @@ A marcação correta da semântica dos conteúdos de uma página Web é fundamen
 | NVDA+CTRL+F | Pesquisar |
 | NVDA+F3 | Localizar seguinte |
 | NVDA+SHIFT+F3 | Localizar anterior |
+
+
