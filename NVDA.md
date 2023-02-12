@@ -19,6 +19,7 @@ ALT é a tecla OPTION em Mac
 | CTRL+ALT+n ou CTRL+OPTION+n | (re)iniciar NVDA |
 | NVDA+1 | Ajuda comandos NVDA |
 | NVDA+F2 | Passar a próxima tecla diretamente para a aplicação |
+[Primeiros passos com NVDA]
 
 ## Auditoria de elementos HTML com NVDA
 
@@ -48,7 +49,7 @@ A marcação correta da semântica dos conteúdos de uma página Web é fundamen
 | C | Caixa de lista (listbox, combobox) |
 | NVDA+F7 | Lista de elementos: links, Cabeçalhos, Elementos de formulário, Botões, Secções (inclui Landmarks) |
 
-## Leitura de Tabelas de Dados
+## Leitura de Tabelas de Dados com o NVDA
 
 Para ler uma tabela de dados use as seguintes teclas de atalho do NVDA.
 
