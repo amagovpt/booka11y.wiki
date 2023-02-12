@@ -7,9 +7,9 @@ INSERT | Tecla modificadora.
 
 Em portáteis Mac o INSERT faz-se com as teclas fn+Enter. Será a tecla "0" da parte numérica, caso se use um teclado externo com bloco numérico.
 
-## NVDA - ativar/desativar
+## NVDA - ligar/desligar
 
 | Teclas   | ação           |
 |:----------:|:---------------|
 | INSERT+q   | desligar NVDA  |
-| CTRL+ALT+n ou CTRL+OPTION+n | ativar NVDA |
+| CTRL+ALT+n ou CTRL+OPTION+n | ligar NVDA |
