@@ -28,8 +28,6 @@ Aproveite e verifique se aquilo que visualmente parece um botão tem semântica 
 
 A marcação correta da semântica dos conteúdos de uma página Web é fundamental para quem utiliza tecnologias de apoio. A diversidade de elementos e o seu aspeto visual diversificado facilita os utilizadores que usam a visão para ler o ecrã a dar saltos na leitura de uma página Web. A diversidade semântica e a sua correta marcação proporcionam o mesmo a quem utiliza tecnologias de apoio, mesmo àqueles utilizadores que não usam a visão para ler uma página. É através dela - da semântica dos elementos - que uma pessoa cega pode solicitar à sua tecnologia de apoio (leitores de ecrã) coisas como "Lê os cabeçalhos desta página!", ou "Encontra-me o motor de pesquisa!", ou "Vai para o próximo menu de navegação!". 
 
-
-
 | Tecla | Salto direto para o elemento|
 |:-----:|:-------|
 | H | Cabeçalhos |
@@ -67,11 +65,31 @@ Para ler uma tabela de dados use as seguintes teclas de atalho do NVDA.
 
 ## Modo Foco, modo navegação
 
-Por norma, trabalhará com aplicações que usam comandos que movem o [foco](https://www.nvaccess.org/files/nvda/releases/stable/documentation/pt_PT/userGuide.html#SystemFocus) e o [cursor](https://www.nvaccess.org/files/nvda/releases/stable/documentation/pt_PT/userGuide.html#SystemCaret). Contudo, poderá querer explorar algumas vezes a aplicação actual ou o sistema operativo, sem mover o foco ou o cursor. Também poderá querer trabalhar com [objectos](https://www.nvaccess.org/files/nvda/releases/stable/documentation/pt_PT/userGuide.html#Objects) que não podem ser acedidos normalmente através do teclado.
+O modo de navegação é particularmente útil em páginas ou documentos que só permitem a leitura, como é o caso das páginas Web quando navegadas num navegador web.
 
 | Tecla | Ação |
 |:-----:|:-----|
 | NVDA+Espaço | Alterna entre Navegação / Foco |
+
+## Navegação em Objetos
+
+Por norma, trabalhará com aplicações que usam comandos que movem o [foco](https://www.nvaccess.org/files/nvda/releases/stable/documentation/pt_PT/userGuide.html#SystemFocus) e o [cursor](https://www.nvaccess.org/files/nvda/releases/stable/documentation/pt_PT/userGuide.html#SystemCaret). Contudo, poderá querer explorar algumas vezes a aplicação actual ou o sistema operativo, sem mover o foco ou o cursor. Também poderá querer trabalhar com [objectos](https://www.nvaccess.org/files/nvda/releases/stable/documentation/pt_PT/userGuide.html#Objects) que não podem ser acedidos normalmente através do teclado.
+
+Para estes casos, pode usar a navegação por objectos. É possível navegar entre objetos e é possível "mergulhar" nos objetos para percorrer todas as suas diversas peças.
+
+| Tecla | Ação |
+|:------|:-----|
+| NVDA+4 do bloco numérico | Vai para o objeto anterior |
+| NVDA+5 do bloco numérico | Anuncia objeto atual |
+| NVDA+6 do bloco numérico | Vai para o objeto seguinte |
+| NVDA+2 do bloco numérico | Mergulha no objeto |
+| NVDA+8 do bloco numérico | Vem à superfície do objeto onde está mergulhado |
+| NVDA+- do bloco numérico | Vai para o objeto que tem o foco do sistema |
+| NVDA+SHIFT+- do bloco numérico | Traz o foco do sistema para o objeto selecionado |
+| NVDA+Enter do bloco numérico | Ativa o objeto selecionado |
+| NVDA+SHIFT+Delete do bloco numérico | Anuncia posição relativa do Objeto. Pressionado duas vezes fornece mais detalhes |
+
+
 
 ## Pesquisa com NVDA
 
