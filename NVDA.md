@@ -19,7 +19,6 @@ ALT é a tecla OPTION em Mac
 | CTRL+ALT+n ou CTRL+OPTION+n | (re)iniciar NVDA |
 | NVDA+1 | Ajuda comandos NVDA |
 | NVDA+F2 | Passar a próxima tecla diretamente para a aplicação |
-{Primeiros passos com NVDA}
 
 ## Auditoria de elementos HTML com NVDA
 
