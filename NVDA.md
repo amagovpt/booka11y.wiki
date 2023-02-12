@@ -15,5 +15,6 @@ ALT é a tecla OPTION em Mac
 
 | Teclas   | ação           |
 |:----------:|:---------------|
-| INSERT+q seguido de enter  | sair NVDA  |
+| INSERT+q seguido de Enter  | sair NVDA  |
 | CTRL+ALT+n ou CTRL+OPTION+n | (re)iniciar NVDA |
+| INSERT+1 | Ajuda comandos NVDA |
