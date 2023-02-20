@@ -1,6 +1,6 @@
-## Reduzir o impacto
-
 Na checklist "Conteúdo", do Selo de Usabilidade e Acessibilidade, recomenda-se a implementação do requisito ["4.1 Os documentos longos têm um índice no topo com hiperligações internas para o mesmo"](https://amagovpt.github.io/kit-selo/checklists/checklist-conteudo.html#n41).
+
+## Reduzir o impacto do menu de leitura rápida
 
 Ter um menu de <em lang="en">bookmarks</em> para proporcionar um conjunto de apontadores para acesso rápido às várias secções de um documento é uma prática que pode causar algum impacto funcional indesejado no topo dos documentos. Na Era da leitura rápida, da escrita em pirâmide invertida, colocar um menu de <em lang="en">bookmarks</em> no topo do documento pode levar o título e a introdução do documento para um ou mais ecrãs mais abaixo. Percebe-se que quem concebe conteúdo, acha o princípio importante, mas também está preocupado com o seu impacto funcional. Que dilema :-) ... ! Eis algumas técnicas para o evitar.
 
