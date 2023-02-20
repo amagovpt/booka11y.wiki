@@ -22,3 +22,12 @@ Nota: Accessibility Insights for Android is a free, open source tool that helps 
 
 <img width="209" alt="Color contrast num iPhone - é visível o apontador na app e os correspondesntes parâmetros de contraste mostrados no rodapé" src="https://user-images.githubusercontent.com/27677125/220109103-67cfda51-d93d-44d3-b4ad-fc07c9b655a0.png">
 
+## Plataformas para análise em grande escala (pagas)
+
+Para entidades que têm necessidade de efetuar análises em grande escala aconselha-se a consulta destas plataformas. São plataformas pagas, mas preparadas para efetuarem análises em grande escala de aplicações.
+
+### Mobile Flow Analyser
+
+- [Mobile Flow Analyser](https://www.evinced.com) | aplicação da empresa evinced. Trata-se de uma aplicação desktop (macOS) que permite a análise de uma aplicação móvel (faz a ligação ao dispositivo móvel via QR-Code). Não é preciso ter acesso ao código. Faz a análise da aplicação instalada no dispositivo móvel. Faz análise de iOS e Android. Também dispõe de produtos para a Web.
+
+
