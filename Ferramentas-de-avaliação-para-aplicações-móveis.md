@@ -30,4 +30,11 @@ Para entidades que têm necessidade de efetuar análises em grande escala aconse
 
 - [Mobile Flow Analyser](https://www.evinced.com) | aplicação da empresa evinced. Trata-se de uma aplicação desktop (macOS) que permite a análise de uma aplicação móvel (faz a ligação ao dispositivo móvel via QR-Code). Não é preciso ter acesso ao código. Faz a análise da aplicação instalada no dispositivo móvel. Faz análise de iOS e Android. Também dispõe de produtos para a Web.
 
+## E quando não se tem os dispositivos para testar? A solução passa por device clouds
+
+São exemplos de <em lang="en">device clouds</em>:
+
+- [Sauce Labs](https://saucelabs.com) | ver [Accessibility Testing](https://saucelabs.com/blog/getting-started-with-web-accessibility-testing)
+- [Perfecto](https://www.perfecto.io) | ver [Accessibility Testing for Web & Mobile Apps](https://www.perfecto.io/solutions/accessibility-testing).
+- [BrowserStack](https://www.browserstack.com) | ver [Accessibility Testing on Real Browsers & Devices](https://www.browserstack.com/accessibility-testing)
 
