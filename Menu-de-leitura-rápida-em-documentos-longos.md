@@ -9,4 +9,5 @@ Ter um menu de <em lang="en">bookmarks</em> para proporcionar um conjunto de apo
 Se o quiser consultar, entre nele. Caso contrário, uma só linha é suficiente para anunciar a sua existência e passar diretamente para o documento.
 
 <img width="744" alt="Exemplo de menu acordeão de bookmarks - uma prática recente da Apple" src="https://user-images.githubusercontent.com/27677125/220094945-d45b9efd-98cb-4041-959f-e0049301bb8f.png">
+
 Fonte: https://developer.apple.com/library/archive/documentation/Accessibility/Conceptual/AccessibilityMacOSX/OSXAXTestingApps.html .
