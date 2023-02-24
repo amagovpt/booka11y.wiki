@@ -1,0 +1,1 @@
+- [Mobile App Accessibility ADA Lawsuits Will Trend Up in 2021](https://krisrivenburgh.medium.com/mobile-app-accessibility-ada-lawsuits-will-trend-up-in-2021-f9c2bfebcdab)
