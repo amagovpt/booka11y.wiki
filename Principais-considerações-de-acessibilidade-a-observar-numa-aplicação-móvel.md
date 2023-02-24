@@ -31,4 +31,4 @@
 
 ## Referências:
 
-- W3C. (). [W3C - Mobile Accessibility Mapping](https://www.w3.org/TR/mobile-accessibility-mapping/)
+- W3C. (2015). [W3C - Mobile Accessibility Mapping](https://www.w3.org/TR/mobile-accessibility-mapping/)
