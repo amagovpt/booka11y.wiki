@@ -1,1 +1,3 @@
 - [Mobile App Accessibility ADA Lawsuits Will Trend Up in 2021](https://krisrivenburgh.medium.com/mobile-app-accessibility-ada-lawsuits-will-trend-up-in-2021-f9c2bfebcdab)
+- [Domino’s Pizza accessibility lawsuit](https://www.jdsupra.com/legalnews/more-ada-lawsuits-targeting-mobile-apps-77310/)
+- [Justice Department Secures Agreement with Rite Aid Corporation to Make Its Online COVID-19 Vaccine Registration Portal Accessible to Individuals with Disabilities](https://www.justice.gov/opa/pr/justice-department-secures-agreement-rite-aid-corporation-make-its-online-covid-19-vaccine)
