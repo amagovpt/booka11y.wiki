@@ -5,6 +5,9 @@
 1. Dimensão reduzida do ecrã
 2. Zoom / Ampliação
 3. Contraste
+**?? O que acho mais estranho nesta compilação é não haver uma referência ao conteúdo não-texto**
+4. Imagens, botões gráficos
+5. Multimédia
 
 ## 2º princípio de acessibilidade - Operável
 
