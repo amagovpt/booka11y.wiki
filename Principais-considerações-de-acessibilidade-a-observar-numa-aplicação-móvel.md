@@ -42,3 +42,4 @@
 - Level Access. (2021). [Five tips to create accessible native mobile apps](https://www.levelaccess.com/blog/five-tips-to-create-accessible-native-mobile-apps)
 - W3C. (14 Mai. 2021). [Mobile Accessibility at W3C](https://www.w3.org/WAI/standards-guidelines/mobile/)
 - Level Access. (2022). [WCAG for Mobile Apps](https://www.levelaccess.com/blog/compliance/wcag-for-mobile-apps/)
+- W3C. (14 Jan. 2022). [Wiki of the Mobile Accessibility Task Force](https://www.w3.org/WAI/GL/mobile-a11y-tf/wiki/Main_Page)
