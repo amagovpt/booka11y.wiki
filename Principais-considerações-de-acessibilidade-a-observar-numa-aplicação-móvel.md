@@ -36,6 +36,7 @@
 
 ## Referências:
 
+- W3C. (25 Set. 2014). [Mobile Accessibility Examples from UAAG 2.0 Reference](https://www.w3.org/TR/IMPLEMENTING-UAAG20/mobile.html)
 - W3C. (11 Fev. 2015). [WCAG 2.0 Techniques that Apply to Mobile](https://www.w3.org/WAI/GL/mobile-a11y-tf/MobileTechniques/)
 - W3C. (26 Fev. 2015). [Mobile Accessibility: How WCAG 2.0 and Other W3C/WAI Guidelines Apply to Mobile]()
 - W3C. (11 Dez. 2018). [Mobile Accessibility: How WCAG 2.0 and Other W3C/WAI Guidelines Apply to Mobile](https://w3c.github.io/Mobile-A11y-TF-Note/)
