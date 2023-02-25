@@ -36,8 +36,8 @@
 
 ## Referências:
 
-- W3C. (Fev. 2015). [WCAG 2.0 Techniques that Apply to Mobile](https://www.w3.org/WAI/GL/mobile-a11y-tf/MobileTechniques/)
-- W3C. (Fev.2015). [Mobile Accessibility: How WCAG 2.0 and Other W3C/WAI Guidelines Apply to Mobile]()
+- W3C. (11 Fev. 2015). [WCAG 2.0 Techniques that Apply to Mobile](https://www.w3.org/WAI/GL/mobile-a11y-tf/MobileTechniques/)
+- W3C. (26 Fev.2015). [Mobile Accessibility: How WCAG 2.0 and Other W3C/WAI Guidelines Apply to Mobile]()
 - W3C. (2018). [Mobile Accessibility: How WCAG 2.0 and Other W3C/WAI Guidelines Apply to Mobile](https://w3c.github.io/Mobile-A11y-TF-Note/)
 - Level Access. (2021). [Five tips to create accessible native mobile apps](https://www.levelaccess.com/blog/five-tips-to-create-accessible-native-mobile-apps)
 - W3C. (2021). [Mobile Accessibility at W3C](https://www.w3.org/WAI/standards-guidelines/mobile/)
