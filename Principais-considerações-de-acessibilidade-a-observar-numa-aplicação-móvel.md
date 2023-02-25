@@ -3,7 +3,7 @@
 ## 1º princípio de acessibilidade - Percetível
 
 1. Dimensão reduzida do ecrã
-2. Zoom / Ampliação
+2. Ampliar / Ampliação
 3. Contraste
 
 **?? O que acho mais estranho nesta compilação é não haver uma referência ao conteúdo não-texto**
