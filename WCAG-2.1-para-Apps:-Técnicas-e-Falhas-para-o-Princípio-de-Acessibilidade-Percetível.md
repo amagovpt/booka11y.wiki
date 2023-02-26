@@ -2,9 +2,11 @@
 
 ## Técnicas suficientes e falhas
 
-### 1.1.1
+Apresentam-se a seguir um conjunto de técnicas consideradas suficientes para cumprir os Critérios de Sucesso que fazem parte das WCAG 2.1 do W3C/WAI. Também se apresenta um conjunto de falhas que, caso se verifiquem, levam ao incumprimento do respetivo Critério de Sucesso.   
 
-#### Situação A
+### Critério de Sucesso 1.1.1 Conteúdo não Textual (nível A) - [ver definição do Critério de Sucesso 1.1.1](https://www.acessibilidade.gov.pt/wcag/#text-alternatives#x1-1-1-non-text-content)
+
+#### Situação A - Se uma descrição curta pode servir o mesmo propósito e apresenta a mesma informação que o conteúdo não textual:
 
 - [G94: Providing short text alternative for non-text content that serves the same purpose and presents the same information as the non-text content](https://www.w3.org/WAI/WCAG21/Techniques/general/G94.html)
 
