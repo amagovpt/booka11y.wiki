@@ -2,10 +2,12 @@
 
 ## Técnicas suficientes e falhas
 
-Cumprir ou não cumprir um Critério de sucesso? Esta é a questão de fundo. A enumeração dos Critérios de Sucesso é feita nas WCAG de forma abstrata, bastante genérica e abrangente de forma a abarcar o maior número de situações e a garantir, dentro do possível e da vertigem tecnológica, que a redação do documento resista ao avançar do tempo e evite que se tenha de substituir com grande frequência.
+O meu desenvolvimente web ou aplicacional está ou não a cumprir os 50 critérios de sucesso? Responder a esta questão não parece um exercício difícil. Ele torna-se mais difícil quando percebemos que entre o texto dos critérios de sucesso e o pragmatismo do desenvolvimento há um iato significativo de interpretação.  
+
+A enumeração dos Critérios de Sucesso é feita nas WCAG de forma abstrata, bastante genérica e abrangente de forma a aplicar-se ao maior número de situações, agnóstica às tecnologias usadas e resistente ao tempo, evitando atualizações frequentes.
 
 
-Apresenta-se a seguir um conjunto de técnicas consideradas suficientes para cumprir os Critérios de Sucesso que fazem parte das WCAG 2.1 do W3C/WAI. Também se apresenta um conjunto de falhas que, caso se verifiquem, levam ao incumprimento do respetivo Critério de Sucesso.   
+Apresenta-se a seguir um conjunto de técnicas consideradas suficientes para cumprir os Critérios de Sucesso que fazem parte das WCAG 2.1 do W3C/WAI. Também se apresenta um conjunto de falhas que, caso ocorram, levam ao incumprimento do respetivo Critério de Sucesso.   
 
 ### Critério de Sucesso 1.1.1 Conteúdo não Textual (nível A) - [ver definição do Critério de Sucesso 1.1.1](https://www.acessibilidade.gov.pt/wcag/#text-alternatives#x1-1-1-non-text-content)
 
