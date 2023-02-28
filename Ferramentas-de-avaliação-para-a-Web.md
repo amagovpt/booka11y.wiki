@@ -1,3 +1,7 @@
+### Mobile friendly | A sua página web é compatível com dispositivos móveis?
+
+- [Mobile friendly](https://search.google.com/test/mobile-friendly)
+
 ### a11yTools - Web Accessibility (Extensão para Safari macOS)
 
 - [a11yTools – Web Accessibility](https://apps.apple.com/us/app/a11ytools-web-accessibility/id1364813335?mt=12)
