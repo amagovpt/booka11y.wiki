@@ -6,7 +6,7 @@ O espírito da OEC033 do IPAC parece ter como definição de template mais o con
 
 ### Definição de variedade de páginas a contemplar na amostra
 
-**fonte: https://www.w3.org/TR/WCAG-EM/#step2c **
+**fonte:** https://www.w3.org/TR/WCAG-EM/#step2c
 
 Step 2.c: Identify the Variety of Web Page Types
 
@@ -20,15 +20,15 @@ Examples of Web Page Types
 
 Some examples of different types of web pages and web page states that evaluators can look for include those:
 
-…with varying styles, layout, structure, navigation, interaction, and visual design;
-…with varying types of content such as forms, tables, lists, headings, multimedia, and scripting;
-…with varying functional components such as date picker, lightbox, slider, and others;
-…using varying technologies such as HTML, CSS, JavaScript, WAI-ARIA, PDF, etc.;
-…from varying areas of the website (home page, web shop, departments, etc.) including any applications;
-… ** with varying coding styles and created using varying [templates](https://www.w3.org/TR/WCAG-EM/#template) (if this is known to the evaluator); **
-…authored by varying people, departments, and other entities (if this is known to the evaluator);
-…that change appearance and behavior depending on the user, device, browser, context, and settings;
-…with dynamic content, error messages, dialog-boxes, pop-up windows, and other interaction.
+- … with varying styles, layout, structure, navigation, interaction, and visual design;
+- … with varying types of content such as forms, tables, lists, headings, multimedia, and scripting;
+- … with varying functional components such as date picker, lightbox, slider, and others;
+- … using varying technologies such as HTML, CSS, JavaScript, WAI-ARIA, PDF, etc.;
+- … from varying areas of the website (home page, web shop, departments, etc.) including any applications;
+- **… with varying coding styles and created using varying [templates](https://www.w3.org/TR/WCAG-EM/#template) (if this is known to the evaluator);**
+- … authored by varying people, departments, and other entities (if this is known to the evaluator);
+- … that change appearance and behavior depending on the user, device, browser, context, and settings;
+- … with dynamic content, error messages, dialog-boxes, pop-up windows, and other interaction.
 <hr>
 
 <hr>
@@ -38,9 +38,10 @@ Some examples of different types of web pages and web page states that evaluator
 Consultando a última versão (10 Julho 2014) das WCAG-EM 1.0 - Web Content Accessibility Guidelines - Evaluation Methodology 1.0
 fonte: https://www.w3.org/TR/WCAG-EM/#template
 
-Templates
-From [ATAG 2.0 definition for "templates"](http://www.w3.org/TR/ATAG20/#def-Template):
-Content patterns that are filled in by authors or the authoring tool to produce web content for end users (e.g., document templates, content management templates, presentation themes). Often templates will pre-specify at least some authoring decisions.
+> Templates
+> From [ATAG 2.0 definition for "templates"](http://www.w3.org/TR/ATAG20/#def-Template):
+
+> Content patterns that are filled in by authors or the authoring tool to produce web content for end users (e.g., document templates, content management templates, presentation themes). Often templates will pre-specify at least some authoring decisions.
 
 <hr>
 
@@ -48,13 +49,20 @@ Content patterns that are filled in by authors or the authoring tool to produce 
 
 Consultando a [(24 setembro 2015). última versão das <abbr title="Author Tool Accessibility Guidelines">ATAG</abbr>](https://www.w3.org/TR/ATAG20/#def-Template), temos:
 
-template
-Content patterns that are filled in by [authors](https://www.w3.org/TR/ATAG20/#def-Author) or the [authoring tool](https://www.w3.org/TR/ATAG20/#def-Authoring-Tool) to produce [web content](https://www.w3.org/TR/ATAG20/#def-Web-Content) for [end users](https://www.w3.org/TR/ATAG20/#def-End-Users) (e.g. document templates, content management templates, presentation themes). Often templates will pre-specify at least some authoring decisions.
-accessible templates (WCAG): Templates that can be filled in to create web content that meets the [WCAG 2.0](https://www.w3.org/TR/ATAG20/#conf-rel-wcag) success criteria (Level A, AA or AAA), when both of the following are true:
-The author correctly follows any instructions provided (e.g. correctly responding to [prompts](https://www.w3.org/TR/ATAG20/#def-Prompt), correctly replacing highlighted placeholders); and
-No further authoring occurs
-Note: Under these conditions, some templates will result in completely empty documents, which are considered accessible by default.
+> template
+
+> Content patterns that are filled in by [authors](https://www.w3.org/TR/ATAG20/#def-Author) or the [authoring tool](https://www.w3.org/TR/ATAG20/#def-Authoring-Tool) to produce [web content](https://www.w3.org/TR/ATAG20/#def-Web-Content) for [end users](https://www.w3.org/TR/ATAG20/#def-End-Users) (e.g. document templates, content management templates, presentation themes). Often templates will pre-specify at least some authoring decisions.
+
+> accessible templates (WCAG): Templates that can be filled in to create web content that meets the [WCAG 2.0](https://www.w3.org/TR/ATAG20/#conf-rel-wcag) success criteria (Level A, AA or AAA), when both of the following are true:
+
+> The author correctly follows any instructions provided (e.g. correctly responding to [prompts](https://www.w3.org/TR/ATAG20/#def-Prompt), correctly replacing highlighted placeholders); and
+
+>No further authoring occurs
+
+>Note: Under these conditions, some templates will result in completely empty documents, which are considered accessible by default.
 template selection mechanism
-A function beyond standard file selection that allows [authors](https://www.w3.org/TR/ATAG20/#def-Author) to select [templates](https://www.w3.org/TR/ATAG20/#def-Template) to use as the basis for new [content](https://www.w3.org/TR/ATAG20/#def-Web-Content) or to apply to existing content.
+
+> A function beyond standard file selection that allows [authors](https://www.w3.org/TR/ATAG20/#def-Author) to select [templates](https://www.w3.org/TR/ATAG20/#def-Template) to use as the basis for new [content](https://www.w3.org/TR/ATAG20/#def-Web-Content) or to apply to existing content.
 
 <hr>
+
