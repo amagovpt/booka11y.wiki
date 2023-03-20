@@ -1,4 +1,9 @@
+## Download e Instalação
+
+- [Download NVDA](https://www.nvaccess.org/download/)
+
 ## Manual de Utilizador do NVDA
+
 - [Manual de Utilizador do NVDA](https://www.nvaccess.org/files/nvda/releases/stable/documentation/pt_PT/userGuide.html).
 
 ## Tecla modificadora no NVDA
