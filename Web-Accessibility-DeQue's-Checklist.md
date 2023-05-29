@@ -1,5 +1,6 @@
 - [Developers' Guide](https://dequeuniversity.com/checklists/web/guide)
 1. Structure and Semantics
+
    1.1. [Page Title](https://dequeuniversity.com/checklists/web/page-title)
 
    1.2. [Language](https://dequeuniversity.com/checklists/web/language)
