@@ -1,18 +1,12 @@
 <table id="main-table" class="main-table data">
                   <thead>
                       <tr>
-                          <th scope="col" class="sc"> <p><span>WCAG</span></p>
-                          </th>
-                          <th scope="col" class="structural"> <p><span>Element(s)</span></p>
-                          </th>
-                          <th scope="col" class="dequeSc"> <p><span>Deque Criteria</span></p>
-                          </th>
-                          <th scope="col" class="desc"> <p><span>Guideline Description</span></p>
-                          </th>
-                          <th scope="col" valign="top" class="impact"> <p><span>Impact</span></p>
-                          </th>
-                          <th scope="col" valign="top" class="auto"> <p>Testing</p>
-                          </th>
+                          <th scope="col">WCAG</th>
+                          <th scope="col">Element(s)</th>
+                          <th scope="col">Deque Criteria</th>
+                          <th scope="col">Guideline Description</th>
+                          <th scope="col" valign="top">Impact</th>
+                          <th scope="col" valign="top">Testing</th>
                       </tr>
                   </thead>
                   <tbody>
