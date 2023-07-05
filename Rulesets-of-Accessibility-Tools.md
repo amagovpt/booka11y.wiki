@@ -1,0 +1,1 @@
+- [List of Axe HTML 4.2 rules](https://dequeuniversity.com/rules/axe/4.2);
