@@ -1,1 +1,3 @@
-- [List of Axe HTML 4.2 rules](https://dequeuniversity.com/rules/axe/4.2);
+- [List of Axe HTML 4.2 rules](https://dequeuniversity.com/rules/axe/4.2)
+- [ACT-Rules](https://act-rules.github.io/rules/)
+- [FAE Rules](https://fae.disability.illinois.edu/rulesets/)
