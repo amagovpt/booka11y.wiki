@@ -1,16 +1,18 @@
 
 
 
-Princípios gerais WCAG:
+## Princípios gerais WCAG:
+
 - Critérios de sucesso WCAG aplicáveis às aplicações móveis:
   - [How to Meet WCAG - W3C's Quick Reference, filter to Mobile](https://www.w3.org/WAI/WCAG21/quickref/?versions=2.0&currentsidebar=%23col_customize&tags=mobile&levels=aaa&techniques=advisory&technologies=smil%2Cpdf%2Cflash%2Csl) 
   - Mais info: [Mobile Accessibility at W3C](https://www.w3.org/WAI/standards-guidelines/mobile/)
 
-Checklist de leitura fácil baseada nas WCAG:
+## Checklist de leitura fácil baseada nas WCAG:
 
 - Mobile Accessibility Checklist (MDN) - https://developer.mozilla.org/en-US/docs/Web/Accessibility/Mobile_accessibility_checklist | de leitura mais fácil e fazendo referência a aspetos críticos de acessibilidade funcional
 
-Fabricantes com base nas WCAG:
+## Fabricantes com base nas WCAG:
+
 - Google / Android
   - Google Checklist para Android - "Criar apps mais acessíveis": https://developer.android.com/guide/topics/ui/accessibility?hl=pt-br
 - Apple / iOS
