@@ -7,9 +7,10 @@
   - [How to Meet WCAG - W3C's Quick Reference, filter to Mobile](https://www.w3.org/WAI/WCAG21/quickref/?versions=2.0&currentsidebar=%23col_customize&tags=mobile&levels=aaa&techniques=advisory&technologies=smil%2Cpdf%2Cflash%2Csl) 
   - Mais info: [Mobile Accessibility at W3C](https://www.w3.org/WAI/standards-guidelines/mobile/)
 
-## Checklist de leitura fácil baseada nas WCAG:
+## Checklists de leitura fácil baseadas nas WCAG:
 
 - Mobile Accessibility Checklist (MDN) - https://developer.mozilla.org/en-US/docs/Web/Accessibility/Mobile_accessibility_checklist | de leitura mais fácil e fazendo referência a aspetos críticos de acessibilidade funcional
+- Mobile Accessibility Guidelines (BBC) - https://www.bbc.co.uk/accessibility/forproducts/guides/mobile/
 
 ## Diretrizes de acessibilidade de fabricantes baseadas nas WCAG:
 
