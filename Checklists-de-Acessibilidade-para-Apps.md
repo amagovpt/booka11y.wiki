@@ -2,7 +2,7 @@
 
 
 - Mobile Accessibility Checklist (MDN) - https://developer.mozilla.org/en-US/docs/Web/Accessibility/Mobile_accessibility_checklist#colour
-- [How to Meet WCAG - Quick Reference, filter to Mobile](https://www.w3.org/WAI/WCAG21/quickref/?versions=2.0&currentsidebar=%23col_customize&tags=mobile&levels=aaa&techniques=advisory&technologies=smil%2Cpdf%2Cflash%2Csl)
+- [How to Meet WCAG - W3C's Quick Reference, filter to Mobile](https://www.w3.org/WAI/WCAG21/quickref/?versions=2.0&currentsidebar=%23col_customize&tags=mobile&levels=aaa&techniques=advisory&technologies=smil%2Cpdf%2Cflash%2Csl)
 - Google Checklist para Android - "Criar apps mais acessíveis": https://developer.android.com/guide/topics/ui/accessibility?hl=pt-br
 - Apple "Building Accessible Apps" - https://developer.apple.com/accessibility/
 - Apple "Human-Interface Guidelines of Accessibility": https://developer.apple.com/design/human-interface-guidelines/accessibility
