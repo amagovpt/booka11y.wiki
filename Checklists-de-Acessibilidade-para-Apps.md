@@ -9,8 +9,8 @@
 
 ## Checklists de leitura fácil baseadas nas WCAG:
 
-- Mobile Accessibility Checklist (MDN) - 7 topics - https://developer.mozilla.org/en-US/docs/Web/Accessibility/Mobile_accessibility_checklist | de leitura mais fácil e fazendo referência a aspetos críticos de acessibilidade funcional
-- Mobile Accessibility Guidelines (BBC) - 11 topics - https://www.bbc.co.uk/accessibility/forproducts/guides/mobile/
+- Mobile Accessibility Checklist (MDN) - _7 topics_ - https://developer.mozilla.org/en-US/docs/Web/Accessibility/Mobile_accessibility_checklist | de leitura mais fácil e fazendo referência a aspetos críticos de acessibilidade funcional
+- Mobile Accessibility Guidelines (BBC) - _11 topics_ - https://www.bbc.co.uk/accessibility/forproducts/guides/mobile/
 
 ## Diretrizes de acessibilidade de fabricantes baseadas nas WCAG:
 
