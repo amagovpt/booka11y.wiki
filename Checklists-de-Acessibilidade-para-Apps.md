@@ -11,7 +11,7 @@
 
 - Mobile Accessibility Checklist (MDN) - https://developer.mozilla.org/en-US/docs/Web/Accessibility/Mobile_accessibility_checklist | de leitura mais fácil e fazendo referência a aspetos críticos de acessibilidade funcional
 
-## Fabricantes com base nas WCAG:
+## Diretrizes de acessibilidade de fabricantes baseadas nas WCAG:
 
 - Google / Android
   - Google Checklist para Android - "Criar apps mais acessíveis": https://developer.android.com/guide/topics/ui/accessibility?hl=pt-br
