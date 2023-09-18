@@ -4,7 +4,7 @@
 Princípios gerais WCAG:
 - Critérios de sucesso WCAG aplicáveis às aplicações móveis:
   - [How to Meet WCAG - W3C's Quick Reference, filter to Mobile](https://www.w3.org/WAI/WCAG21/quickref/?versions=2.0&currentsidebar=%23col_customize&tags=mobile&levels=aaa&techniques=advisory&technologies=smil%2Cpdf%2Cflash%2Csl) 
-  - [Mobile Accessibility at W3C](https://www.w3.org/WAI/standards-guidelines/mobile/)
+  - Mais info: [Mobile Accessibility at W3C](https://www.w3.org/WAI/standards-guidelines/mobile/)
 
 Checklist de leitura fácil baseada nas WCAG:
 
