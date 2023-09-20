@@ -16,22 +16,29 @@
 
 Esta secção contém as *Técnicas suficientes, falhas e critérios de sucesso WCAG 2.1 (AA)* aplicáveis a elementos `anchors`
 
-## 1. CS 1.4.1 - Use of Color (Level A)
+### 1. CS 1.4.1 - Use of Color (Level A)
 
 - Sufficient Techniques
   - Situation A: If the color of particular words, backgrounds, or other content is used to indicate information:
+
     A. [G14: Ensuring that information conveyed by color differences is also available in text](https://www.w3.org/WAI/WCAG21/Techniques/general/G14.html)
     B. [G205: Including a text cue for colored form control labels](https://www.w3.org/WAI/WCAG21/Techniques/general/G205.html)
     C. [G182: Ensuring that additional visual cues are available when text color differences are used to convey information](https://www.w3.org/WAI/WCAG21/Techniques/general/G182.html)
     D. [G183: Using a contrast ratio of 3:1 with surrounding text and providing additional visual cues on focus for links or controls where color alone is used to identify them](https://www.w3.org/WAI/WCAG21/Techniques/general/G183.html)
+
   - Situation B: If color is used within an image to convey information:
+
     A. [G111: Using color and pattern](https://www.w3.org/WAI/WCAG21/Techniques/general/G111.html)
     B. [G14: Ensuring that information conveyed by color differences is also available in text](https://www.w3.org/WAI/WCAG21/Techniques/general/G14.html)
+
   - Failures
+
     A. [F13: Failure of Success Criterion 1.1.1 and 1.4.1 due to having a text alternative that does not include information that is conveyed by color differences in the image](https://www.w3.org/WAI/WCAG21/Techniques/failures/F13.html)
     B. [F73: Failure of Success Criterion 1.4.1 due to creating links that are not visually evident without color vision](https://www.w3.org/WAI/WCAG21/Techniques/failures/F73.html)
     C. [F81: Failure of Success Criterion 1.4.1 due to identifying required or error fields using color differences only](https://www.w3.org/WAI/WCAG21/Techniques/failures/F81.html)
-2. CS 2.1.1 Keyboard (Level A)
+
+### 2. CS 2.1.1 Keyboard (Level A)
+
   - Sufficient Techniques
     - [G202: Ensuring keyboard control for all functionality](https://www.w3.org/WAI/WCAG21/Techniques/general/G202.html)
     - Ensuring keyboard control by using one of the following techniques:
