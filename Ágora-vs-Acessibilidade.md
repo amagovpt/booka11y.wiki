@@ -42,7 +42,7 @@ Esta secção contém as **Técnicas suficientes, falhas e critérios de sucesso
 
 1. [G202: Ensuring keyboard control for all functionality](https://www.w3.org/WAI/WCAG21/Techniques/general/G202.html)
 2. Ensuring keyboard control by using one of the following techniques:
-   1. [H91: Using HTML form controls and links](https://www.w3.org/WAI/WCAG21/Techniques/html/H91.html)
+   1. [*H91: Using HTML form controls and links*](https://www.w3.org/WAI/WCAG21/Techniques/html/H91.html)
 3. [G90: Providing keyboard-triggered event handlers](https://www.w3.org/WAI/WCAG21/Techniques/general/G90.html)   
    1. [SCR20: Using both keyboard and other device-specific functions](https://www.w3.org/WAI/WCAG21/Techniques/client-side-script/SCR20.html)
    2. [SCR35: Making actions keyboard accessible by using the onclick event of anchors and buttons](https://www.w3.org/WAI/WCAG21/Techniques/client-side-script/SCR35.html)
@@ -52,7 +52,7 @@ Esta secção contém as **Técnicas suficientes, falhas e critérios de sucesso
 
 1. [F54: Failure of Success Criterion 2.1.1 due to using only pointing-device-specific event handlers (including gesture) for a function](https://www.w3.org/WAI/WCAG21/Techniques/failures/F54.html)
 2. [F55: Failure of Success Criteria 2.1.1, 2.4.7, and 3.2.1 due to using script to remove focus when focus is received](https://www.w3.org/WAI/WCAG21/Techniques/failures/F55.html)
-3. [F42: Failure of Success Criteria 1.3.1, 2.1.1, 2.1.3, or 4.1.2 when emulating links](https://www.w3.org/WAI/WCAG21/Techniques/failures/F42.html)
+3. [*F42: Failure of Success Criteria 1.3.1, 2.1.1, 2.1.3, or 4.1.2 when emulating links*](https://www.w3.org/WAI/WCAG21/Techniques/failures/F42.html)
 
 ### 3. CS 2.4.3 Focus Order (Level A)
 
@@ -60,7 +60,7 @@ Esta secção contém as **Técnicas suficientes, falhas e critérios de sucesso
 
 1. [G59: Placing the interactive elements in an order that follows sequences and relationships within the content](https://www.w3.org/WAI/WCAG21/Techniques/general/G59.html)
 2. Giving focus to elements in an order that follows sequences and relationships within the content using one of the following techniques:
-   1. [H4: Creating a logical tab order through links, form controls, and objects](https://www.w3.org/WAI/WCAG21/Techniques/html/H4.html)
+   1. [*H4: Creating a logical tab order through links, form controls, and objects*](https://www.w3.org/WAI/WCAG21/Techniques/html/H4.html)
    2. [C27: Making the DOM order match the visual order](https://www.w3.org/WAI/WCAG21/Techniques/css/C27.html)
 3. Changing a Web page dynamically using one of the following techniques:
     1. [SCR26: Inserting dynamic content into the Document Object Model immediately following its trigger element](https://www.w3.org/WAI/WCAG21/Techniques/client-side-script/SCR26.html)
@@ -72,32 +72,32 @@ Esta secção contém as **Técnicas suficientes, falhas e critérios de sucesso
 1. [F44: Failure of Success Criterion 2.4.3 due to using tabindex to create a tab order that does not preserve meaning and operability](https://www.w3.org/WAI/WCAG21/Techniques/failures/F44.html)
 2. [F85: Failure of Success Criterion 2.4.3 due to using dialogs or menus that are not adjacent to their trigger control in the sequential navigation order](https://www.w3.org/WAI/WCAG21/Techniques/failures/F85.html)
 
-### 4. SC 2.4.4 Link Purpose (In Context) (Level A)
+### 4. *SC 2.4.4 Link Purpose (In Context) (Level A)*
 
 #### Sufficient Techniques
 
-1. [G91: Providing link text that describes the purpose of a link](https://www.w3.org/WAI/WCAG21/Techniques/general/G91.html)
-2. [H30: Providing link text that describes the purpose of a link for anchor elements](https://www.w3.org/WAI/WCAG21/Techniques/html/H30.html)
+1. [*G91: Providing link text that describes the purpose of a link*](https://www.w3.org/WAI/WCAG21/Techniques/general/G91.html)
+2. [*H30: Providing link text that describes the purpose of a link for anchor elements*](https://www.w3.org/WAI/WCAG21/Techniques/html/H30.html)
 3. [H24: Providing text alternatives for the area elements of image maps](https://www.w3.org/WAI/WCAG21/Techniques/html/H24.html)
-4. Allowing the user to choose short or long link text using one of the techniques below:
-   1. [G189: Providing a control near the beginning of the Web page that changes the link text](https://www.w3.org/WAI/WCAG21/Techniques/general/G189.html)
-   2. [SCR30: Using scripts to change the link text](https://www.w3.org/WAI/WCAG21/Techniques/client-side-script/SCR30.html)
-5. [G53: Identifying the purpose of a link using link text combined with the text of the enclosing sentence](https://www.w3.org/WAI/WCAG21/Techniques/general/G53.html)
-6. Providing a supplemental description of the purpose of a link using one of the following techniques:
-   1. [H33: Supplementing link text with the title attribute](https://www.w3.org/WAI/WCAG21/Techniques/html/H33.html)
-   2. [C7: Using CSS to hide a portion of the link text](https://www.w3.org/WAI/WCAG21/Techniques/css/C7.html)
-7. Identifying the purpose of a link using link text combined with programmatically determined link context using one of the following techniques:
-   1. [ARIA7: Using aria-labelledby for link purpose](https://www.w3.org/WAI/WCAG21/Techniques/aria/ARIA7.html)
-   2. [H77: Identifying the purpose of a link using link text combined with its enclosing list item](https://www.w3.org/WAI/WCAG21/Techniques/html/H77.html)
-   3. [H78: Identifying the purpose of a link using link text combined with its enclosing paragraph](https://www.w3.org/WAI/WCAG21/Techniques/html/H78.html)
-   4. [H79: Identifying the purpose of a link in a data table using the link text combined with its enclosing table cell and associated table header cells](https://www.w3.org/WAI/WCAG21/Techniques/html/H79.html)
-   5. [H81: Identifying the purpose of a link in a nested list using link text combined with the parent list item under which the list is nested](https://www.w3.org/WAI/WCAG21/Techniques/html/H81.html)
-8. [G91: Providing link text that describes the purpose of a link](https://www.w3.org/WAI/WCAG21/Techniques/general/G91.html)
+4. *Allowing the user to choose short or long link text using one of the techniques below:*
+   1. [*G189: Providing a control near the beginning of the Web page that changes the link text*](https://www.w3.org/WAI/WCAG21/Techniques/general/G189.html)
+   2. [*SCR30: Using scripts to change the link text*](https://www.w3.org/WAI/WCAG21/Techniques/client-side-script/SCR30.html)
+5. [*G53: Identifying the purpose of a link using link text combined with the text of the enclosing sentence*](https://www.w3.org/WAI/WCAG21/Techniques/general/G53.html)
+6. *Providing a supplemental description of the purpose of a link using one of the following techniques:*
+   1. [*H33: Supplementing link text with the title attribute*](https://www.w3.org/WAI/WCAG21/Techniques/html/H33.html)
+   2. [*C7: Using CSS to hide a portion of the link text*](https://www.w3.org/WAI/WCAG21/Techniques/css/C7.html)
+7. *Identifying the purpose of a link using link text combined with programmatically determined link context using one of the following techniques:*
+   1. [*ARIA7: Using aria-labelledby for link purpose*](https://www.w3.org/WAI/WCAG21/Techniques/aria/ARIA7.html)
+   2. [*H77: Identifying the purpose of a link using link text combined with its enclosing list item*](https://www.w3.org/WAI/WCAG21/Techniques/html/H77.html)
+   3. [*H78: Identifying the purpose of a link using link text combined with its enclosing paragraph*](https://www.w3.org/WAI/WCAG21/Techniques/html/H78.html)
+   4. [*H79: Identifying the purpose of a link in a data table using the link text combined with its enclosing table cell and associated table header cells*](https://www.w3.org/WAI/WCAG21/Techniques/html/H79.html)
+   5. [*H81: Identifying the purpose of a link in a nested list using link text combined with the parent list item under which the list is nested*](https://www.w3.org/WAI/WCAG21/Techniques/html/H81.html)
+8. [*G91: Providing link text that describes the purpose of a link*](https://www.w3.org/WAI/WCAG21/Techniques/general/G91.html)
   
 ### Failures
 
-1. [F63: Failure of Success Criterion 2.4.4 due to providing link context only in content that is not related to the link](https://www.w3.org/WAI/WCAG21/Techniques/failures/F63.html)
-2. [F89: Failure of Success Criteria 2.4.4, 2.4.9 and 4.1.2 due to not providing an accessible name for an image which is the only content in a link](https://www.w3.org/WAI/WCAG21/Techniques/failures/F89.html)
+1. [*F63: Failure of Success Criterion 2.4.4 due to providing link context only in content that is not related to the link*](https://www.w3.org/WAI/WCAG21/Techniques/failures/F63.html)
+2. [*F89: Failure of Success Criteria 2.4.4, 2.4.9 and 4.1.2 due to not providing an accessible name for an image which is the only content in a link*](https://www.w3.org/WAI/WCAG21/Techniques/failures/F89.html)
 
 ### 5. SC 2.5.3 Label in Name (Level A)
 
