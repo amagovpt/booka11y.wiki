@@ -26,6 +26,23 @@ Configuração do filtro usado em [How to Meet WCAG - Quick Reference](https://w
 
 <mark>Selected Filters: WCAG 2.1: success criteria tagged with links for levels A and AA and sufficient and failure techniques for the technologies: HTML, CSS, ARIA, Client-side Scripting, and Server-side Scripting.</mark>
 
+Técnicas e falhas descritas especificamente para o elemento ´anchor`:
+- 5 Critérios de Sucesso de nível A
+- 34 Técnicas
+- 11 Falhas
+
+**Coisas que eu não sabia:**
+
+Por exemplo, de acordo com F96, construções deste tipo `<a href="abc.html" aria-label="início">Home</a>` provocam a falha do Critério de Sucesso 2.5.4, o qual é um requisito de nível 'A', ou seja fundamental para alguns utilizadores, violando o princípio de acessibilidade "Operável". 
+
+Talvez a introdução de _personas_ facilite a compreensão das construções:
+
+> The objective of this Failure is to describe situations where speech input users cannot reliably speak the name of a control because it differs from the visible label.
+
+> When speech input users interact with a web page, they usually speak a command followed by the reference to some visible label (like the text in a button or a link, or the text labelling some input). If the visible label does not match the accessible name of the control, speech users may be unable to directly activate that control.
+
+
+
 ### 1. CS 1.4.1 - Use of Color (Level A)
 #### Sufficient Techniques
 ##### Situation A: If the color of particular words, backgrounds, or other content is used to indicate information:
