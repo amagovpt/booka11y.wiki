@@ -24,7 +24,7 @@ Esta secção contém as **Técnicas suficientes, falhas e critérios de sucesso
 
 Configuração do filtro usado em [How to Meet WCAG - Quick Reference](https://www.w3.org/WAI/WCAG21/quickref/?currentsidebar=%23col_customize&tags=links&levels=aaa&techniques=advisory&technologies=smil%2Cpdf%2Cflash%2Csl&showtechniques=141%2C211%2C243%2C244%2C253)
 
-<marked>Selected Filters: WCAG 2.1: success criteria tagged with links for levels A and AA and sufficient and failure techniques for the technologies: HTML, CSS, ARIA, Client-side Scripting, and Server-side Scripting.</marked>
+<mark>Selected Filters: WCAG 2.1: success criteria tagged with links for levels A and AA and sufficient and failure techniques for the technologies: HTML, CSS, ARIA, Client-side Scripting, and Server-side Scripting.</mark>
 
 ### 1. CS 1.4.1 - Use of Color (Level A)
 #### Sufficient Techniques
