@@ -42,6 +42,8 @@ Esta secção contém as **Técnicas suficientes, falhas e critérios de sucesso
 
 1. [G202: Ensuring keyboard control for all functionality](https://www.w3.org/WAI/WCAG21/Techniques/general/G202.html)
 2. Ensuring keyboard control by using one of the following techniques:
+   1. [H91: Using HTML form controls and links](https://www.w3.org/WAI/WCAG21/Techniques/html/H91.html)
+3. [G90: Providing keyboard-triggered event handlers](https://www.w3.org/WAI/WCAG21/Techniques/general/G90.html)   
    1. [SCR20: Using both keyboard and other device-specific functions](https://www.w3.org/WAI/WCAG21/Techniques/client-side-script/SCR20.html)
    2. [SCR35: Making actions keyboard accessible by using the onclick event of anchors and buttons](https://www.w3.org/WAI/WCAG21/Techniques/client-side-script/SCR35.html)
    3. [SCR2: Using redundant keyboard and mouse event handlers](https://www.w3.org/WAI/WCAG21/Techniques/client-side-script/SCR2.html)
@@ -79,23 +81,24 @@ Esta secção contém as **Técnicas suficientes, falhas e critérios de sucesso
 3. [H24: Providing text alternatives for the area elements of image maps](https://www.w3.org/WAI/WCAG21/Techniques/html/H24.html)
 4. Allowing the user to choose short or long link text using one of the techniques below:
    1. [G189: Providing a control near the beginning of the Web page that changes the link text](https://www.w3.org/WAI/WCAG21/Techniques/general/G189.html)
-    2. [SCR30: Using scripts to change the link text](https://www.w3.org/WAI/WCAG21/Techniques/client-side-script/SCR30.html)
-    3. [G53: Identifying the purpose of a link using link text combined with the text of the enclosing sentence](https://www.w3.org/WAI/WCAG21/Techniques/general/G53.html)
-    4. Providing a supplemental description of the purpose of a link using one of the following techniques:
-       1. [H33: Supplementing link text with the title attribute](https://www.w3.org/WAI/WCAG21/Techniques/html/H33.html)
-       2. [C7: Using CSS to hide a portion of the link text](https://www.w3.org/WAI/WCAG21/Techniques/css/C7.html)
-    5. Identifying the purpose of a link using link text combined with programmatically determined link context using one of the following techniques:
-       1. [ARIA7: Using aria-labelledby for link purpose](https://www.w3.org/WAI/WCAG21/Techniques/aria/ARIA7.html)
-       2. [H77: Identifying the purpose of a link using link text combined with its enclosing list item](https://www.w3.org/WAI/WCAG21/Techniques/html/H77.html)
-       3. [H78: Identifying the purpose of a link using link text combined with its enclosing paragraph](https://www.w3.org/WAI/WCAG21/Techniques/html/H78.html)
-       4. [H79: Identifying the purpose of a link in a data table using the link text combined with its enclosing table cell and associated table header cells](https://www.w3.org/WAI/WCAG21/Techniques/html/H79.html)
-       5. [H81: Identifying the purpose of a link in a nested list using link text combined with the parent list item under which the list is nested](https://www.w3.org/WAI/WCAG21/Techniques/html/H81.html)
-       6. [G91: Providing link text that describes the purpose of a link](https://www.w3.org/WAI/WCAG21/Techniques/general/G91.html)
+   2. [SCR30: Using scripts to change the link text](https://www.w3.org/WAI/WCAG21/Techniques/client-side-script/SCR30.html)
+5. [G53: Identifying the purpose of a link using link text combined with the text of the enclosing sentence](https://www.w3.org/WAI/WCAG21/Techniques/general/G53.html)
+6. Providing a supplemental description of the purpose of a link using one of the following techniques:
+   1. [H33: Supplementing link text with the title attribute](https://www.w3.org/WAI/WCAG21/Techniques/html/H33.html)
+   2. [C7: Using CSS to hide a portion of the link text](https://www.w3.org/WAI/WCAG21/Techniques/css/C7.html)
+7. Identifying the purpose of a link using link text combined with programmatically determined link context using one of the following techniques:
+   1. [ARIA7: Using aria-labelledby for link purpose](https://www.w3.org/WAI/WCAG21/Techniques/aria/ARIA7.html)
+   2. [H77: Identifying the purpose of a link using link text combined with its enclosing list item](https://www.w3.org/WAI/WCAG21/Techniques/html/H77.html)
+   3. [H78: Identifying the purpose of a link using link text combined with its enclosing paragraph](https://www.w3.org/WAI/WCAG21/Techniques/html/H78.html)
+   4. [H79: Identifying the purpose of a link in a data table using the link text combined with its enclosing table cell and associated table header cells](https://www.w3.org/WAI/WCAG21/Techniques/html/H79.html)
+   5. [H81: Identifying the purpose of a link in a nested list using link text combined with the parent list item under which the list is nested](https://www.w3.org/WAI/WCAG21/Techniques/html/H81.html)
+8. [G91: Providing link text that describes the purpose of a link](https://www.w3.org/WAI/WCAG21/Techniques/general/G91.html)
   
 ### Failures
 
 1. [F63: Failure of Success Criterion 2.4.4 due to providing link context only in content that is not related to the link](https://www.w3.org/WAI/WCAG21/Techniques/failures/F63.html)
 2. [F89: Failure of Success Criteria 2.4.4, 2.4.9 and 4.1.2 due to not providing an accessible name for an image which is the only content in a link](https://www.w3.org/WAI/WCAG21/Techniques/failures/F89.html)
+
 
 
 ## Referências
