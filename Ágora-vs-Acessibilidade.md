@@ -14,9 +14,10 @@
 
 ## Aspetos de acessibilidade a considerar
 
-## Técnicas suficientes, falhas e critérios de sucesso WCAG 2.1 (AA) aplicáveis a anchors
+Esta secção contém as *Técnicas suficientes, falhas e critérios de sucesso WCAG 2.1 (AA)* aplicáveis a elementos `anchors`
 
-1. CS 1.4.1 - Use of Color (Level A)
+## 1. CS 1.4.1 - Use of Color (Level A)
+
 - Sufficient Techniques
   - Situation A: If the color of particular words, backgrounds, or other content is used to indicate information:
     A. [G14: Ensuring that information conveyed by color differences is also available in text](https://www.w3.org/WAI/WCAG21/Techniques/general/G14.html)
