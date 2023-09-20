@@ -14,7 +14,7 @@
 
 ## Aspetos de acessibilidade a considerar
 
-Esta secção contém as *Técnicas suficientes, falhas e critérios de sucesso WCAG 2.1 (AA)* aplicáveis a elementos `anchors`
+Esta secção contém as **Técnicas suficientes, falhas e critérios de sucesso WCAG 2.1 (AA)** aplicáveis a elementos `anchors`
 
 ### 1. CS 1.4.1 - Use of Color (Level A)
 #### Sufficient Techniques
@@ -23,7 +23,7 @@ Esta secção contém as *Técnicas suficientes, falhas e critérios de sucesso 
 1. [G14: Ensuring that information conveyed by color differences is also available in text](https://www.w3.org/WAI/WCAG21/Techniques/general/G14.html)
 2. [G205: Including a text cue for colored form control labels](https://www.w3.org/WAI/WCAG21/Techniques/general/G205.html)
 3. [G182: Ensuring that additional visual cues are available when text color differences are used to convey information](https://www.w3.org/WAI/WCAG21/Techniques/general/G182.html)
-4. [**G183: Using a contrast ratio of 3:1 with surrounding text and providing additional visual cues on focus for links or controls where color alone is used to identify them**](https://www.w3.org/WAI/WCAG21/Techniques/general/G183.html)
+4. [*G183: Using a contrast ratio of 3:1 with surrounding text and providing additional visual cues on focus for links or controls where color alone is used to identify them*](https://www.w3.org/WAI/WCAG21/Techniques/general/G183.html)
 
 ##### Situation B: If color is used within an image to convey information:
 
