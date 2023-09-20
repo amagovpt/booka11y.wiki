@@ -12,6 +12,12 @@
 
 > Element (or anchor element), with its href attribute, creates a hyperlink to web pages, files, email addresses, locations in the same page, or anything else a URL can address.
 
+## Aspetos de acessibilidade a considerar (síntese)
+
+(...)
+
+
+
 ## Aspetos de acessibilidade a considerar resultantes das WCAG 2.1 (AA) Quick References
 
 Esta secção contém as **Técnicas suficientes, falhas e critérios de sucesso WCAG 2.1 (AA)** aplicáveis a elementos `anchors` / `link`. 
