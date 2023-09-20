@@ -99,7 +99,18 @@ Esta secção contém as **Técnicas suficientes, falhas e critérios de sucesso
 1. [F63: Failure of Success Criterion 2.4.4 due to providing link context only in content that is not related to the link](https://www.w3.org/WAI/WCAG21/Techniques/failures/F63.html)
 2. [F89: Failure of Success Criteria 2.4.4, 2.4.9 and 4.1.2 due to not providing an accessible name for an image which is the only content in a link](https://www.w3.org/WAI/WCAG21/Techniques/failures/F89.html)
 
+### 5. SC 2.5.3 Label in Name (Level A)
 
+#### Sufficient Techniques
+
+1. [G208: Including the text of the visible label as part of the accessible name](https://www.w3.org/WAI/WCAG21/Techniques/general/G208.html)
+2. [G211: Matching the accessible name to the visible label](https://www.w3.org/WAI/WCAG21/Techniques/general/G211.html)
+
+#### Failures
+
+1. [F96: Failure due to the accessible name not containing the visible label text](https://www.w3.org/WAI/WCAG21/Techniques/failures/F96.html)
+2. @@ Accessible name contains the visible label text, but the words of the visible label are not in the same order as they are in the visible label text
+3. @@ Accessible name contains the visible label text, but one or more other words are interspersed in the label
 
 ## Referências
 
