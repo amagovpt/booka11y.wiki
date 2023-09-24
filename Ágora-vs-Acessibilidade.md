@@ -26,7 +26,7 @@ Configuração do filtro usado em [How to Meet WCAG - Quick Reference](https://w
 
 <mark>Selected Filters: WCAG 2.1: success criteria tagged with links for levels A and AA and sufficient and failure techniques for the technologies: HTML, CSS, ARIA, Client-side Scripting, and Server-side Scripting.</mark>
 
-Técnicas e falhas descritas especificamente para o elemento ´anchor`:
+Critérios de Sucesso, Técnicas e Falhas descritas especificamente para o elemento ´anchor`:
 - 5 Critérios de Sucesso de nível A
 - 34 Técnicas
 - 11 Falhas
