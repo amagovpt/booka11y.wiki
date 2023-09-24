@@ -20,7 +20,7 @@
 
 ## Aspetos de acessibilidade a considerar resultantes das WCAG 2.1 (AA) Quick References
 
-Esta secção contém as **Técnicas suficientes, falhas e critérios de sucesso WCAG 2.1 (AA)** aplicáveis a elementos `anchors` / `link`. 
+Esta secção contém os **Critérios de Sucesso WCAG 2.1 (AA)** (normativo) aplicáveis a elementos `anchors` / `link`. A secção contém também as Técnicas, conhecidas, consideradas Suficientes para satisfazer estes Critérios de Sucesso, bem como as Falhas, conhecidas, que violam estes Critérios de Sucesso.
 
 Configuração do filtro usado em [How to Meet WCAG - Quick Reference](https://www.w3.org/WAI/WCAG21/quickref/?currentsidebar=%23col_customize&tags=links&levels=aaa&techniques=advisory&technologies=smil%2Cpdf%2Cflash%2Csl&showtechniques=141%2C211%2C243%2C244%2C253)
 
