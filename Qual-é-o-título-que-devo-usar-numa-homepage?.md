@@ -1,7 +1,9 @@
-Eu
-mas qual é o título principal de uma homepage de um sítio web?
+## Eu
 
-ChatGPT
+Qual é o título principal de uma homepage de um sítio web?
+
+## ChatGPT
+
 Determinar o título principal de uma homepage pode variar dependendo do conteúdo e do propósito do site. Em muitos casos, o título principal da homepage é o nome da empresa, organização ou serviço, especialmente se o site for usado principalmente como um ponto de entrada para a marca. Por exemplo, se o site pertence à empresa "ExemploTech", o título principal da homepage poderia ser simplesmente "ExemploTech".
 
 No entanto, algumas homepages podem ter um título mais descritivo que reflete o propósito ou o conteúdo principal do site. Isso pode ser particularmente verdadeiro para sites que oferecem uma variedade de serviços ou conteúdos. Nesses casos, o título principal da homepage pode ser uma frase que resuma o que os visitantes podem esperar encontrar no site.
