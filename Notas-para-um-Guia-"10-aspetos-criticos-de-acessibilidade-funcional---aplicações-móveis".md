@@ -1,9 +1,10 @@
 
-- Mobile Accessibility at W3C https://www.w3.org/WAI/standards-guidelines/mobile/
+- Mobile Accessibility at W3C  https://www.w3.org/WAI/standards-guidelines/mobile/
     - Mobile Accessibility: How WCAG 2.0 and Other W3C/WAI Guidelines Apply to Mobile
     - WCAG2ICT: Applying WCAG 2.0 to Non-Web Information and Communications Technologies
     - What’s New in WCAG 2.1
     - A. WCAG Techniques that apply to mobile https://www.w3.org/TR/mobile-accessibility-mapping/#wcag-techniques-that-apply-to-mobile
+- MCAG [Mobile Content Accessibility Guidelines](https://www.crlaborais.pt/centro-de-documentacao)
 
 ## Critérios de Sucesso e Técnicas aplicáveis aos conteúdos para  dispositivos móveis (falta 2.1 e falta integrar com os temas):
 
