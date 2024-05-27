@@ -2,9 +2,9 @@
 
 No que se refere ao contraste, há critérios de sucesso nas WCAG v2.1 para o "Contraste do Texto" (AA e AAA), e para o "Contraste de elementos Não Texto" (apenas AA).
 
-<p>Texto em tamanho normal tem de ter, pelo menos, contraste de 4.5:1.</p>
+<p style="font-size: 16pt">Texto em tamanho normal tem de ter, pelo menos, contraste de 4.5:1.</p>
 
-<p style="text-size: 18pt">Texto em tamanho grande tem de ter, pelo menos, contraste de 3:1.</p>
+<p style="font-size: 18pt">Texto em tamanho grande tem de ter, pelo menos, contraste de 3:1.</p>
 
 ## Contraste do Texto
 
