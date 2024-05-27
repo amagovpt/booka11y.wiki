@@ -31,10 +31,15 @@ O Critério de Sucesso 1.4.6 (AAA WCAG v2.1), designado de "Contraste (Melhorado
 
 ## Contraste de elementos Não Texto
 
-O Critério de Sucesso 1.4.11 das WCAG v2.1, designado de "Contraste de Não Texto", declara:
+O Critério de Sucesso 1.4.11 (AA WCAG v2.1), designado de "Contraste de Não Texto", declara:
 
+> A [apresentação](https://www.acessibilidade.gov.pt/wcag/#dfn-presentation) visual dos itens expressos abaixo têm um [rácio de contraste](https://www.acessibilidade.gov.pt/wcag/#dfn-contrast-ratio) de, pelo menos, 3:1 para com a(s) cor(es) adjacentes:
 
+> - Componentes da Interface de Utilizador: Informação visual necessária para identificar as [componentes da interface de utilizador](https://www.acessibilidade.gov.pt/wcag/#dfn-user-interface-components) e dos [estados](https://www.acessibilidade.gov.pt/wcag/#dfn-states), exceto para as componentes inativas ou onde a aparência da componente é determinada pelo agente de utilizador e não modificada pelo autor;
+
+> - Objetos Gráficos: As Partes de gráficos necessárias à compreensão do conteúdo, exceto quando é [essencial](https://www.acessibilidade.gov.pt/wcag/#dfn-essential) uma apresentação gráfica particular para transmitir a informação.
 
 ## Referências
 
-[Color Contrast and Accessibility](https://www.aditus.io/contrast-and-accessibility/)
+- [WCAG v2.1 - Diretrizes de Acessibilidade para Conteúdo Web](https://www.acessibilidade.gov.pt/wcag/)
+- [Color Contrast and Accessibility](https://www.aditus.io/contrast-and-accessibility/)
