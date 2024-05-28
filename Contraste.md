@@ -1,3 +1,10 @@
+sumário deste artigo:
+- Introdução
+- Contraste do Texto
+  - Conformidade AA
+  - Conformidade AAA
+- Contraste de elementos Não Texto (fundos de botões, cartões interativos, ...)
+
 ## Introdução
 
 No que se refere ao contraste, há critérios de sucesso nas WCAG v2.1 para o "Contraste do Texto" (AA e AAA), e para o "Contraste de elementos Não Texto" (apenas AA).
