@@ -3,7 +3,7 @@ sumário deste artigo:
 - [Contraste do Texto](https://github.com/amagovpt/booka11y/wiki/Contraste#contraste-do-texto)
   - [Conformidade AA](https://github.com/amagovpt/booka11y/wiki/Contraste#conformidade-aa)
   - [Conformidade AAA](https://github.com/amagovpt/booka11y/wiki/Contraste#conformidade-aaa)
-- [Contraste de elementos Não Texto (fundos de botões, cartões interativos, ...](https://github.com/amagovpt/booka11y/wiki/Contraste#contraste-de-elementos-n%C3%A3o-texto)
+- [Contraste de elementos Não Texto](https://github.com/amagovpt/booka11y/wiki/Contraste#contraste-de-elementos-n%C3%A3o-texto)
   - [Conformidade AA](https://github.com/amagovpt/booka11y/wiki/Contraste#conformidade-aa-1)
 
 ## Introdução
@@ -43,7 +43,7 @@ O Critério de Sucesso 1.4.6 (AAA WCAG v2.1), designado de "Contraste (Melhorado
 > - Texto em plano secundário: O texto ou as imagens de texto que são parte de uma [componente de interface de utilizador](https://www.acessibilidade.gov.pt/wcag/#dfn-user-interface-components) inativa, que são [pura decoração](https://www.acessibilidade.gov.pt/wcag/#dfn-pure-decoration), que não estão visíveis a ninguém ou que são parte de uma fotografia que contém outro conteúdo visual significante, não estão sujeitos a requisitos de contraste.
 > - Logótipos: O texto que é parte de um logótipo ou nome de marca não está sujeito a quaisquer requisitos
 
-## Contraste de elementos Não Texto
+## Contraste de elementos Não Texto (fundos de botões, cartões interativos, ...)
 
 ### Conformidade AA
 
