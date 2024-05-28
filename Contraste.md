@@ -1,9 +1,9 @@
 sumário deste artigo:
-- Introdução
-- Contraste do Texto
-  - Conformidade AA
-  - Conformidade AAA
-- Contraste de elementos Não Texto (fundos de botões, cartões interativos, ...)
+- [Introdução](https://github.com/amagovpt/booka11y/wiki/Contraste#introdu%C3%A7%C3%A3o)
+- [Contraste do Texto](https://github.com/amagovpt/booka11y/wiki/Contraste#contraste-do-texto)
+  - [Conformidade AA](https://github.com/amagovpt/booka11y/wiki/Contraste#conformidade-aa)
+  - [Conformidade AAA](https://github.com/amagovpt/booka11y/wiki/Contraste#conformidade-aaa)
+  - [Contraste de elementos Não Texto (fundos de botões, cartões interativos, ...](https://github.com/amagovpt/booka11y/wiki/Contraste#contraste-de-elementos-n%C3%A3o-texto)
 
 ## Introdução
 
