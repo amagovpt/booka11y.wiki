@@ -12,8 +12,14 @@ No que se refere ao contraste, há critérios de sucesso nas WCAG v2.1 para o "C
 
 Conclusões:
 
+Para o Texto:
+
 - Texto em tamanho normal tem de ter, pelo menos, contraste de 4.5:1. Se, em vez de AA se pretender uma conformidade AAA o valor passa para 7:1.
 - Texto em [tamanho grande](https://www.acessibilidade.gov.pt/wcag/#dfn-large-scale) (definição: 18 pontos ou, se negrito, 14 pontos) tem de ter, pelo menos, contraste de 3:1. Se, em vez de AA se pretender uma conformidade AAA o valor passa para 4.5:1.
+
+Para os elementos Não Texto:
+
+- tem de ter, pelo menos, contraste de 3:1 com as cores dos elementos adjacentes.
 
 ## Contraste do Texto
 
