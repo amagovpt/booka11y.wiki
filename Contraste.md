@@ -59,3 +59,4 @@ O Critério de Sucesso 1.4.11 (AA WCAG v2.1), designado de "Contraste de Não Te
 
 - [WCAG v2.1 - Diretrizes de Acessibilidade para Conteúdo Web](https://www.acessibilidade.gov.pt/wcag/)
 - [Color Contrast and Accessibility](https://www.aditus.io/contrast-and-accessibility/)
+- [Artigo da WebAIM sobre Contrastes](https://webaim.org/articles/contrast/#sc1411)
