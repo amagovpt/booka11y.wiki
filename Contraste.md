@@ -4,6 +4,7 @@ sumário deste artigo:
   - [Conformidade AA](https://github.com/amagovpt/booka11y/wiki/Contraste#conformidade-aa)
   - [Conformidade AAA](https://github.com/amagovpt/booka11y/wiki/Contraste#conformidade-aaa)
 - [Contraste de elementos Não Texto (fundos de botões, cartões interativos, ...](https://github.com/amagovpt/booka11y/wiki/Contraste#contraste-de-elementos-n%C3%A3o-texto)
+  - [Conformidade AA](https://github.com/amagovpt/booka11y/wiki/Contraste#conformidade-aa-1)
 
 ## Introdução
 
