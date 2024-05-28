@@ -38,6 +38,10 @@ O Critério de Sucesso 1.4.6 (AAA WCAG v2.1), designado de "Contraste (Melhorado
 
 ## Contraste de elementos Não Texto
 
+### Conformidade AA
+
+Os elementos Não Texto têm apenas um nível de conformidade aplicável que é o ´AA´.
+
 O Critério de Sucesso 1.4.11 (AA WCAG v2.1), designado de "Contraste de Não Texto", declara:
 
 > A [apresentação](https://www.acessibilidade.gov.pt/wcag/#dfn-presentation) visual dos itens expressos abaixo têm um [rácio de contraste](https://www.acessibilidade.gov.pt/wcag/#dfn-contrast-ratio) de, pelo menos, 3:1 para com a(s) cor(es) adjacentes:
