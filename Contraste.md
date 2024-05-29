@@ -10,7 +10,7 @@ sumário deste artigo:
 
 No que se refere ao contraste, há critérios de sucesso nas WCAG v2.1 para o "Contraste do Texto" (AA e AAA), e para o "Contraste de elementos Não Texto" (apenas AA).
 
-Conclusões:
+Em síntese, podemos concluir.
 
 Para o Texto:
 
