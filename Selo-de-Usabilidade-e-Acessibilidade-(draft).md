@@ -37,4 +37,10 @@ O conjunto de requisitos para obter o Selo Prata é formado pelas mesmas exigên
 
 ## Selo Ouro
 
-"O algodão não engana?". Será que a implementação de requisitos de acessibilidade e usabilidade é suficiente para respondermos às necessidades dos nossos utilizadores? Não é uma questão de pormos o nosso trabalho de implementação de requisitos em causa, mas os estudos de usabilidade permitem-nos afinar múltiplos aspetos.
+"O algodão não engana?". Será que a implementação de requisitos de acessibilidade e usabilidade é suficiente para respondermos às necessidades dos nossos utilizadores? É importante não esquecer que estamos a trabalhar com um conjunto de requisitos reduzido. Os estudos com utilizadores, nomeadamente com os potenciais utilizadores do nosso produto ou serviço, permitem-nos afinar múltiplos aspetos. Não é uma questão de pormos o nosso trabalho de implementação de requisitos em causa.
+
+(...)
+
+## Declarar que estamos a cumprir com os requisitos de acessibilidade
+
+Um dos instrumentos mais importantes da Diretiva da Acessibilidade Web é a Declaração de Acessibilidade. (...)
