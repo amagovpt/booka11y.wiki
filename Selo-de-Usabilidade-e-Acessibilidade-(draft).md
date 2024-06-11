@@ -4,7 +4,7 @@ Foi com este objetivo que a Agência para a Modernização Administrativa (AMA) 
 
 O conjunto de requisitos que compõe o Selo foi dividido em 3 grandes grupos. O primeiro com foco no "Conteúdo" (Selo Bronze); o segundo com foco nas componentes transacionais (Selo Prata); o terceiro com foco nos utilizadores (Selo Ouro). Enquanto que no Selo Bronze e Prata estamos no verdadeiro campo aplicacional de requisitos de acessibilidade e de usabilidade já conhecidos, já estabelecidos, o Selo Ouro, permite percecionar até que ponto "os nossos utilizadores" conseguem usar e realizar as tarefas dos serviços públicos postos à disposição.
 
-<img width="953" alt="Matriz 3 por 5 representativa do esquema de requisitos do Selo de Usabilidade e Acessibilidade" src="https://github.com/amagovpt/booka11y/assets/27677125/c98f94af-d1fd-4bf8-a6d1-27f96b67656c">
+<img style="width:100%" alt="Matriz 3 por 5 representativa do esquema de requisitos do Selo de Usabilidade e Acessibilidade" src="https://github.com/amagovpt/booka11y/assets/27677125/c98f94af-d1fd-4bf8-a6d1-27f96b67656c">
 Fig. 1: Esquema de requisitos do Selo de Usabilidade e Acessibilidade.
 
 Em síntese e aproveitando para descrever o diagrama anterior, estamos perante um esquema de requisitos composto por uma matriz de 3 linhas por 5 colunas. Em linha o tipo de Selo: Bronze. Prata e Ouro. Em coluna, os 5 conjuntos de requisitos, representados por círculos, a saber:
