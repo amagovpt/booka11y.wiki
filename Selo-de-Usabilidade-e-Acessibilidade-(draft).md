@@ -1,18 +1,39 @@
-Em 2018, com a publicação do DL n.º 83/2018, e a obrigatoriedade do cumprimento dos requisitos de acessibilidade por todos os sítios Web e aplicações móveis da Administração Pública, o Governo Português considerou oportuno juntar às preocupações com a acessibilidade também as preocupações com a usabilidade. Colocar o utilizador - o cidadão - no centro do desenvolvimento de serviços públicos online significa isso mesmo - adoção de práticas de acessibilidade e usabilidade digital que elevem a qualidad das interfaces e dos conteúdos disponiblizados via Internet.
+Em 2018, com a publicação do DL n.º 83/2018, e a obrigatoriedade de todos os organismos públicos cumprirem com os requisitos de acessibilidade na construção dos seus sítios Web e e das suas aplicações móveis, o Governo Português considerou oportuno juntar às preocupações com a acessibilidade alguns requisitos de usabilidade. Colocar o utilizador - o cidadão - no centro do desenvolvimento dos serviços públicos online significa isso mesmo - adoção de práticas de acessibilidade e usabilidade digital que elevem a qualidade das interfaces e conteúdos disponibilizados via Internet.
 
-Foi com este objetivo que a AMA e o INR criaram o Selo de Usabilidade e Acessibilidade. Por um lado a adoção da norma de acessibilidade WCAG 2.1 (AA) que resultou da transposição de Diretivas da União Europeia e que tem, para a Administração Pública Portuguesa, caráter legal obrigatório, e, por outro lado, a adoção de um conjunto mínimo de requisitos de usabilidade, internacionalmente usados e que caraterizam interfaces e conteúdos de qualidade.
+Foi com este objetivo que a Agência para a Modernização Administrativa (AMA) e o Instituto Nacional para a Reabilitação (INR) criaram o Selo de Usabilidade e Acessibilidade. Por um lado a adoção da norma de acessibilidade WCAG 2.1 (AA) que resultou da transposição da Diretiva da Acessibilidade (Diretiva n.º 2016/2102) e que tem, para todos os Estados-Membros da UE, caráter legal obrigatório. Por outro lado, a adoção de um conjunto mínimo de requisitos de usabilidade, internacionalmente usados e que conferem qualidade às interfaces e conteúdos digitais.
 
-O conjunto de requisitos que compõe o Selo foi dividido em 3 grandes grupos. O primeiro com foco no "Conteúdo" (Selo Bronze); o segundo com foco nas componentes transacionais (Selo Prata); o terceiro com foco nos utilizadores (Selo Ouro). Enquanto que no Selo Bronze e Prata estamos no verdadeiro campo aplicacional de requisitos de acessibilidade e de usabilidade já conhecidos, já estabelecidos, o Selo Ouro, permite percepcionar até que ponto "os nossos utilizadores" conseguem usar e realizar as tarefas dos serviços públicos postos à disposição.
+O conjunto de requisitos que compõe o Selo foi dividido em 3 grandes grupos. O primeiro com foco no "Conteúdo" (Selo Bronze); o segundo com foco nas componentes transacionais (Selo Prata); o terceiro com foco nos utilizadores (Selo Ouro). Enquanto que no Selo Bronze e Prata estamos no verdadeiro campo aplicacional de requisitos de acessibilidade e de usabilidade já conhecidos, já estabelecidos, o Selo Ouro, permite percecionar até que ponto "os nossos utilizadores" conseguem usar e realizar as tarefas dos serviços públicos postos à disposição.
+
+<img width="953" alt="Matriz 3 por 5 representativa do esquema de requisitos do Selo de Usabilidade e Acessibilidade" src="https://github.com/amagovpt/booka11y/assets/27677125/c98f94af-d1fd-4bf8-a6d1-27f96b67656c">
+Fig. 1: Esquema de requisitos do Selo de Usabilidade e Acessibilidade.
+
+Em síntese e aproveitando para descrever o diagrama anterior, estamos perante um esquema de requisitos composto por uma matriz de 3 linhas por 5 colunas. Em linha o tipo de Selo: Bronze. Prata e Ouro. Em coluna, os 5 conjuntos de requisitos, representados por círculos, a saber:
+- 1º conjunto: requisitos WCAG 2.1 (AA) existentes num validador automatizado;
+- 2º conjunto: lista de requisitos "10 aspetos críticos de acessibilidade digital"
+- 3º conjunto: lista de requisitos "Conteúdo"
+- 4º conjunto: lista de requisitos "Transação"
+- 5º conjunto: Testes de usabilidade
+
+Assim:
+- para o Selo Bronze temos a observar o 1º, o 2º e o 3º conjuntos de requisitos.
+- para o Selo Prata temos a observar o 1º, o 2º, o 3º e o 4º conjuntos de requisitos.
+- para o Selo Ouro temos a observar o 1º, o 2º, o 3º, o 4º e o 5º conjuntos de requisitos.
+
+O diagrama ainda nos revela outra categorização. O 1º e o 2º conjunto de requisitos são requisitos de acessibilidade. O 3º e o 4º conjunto de requisitos são requisitos de usabilidade. Por último, o 5º círculo são testes com utilizadores.
 
 ## Selo Bronze
 
-Assim, no caso do Selo Bronze, temos:
+Para o Selo Bronze há que satisfazer:
 
-### WCAG 2.1 (AA)
+- Requisitos WCAG 2.1 (AA) existentes num validador automatizado;
+- Lista de requisitos "10 aspetos críticos de acessibilidade digital";
+- Lista de requisitos "Conteúdo".
 
-A necessidade que os sítios Web e as aplicações móveis satisfação o conjunto de requisitos que compõem o nível de conformidade 'AA' das Diretrizes de Acessibilidade para Conteúdo Web - WCAG 2.1 (AA).
+### Requisitos WCAG 2.1 (AA) existentes num validador automatizado
 
-Da leitura estrita da legislação, nomeadamente ao nível das Diretivas da União Europeia, isto significa observar e cumprir este objetivo em todas as páginas que compõem os sítios Web ou as aplicações móveis, incluíndo todo o tipo de documentos, neles ou nelas, disponibilizados.
+A necessidade que os sítios Web e as aplicações móveis satisfação os requisitos que compõem o nível de conformidade 'AA' das Diretrizes de Acessibilidade para Conteúdo Web - WCAG 2.1 (AA).
+
+Da leitura estrita da legislação, nomeadamente ao nível das Diretivas da União Europeia, isto significa observar e cumprir este objetivo em todas as páginas que compõem os sítios Web ou as aplicações móveis, incluindo todo o tipo de documentos, neles ou nelas, disponibilizados.
 
 A leitura estrita da legislação não contempla falhas e olha, principalmente para as práticas de acessibilidade não como uma melhoria, mas uma obrigação que deve ser sempre contemplada por quem desenha, programa e implementa serviços públicos online.
 
@@ -20,8 +41,11 @@ Já o legislador nacional, na transposição efetuada, desenhou um esquema de mo
 
 Assim, tendo em conta a legislação portuguesa, podemos dizer que estamos em conformidade WCAG 2.1 (AA) quando evidenciamos que, no mínimo:
 
-- a amostra composta pela Homepage, mais todas as páginas a esta ligadas e que pertencem ao domínio do sítio Web passam na bateria de testes de um validador de práticas de acessibilidade configurado para as WCAG 2.1 (AA);
-- observando 10 aspetos do nosso sítio Web ou aplicação móvel conseguimos evidenciar, quando aplicável, que os mesmos estão satisfeitos. Quais são esses 10 aspetos? O legislador diz que a AMA nos pode ajudar e foi por isso que a AMA produziu a lista de requisitos "10 aspetos críticos de acessibilidade funcional". 
+- As páginas passam a bateria de testes WCAG 2.1 (AA) de um validador automatizado de práticas de acessibilidade. No mínimo temos de evidenciar que todas as páginas da amostra passam. Amostra composta pela Homepage mais todas as páginas, pertencentes ao domínio, a esta ligadas.
+
+E ainda: 
+
+- Satisfação da lista de requisitos "10 aspetos críticos de acessibilidade funcional". A evidência da satisfação tem de ser feita através de análise pericial, humana, requisito a requisito.
 
 De acordo com a legislação portuguesa, evidenciando os dois passos anteriores cumprimos o nobre objetivo de satisfazer os requisitos das WCAG 2.1 (AA).
 
@@ -33,11 +57,11 @@ Ainda se recordam do objetivo do Governo Português aproveitar a oportunidade pa
 
 ## Selo Prata
 
-O conjunto de requisitos para obter o Selo Prata é formado pelas mesmas exigências do selo Bronze, às quais se adicionou mais um conjunto de requisitos de usabilidade relacionados com aspetos transacionais, nomeadamente relacionados com a interação com formulários. Chamou-se a essa lista de requisitos: "Transacional".
+O conjunto de requisitos para obter o Selo Prata é formado pelas mesmas exigências do selo Bronze, às quais se adicionou mais um conjunto de requisitos de usabilidade relacionados com aspetos transacionais, nomeadamente relacionados com a interação com formulários. Chamou-se a essa lista de requisitos "Transacção".
 
 ## Selo Ouro
 
-"O algodão não engana?". Será que a implementação de requisitos de acessibilidade e usabilidade é suficiente para respondermos às necessidades dos nossos utilizadores? É importante não esquecer que estamos a trabalhar com um conjunto de requisitos reduzido. Os estudos com utilizadores, nomeadamente com os potenciais utilizadores do nosso produto ou serviço, permitem-nos afinar múltiplos aspetos. Não é uma questão de pormos o nosso trabalho de implementação de requisitos em causa.
+"O algodão não engana?". Será que a implementação dos requisitos de acessibilidade e de usabilidade atrás referidos é suficiente para respondermos às necessidades dos nossos utilizadores? É importante não esquecer que estamos a trabalhar com um conjunto de requisitos reduzido. Os estudos com utilizadores, nomeadamente com os potenciais utilizadores do nosso produto ou serviço, permitem-nos afinar múltiplos aspetos. Não é uma questão de pormos o nosso trabalho de implementação de requisitos em causa.
 
 (...)
 
