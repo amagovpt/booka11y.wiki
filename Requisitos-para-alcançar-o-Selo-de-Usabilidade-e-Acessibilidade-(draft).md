@@ -17,34 +17,42 @@ Fig. 1: Esquema de requisitos do Selo de Usabilidade e Acessibilidade.
 
 No diagrama da figura 1 é possível observar uma espécie de matriz composta por 3 linhas e 5 colunas. As 3 linhas correspondem aos 3 tipos de selos existentes, a que pode concorrer: selo Bronze, Prata e Ouro. Em cada coluna encontra-se 1 conjunto de requisitos, num total de 5, a saber:
 
-- 1º conjunto: requisitos WCAG 2.1 (AA) existentes num validador automatizado;
-- 2º conjunto: lista de requisitos "10 aspetos críticos de acessibilidade digital"
+- 1º conjunto: requisitos WCAG 2.1 (AA) existentes na bateria de testes de um validador automatizado;
+- 2º conjunto: lista de requisitos "10 aspetos críticos de acessibilidade funcional"
 - 3º conjunto: lista de requisitos "Conteúdo"
 - 4º conjunto: lista de requisitos "Transação"
 - 5º conjunto: Testes de usabilidade
 
-Os 5 conjuntos de requisitos estão agrupados em 3 categorias: requisitos de acessibilidade, requisitos de usabilidade e testes com utilizadores. 
+Os 5 conjuntos estão agrupados em 3 categorias: requisitos de acessibilidade, requisitos de usabilidade e testes com utilizadores. 
+
+### Selo Bronze
 
 Assim:
 
 Se pretende concorrer a Selo Bronze, tem de satisfazer os três primeiros conjuntos de requisitos:
-- 1º conjunto: requisitos WCAG 2.1 (AA) existentes num validador automatizado;
-- 2º conjunto: lista de requisitos "10 aspetos críticos de acessibilidade digital"
+- 1º conjunto: requisitos WCAG 2.1 (AA) existentes na bateria de testes de um validador automatizado;
+- 2º conjunto: lista de requisitos "10 aspetos críticos de acessibilidade funcional"
 - 3º conjunto: lista de requisitos "Conteúdo"
 
-Os dois primeiros conjuntos pertencem à categoria de requisitos de acessibilidade. São uma obrigação legal (derivam d oDL n.º 83/2018). A estes dois conjuntos de requisitos de acessibilidade juntou-se um terceiro conjunto de requisitos de usabilidade com foco nos "conteudos".
+Os dois primeiros conjuntos de requisitos pertencem à categoria de requisitos de acessibilidade. São uma obrigação legal, expressa no DL n.º 83/2018, e resultam da transposição da Diretiva Comunitária sobre acessibilidade dos sítios Web e aplicações móveis (Diretiva n.º 2016/2102). 
+
+À acessibilidade juntou-se um conjunto de requisitos de usabilidade com foco no "Conteúdo".
+
+### Selo Prata
 
 Se pretende concorrer a Selo Prata, tem de satisfazer os quatro primeiros conjuntos de requisitos:
-- 1º conjunto: requisitos WCAG 2.1 (AA) existentes num validador automatizado;
-- 2º conjunto: lista de requisitos "10 aspetos críticos de acessibilidade digital"
+- 1º conjunto: requisitos WCAG 2.1 (AA) existentes na bateria de testes de um validador automatizado;
+- 2º conjunto: lista de requisitos "10 aspetos críticos de acessibilidade funcional"
 - 3º conjunto: lista de requisitos "Conteúdo"
 - 4º conjunto: lista de requisitos "Transação"
 
 Como pode observar, passar de Bronze para Prata significa acrescentar um conjunto de requisitos de usabilidade relacionados com as componentes de "transação" do sitio Web ou aplicação móvel.
 
+### Selo Ouro
+
 Se pretende concorrer a Selo Ouro, tem de satisfazer os cinco conjuntos de requisitos:
-- 1º conjunto: requisitos WCAG 2.1 (AA) existentes num validador automatizado;
-- 2º conjunto: lista de requisitos "10 aspetos críticos de acessibilidade digital"
+- 1º conjunto: requisitos WCAG 2.1 (AA) existentes na bateria de testes de um validador automatizado;
+- 2º conjunto: lista de requisitos "10 aspetos críticos de acessibilidade funcional"
 - 3º conjunto: lista de requisitos "Conteúdo"
 - 4º conjunto: lista de requisitos "Transação"
 - 5º conjunto: Testes de usabilidade
