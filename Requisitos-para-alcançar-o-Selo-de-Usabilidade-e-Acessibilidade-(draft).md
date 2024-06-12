@@ -24,7 +24,7 @@ O Selo identifica, distingue e põe em evidência todos aqueles que seguem as bo
 
 ## Esquema de requisitos do Selo
 
-<img style="width:100%" alt="Matriz 3 por 5 representativa do esquema de requisitos do Selo de Usabilidade e Acessibilidade" src="https://github.com/amagovpt/booka11y/assets/27677125/90ca57ed-c515-4ebd-ab0c-e5addd781c76">
+<img style="width:100%" alt="Matriz 3 por 5 representativa do esquema de requisitos do Selo de Usabilidade e Acessibilidade" src="https://github.com/amagovpt/booka11y/assets/27677125/ff46e1f4-0399-4355-86c0-bc4a3778d54e">
 
 Fig. 1: Esquema de requisitos do Selo de Usabilidade e Acessibilidade.
 
