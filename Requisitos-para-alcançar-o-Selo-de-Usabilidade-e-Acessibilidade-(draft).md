@@ -47,11 +47,11 @@ Se pretende concorrer a Selo Ouro, tem de satisfazer os cinco conjuntos de requi
 - 4º conjunto: lista de requisitos "Transação"
 - 5º conjunto: Testes de usabilidade
 
-O Selo Ouro corresponde ao nível mais exigente e por isso significa satisfazer todo o esquema de requisitos do Selo. Se observar os níveis anteriores, passar de Prata para Ouro significa, na prática, acrescentar ao esquema do nível anterior os "Testes de Usabilidade".
+O Selo Ouro corresponde ao nível mais exigente e por isso significa satisfazer todo o esquema de requisitos do Selo. Podemos também concluir que para passar de Prata para Ouro basta, na prática, acrescentar ao esquema do nível anterior, o Prata, os "Testes de Usabilidade".
 
 ## Declaração de acessibilidade
 
-Devo enviar toda esta informação por email para a AMA? Em que formato?
+Para efetuar uma candidatura ao Selo, devo enviar toda esta informação por email para a AMA? Em que formato?
 
 Não deve enviar à AMA nenhum email. Por lei (DL n.º 83/2018) todos os sítios Web e aplicações móveis devem publicar uma página correspondente à sua Declaração de Acessibilidade.
 
@@ -60,4 +60,16 @@ Diz a lei que:
 - no caso dos sítios Web, a Declaração de Acessibilidade deve figurar no endereço https://endereço-do-sítio-Web/acessibilidade/ e deve existir, no mínimo, um link na <em lang="en">homepage</em> para esta declaração.
 - no caso das aplicações móveis, ela deve estar publicada no sítio Web da entidade à qual pertence e deve existir, no mínimo, um link na página de ajuda da aplicação e/ou na ficha da aplicação existente na loja online.
 
-(...)
+A Declaração de Acessibilidade contempla, no essencial duas coisas: 
+
+- por uma lado, ela contempla a declaração da entidade face aos requisitos de acessibilidade, e;
+- por outro lado, ela anexa um conjunto de documentação que evidencia o trabalho que a entidade efetuou ou vai efetuar para satisfazer os requisitos de acessibilidade.
+
+Significa isto que, não basta dizer algo como "Declaro por minha honra que este sítio Web ou esta aplicação móvel está em conformidade para com os requisitos de acessibilidade". É preciso evidenciar que, efetivamente, se passa em todos os requisitos aplicáveis.
+
+A AMA disponibiliza para o efeito:
+
+- o modelo da Declaração de Acessibilidade, ou melhor, o gerador que cria a Declaração segundo o modelo, e;
+- as folhas para recolha de evidências de cada requisito.
+
+Basta criar a Declaração, anexar toda a documentação que evidencia o trabalho levado a efeito e publicar online. Para efetuar a candidatura só tem de ir a Candidatura ao Selo de Usabilidade e Acessibilidade e, basicamente, dizer-nos onde está a Declaração que acabou de publicar e dizer qual é o nível ao qual pretende submeter a sua candidatura: Selo Bronze, Prata ou Ouro. O resto é connosco! 
