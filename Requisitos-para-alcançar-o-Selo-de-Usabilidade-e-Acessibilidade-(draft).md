@@ -23,20 +23,50 @@ No diagrama da figura 1 é possível observar uma espécie de matriz composta po
 - 4º conjunto: lista de requisitos "Transação"
 - 5º conjunto: Testes de usabilidade
 
-Os 5 conjuntos estão agrupados em 3 categorias: requisitos de acessibilidade, requisitos de usabilidade e testes com utilizadores. 
+Os 5 conjuntos estão agrupados em 3 categorias: (a) requisitos de acessibilidade, (b) requisitos de usabilidade e (c) testes com utilizadores.
 
-### Selo Bronze
+### Âmbito
+
+#### Acessibilidade
+
+Como se observa na figura 1, dos 5 conjuntos, representados no diagrama por 5 círculos, apenas os dois primeiros pertencem à acessibilidade. Ou seja:
+
+- 1º conjunto: requisitos WCAG 2.1 (AA) existentes na bateria de testes de um validador automatizado;
+- 2º conjunto: lista de requisitos "10 aspetos críticos de acessibilidade funcional"
+
+Como referido logo na abertura deste artigo, os requisitos da acessibilidade obrigatórios por lei, e porque estamos inseridos no espaço da União Europeia (UE), derivam da Norma Europeia EN 301 549. 
+
+Mesmo sabendo que os 2 conjuntos de requisitos correspondem "apenas" a um subconjunto dos requisitos constantes da Norma Europeia, o legislador português arriscou possibilitar a sua implementação. Porquê?
+
+Por um lado porque considerou demasiado pesada e pouco clara, ainda, as centenas de requisitos constantes da Norma Europeia e por outro porque procurava uma metodologia fácil de operacionalizar. O que seria mais fácil do que submeter uma amostra de páginas a um validador automatizado de práticas de acessibilidade? Não há nada mais fácil! É isso que é proposto com o 1º conjunto de requisitos. 
+
+Mas é tudo perfeito com esta primeira proposta? Não! Desde logo porque:
+- As baterias de testes dos validadores automatizados não abrangem o universo de requisitos WCAG 2.1 (AA) - os estudos indicam que no máximo conseguem analisar 30%; 
+- Os validadores automatizados estão sujeitos a efetuar falsos veredictos negativos e positivos - enganam-se com frequência;
+- Por várias razões não conseguem obter resultados de alguns sítios Web e, no campo das aplicações móveis são ainda muito fraquinhos.
+
+A resposta a todas estas fraquezas reveladas pelo 1º conjunto são encontradas na execução do 2º conjunto de requisitos. Este 2º conjunto de requisitos é para ser verificado por validadores humanos. Por este ser um trabalho altamente consumidor de horas de recursos humanos, as amostras de páginas e também o número de requisitos a observar têm tendência a ser reduzidos. É por isso que se reduziu a análise a 10 aspetos críticos que podem ser observáveis e evidenciados com uma dúzia de páginas, no máximo. Quem definiu a criticidade destes aspetos? A equipa de acessibilidade da AMA - que conta quase com 30 anos de experiência -, o próprio W3C ao publicar listas de verificação como a EasyCheck.
+
+#### Usabilidade
+
+O 3º e 4º conjunto de requisitos são também para serem verificados por validadores humanos e todos eles se referem a requisitos de usabilidade. 
+
+#### Testes
+
+O 5º conjunto faz referência à realização de testes com utilizadores ou testes de usabilidade.
+
+### Níveis
+
+#### Selo Bronze
 
 Assim, se pretende concorrer a Selo Bronze, tem de satisfazer os três primeiros conjuntos de requisitos:
 - 1º conjunto: requisitos WCAG 2.1 (AA) existentes na bateria de testes de um validador automatizado;
 - 2º conjunto: lista de requisitos "10 aspetos críticos de acessibilidade funcional"
 - 3º conjunto: lista de requisitos "Conteúdo"
 
-Os dois primeiros conjuntos de requisitos pertencem à categoria de requisitos de acessibilidade. São uma obrigação legal, expressa no DL n.º 83/2018, e resultam da transposição da Diretiva Comunitária sobre acessibilidade dos sítios Web e aplicações móveis (Diretiva n.º 2016/2102). 
-
 À acessibilidade juntou-se um conjunto de requisitos de usabilidade com foco no "Conteúdo".
 
-### Selo Prata
+#### Selo Prata
 
 Se pretende concorrer a Selo Prata, tem de satisfazer os quatro primeiros conjuntos de requisitos:
 - 1º conjunto: requisitos WCAG 2.1 (AA) existentes na bateria de testes de um validador automatizado;
@@ -46,7 +76,7 @@ Se pretende concorrer a Selo Prata, tem de satisfazer os quatro primeiros conjun
 
 Como pode observar, passar de Bronze para Prata significa acrescentar um conjunto de requisitos de usabilidade relacionados com as componentes de "transação" do sitio Web ou aplicação móvel.
 
-### Selo Ouro
+#### Selo Ouro
 
 Se pretende concorrer a Selo Ouro, tem de satisfazer os cinco conjuntos de requisitos:
 - 1º conjunto: requisitos WCAG 2.1 (AA) existentes na bateria de testes de um validador automatizado;
