@@ -6,7 +6,7 @@ Se os requisitos de acessibilidade já são uma obrigação legal porque surgiu 
 
 Foi com este objetivo que a Agência para a Modernização Administrativa (AMA) e o Instituto Nacional para a Reabilitação (INR) criaram o Selo de Usabilidade e Acessibilidade. Um Selo que reúne requisitos de duas esferas técnicas que promovem uma melhor experiência do utilização: a acessibilidade e a usabilidade.
 
-O Selo identifica, distingue e põe em evidência todos aqueles que seguem as boas práticas de acessibilidade, algo a que todos os Estados-Membros da UE estão hoje em dia obrigados por lei, mas também todos os que observam requisitos de usabilidade com vista a promover uma melhor experiência de utilização dos serviços públicos digitais.  
+O Selo identifica, distingue e põe em evidência todos aqueles que seguem as boas práticas de acessibilidade, algo a que todos os Estados-Membros da UE estão hoje em dia obrigados por lei, mas também todos os que observam requisitos de usabilidade. Esta última, uma singularidade do Estado Português. 
 
 ## Esquema de requisitos do Selo
 
