@@ -1,3 +1,17 @@
+menu de conteúdos do presente artigo:
+
+- [Porque surgiu o Selo?](https://github.com/amagovpt/booka11y/wiki/Requisitos-para-alcan%C3%A7ar-o-Selo-de-Usabilidade-e-Acessibilidade-(draft)#porque-surgiu-o-selo)
+- [Esquema de requisitos do Selo](https://github.com/amagovpt/booka11y/wiki/Requisitos-para-alcan%C3%A7ar-o-Selo-de-Usabilidade-e-Acessibilidade-(draft)#esquema-de-requisitos-do-selo)
+  - [Âmbito técnico dos requisitos](https://github.com/amagovpt/booka11y/wiki/Requisitos-para-alcan%C3%A7ar-o-Selo-de-Usabilidade-e-Acessibilidade-(draft)#%C3%A2mbito-t%C3%A9cnico-dos-requisitos)
+    - [Acessibilidade](https://github.com/amagovpt/booka11y/wiki/Requisitos-para-alcan%C3%A7ar-o-Selo-de-Usabilidade-e-Acessibilidade-(draft)#acessibilidade)
+    - [Usabilidade](https://github.com/amagovpt/booka11y/wiki/Requisitos-para-alcan%C3%A7ar-o-Selo-de-Usabilidade-e-Acessibilidade-(draft)#usabilidade)
+    - [Testes](https://github.com/amagovpt/booka11y/wiki/Requisitos-para-alcan%C3%A7ar-o-Selo-de-Usabilidade-e-Acessibilidade-(draft)#testes)
+  - [Níveis dos requisitos](https://github.com/amagovpt/booka11y/wiki/Requisitos-para-alcan%C3%A7ar-o-Selo-de-Usabilidade-e-Acessibilidade-(draft)#n%C3%ADveis-dos-requisitos)
+    - [Selo Bronze](https://github.com/amagovpt/booka11y/wiki/Requisitos-para-alcan%C3%A7ar-o-Selo-de-Usabilidade-e-Acessibilidade-(draft)#selo-bronze)
+    - [Selo Prata](https://github.com/amagovpt/booka11y/wiki/Requisitos-para-alcan%C3%A7ar-o-Selo-de-Usabilidade-e-Acessibilidade-(draft)#selo-prata)
+    - [Selo Ouro](https://github.com/amagovpt/booka11y/wiki/Requisitos-para-alcan%C3%A7ar-o-Selo-de-Usabilidade-e-Acessibilidade-(draft)#selo-ouro)
+- [Candidatura](https://github.com/amagovpt/booka11y/wiki/Requisitos-para-alcan%C3%A7ar-o-Selo-de-Usabilidade-e-Acessibilidade-(draft)#candidatura)
+
 ## Porque surgiu o Selo?
 
 Em 2018, com a publicação do [DL n.º 83/2018](https://www.acessibilidade.gov.pt/blogue/categoria-acessibilidade/dl-n-o-83-2018-acessibilidade-dos-sitios-web-e-das-aplicacoes-moveis/) os sítios Web e aplicações móveis de organismos públicos passaram a estar obrigados a cumprir com os [requisitos de acessibilidade da Norma Europeia EN 301 549](https://digital-strategy.ec.europa.eu/en/policies/latest-changes-accessibility-standard#requirements-all) - o mesmo é dizer com as Diretrizes de Acessibilidade para Conteúdo Web do W3C, internacionalmente conhecidas por [WCAG 2.1 (AA)](https://www.acessibilidade.gov.pt/wcag/).
