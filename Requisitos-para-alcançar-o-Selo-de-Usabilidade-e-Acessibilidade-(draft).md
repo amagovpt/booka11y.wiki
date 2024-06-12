@@ -1,6 +1,6 @@
 ## Porque surgiu o Selo?
 
-Em 2018, com a publicação do DL n.º 83/2018 os sítios Web e aplicações móveis de organismos públicos passaram a estar obrigados a cumprir com os requisitos de acessibilidade da Norma Europeia EN 301 549 - o mesmo é dizer com as Diretrizes de Acessibilidade para Conteúdo Web do W3C, internacionalmente conhecidas por WCAG 2.1 (AA).
+Em 2018, com a publicação do [DL n.º 83/2018](https://www.acessibilidade.gov.pt/blogue/categoria-acessibilidade/dl-n-o-83-2018-acessibilidade-dos-sitios-web-e-das-aplicacoes-moveis/) os sítios Web e aplicações móveis de organismos públicos passaram a estar obrigados a cumprir com os [requisitos de acessibilidade da Norma Europeia EN 301 549]() - o mesmo é dizer com as Diretrizes de Acessibilidade para Conteúdo Web do W3C, internacionalmente conhecidas por WCAG 2.1 (AA).
 
 Se os requisitos de acessibilidade já são uma obrigação legal porque surgiu o Selo? Após a publicação do DL n.º 83/2018, o Governo Português considerou oportuno adicionar às preocupações com a acessibilidade alguns requisitos de usabilidade. Colocar o utilizador - o cidadão - no centro do desenvolvimento dos serviços públicos online significa isso mesmo: adotar práticas de acessibilidade e de usabilidade digital que elevem a qualidade das interfaces e conteúdos disponibilizados na Internet. Serviços mais inclusivos, mas também mais eficazes, mais eficientes e que satisfaçam as necessidades dos utilizadores.
 
@@ -25,7 +25,7 @@ No diagrama da figura 1 é possível observar uma espécie de matriz composta po
 
 Os 5 conjuntos estão agrupados em 3 categorias: (a) requisitos de acessibilidade, (b) requisitos de usabilidade e (c) testes com utilizadores.
 
-### Âmbito
+### Âmbito técnico dos requisitos
 
 #### Acessibilidade
 
@@ -55,7 +55,7 @@ O 3º e 4º conjunto de requisitos são também para serem verificados por valid
 
 O 5º conjunto faz referência à realização de testes com utilizadores ou testes de usabilidade.
 
-### Níveis
+### Níveis dos requisitos
 
 #### Selo Bronze
 
@@ -87,7 +87,7 @@ Se pretende concorrer a Selo Ouro, tem de satisfazer os cinco conjuntos de requi
 
 O Selo Ouro corresponde ao nível mais exigente e por isso significa satisfazer todo o esquema de requisitos do Selo. Podemos também concluir que para passar de Prata para Ouro basta, na prática, acrescentar ao esquema do nível anterior, o Prata, os "Testes de Usabilidade".
 
-## Declaração de acessibilidade
+## Candidatura
 
 Para efetuar uma candidatura ao Selo, devo enviar toda esta informação por email para a AMA? Em que formato?
 
