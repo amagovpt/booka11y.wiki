@@ -27,9 +27,7 @@ Os 5 conjuntos estão agrupados em 3 categorias: requisitos de acessibilidade, r
 
 ### Selo Bronze
 
-Assim:
-
-Se pretende concorrer a Selo Bronze, tem de satisfazer os três primeiros conjuntos de requisitos:
+Assim, se pretende concorrer a Selo Bronze, tem de satisfazer os três primeiros conjuntos de requisitos:
 - 1º conjunto: requisitos WCAG 2.1 (AA) existentes na bateria de testes de um validador automatizado;
 - 2º conjunto: lista de requisitos "10 aspetos críticos de acessibilidade funcional"
 - 3º conjunto: lista de requisitos "Conteúdo"
