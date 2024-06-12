@@ -1,13 +1,32 @@
-Em 2018, com a publicação do DL n.º 83/2018, e a obrigatoriedade de todos os organismos públicos cumprirem com os requisitos de acessibilidade na construção dos seus sítios Web e e das suas aplicações móveis, o Governo Português considerou oportuno juntar às preocupações com a acessibilidade alguns requisitos de usabilidade. Colocar o utilizador - o cidadão - no centro do desenvolvimento dos serviços públicos online significa isso mesmo - adoção de práticas de acessibilidade e usabilidade digital que elevem a qualidade das interfaces e conteúdos disponibilizados via Internet.
+## Porque surgiu o Selo?
 
-Foi com este objetivo que a Agência para a Modernização Administrativa (AMA) e o Instituto Nacional para a Reabilitação (INR) criaram o Selo de Usabilidade e Acessibilidade. Por um lado a adoção da norma de acessibilidade WCAG 2.1 (AA) que resultou da transposição da Diretiva da Acessibilidade (Diretiva n.º 2016/2102) e que tem, para todos os Estados-Membros da UE, caráter legal obrigatório. Por outro lado, a adoção de um conjunto mínimo de requisitos de usabilidade, internacionalmente usados e que conferem qualidade às interfaces e conteúdos digitais.
+Em 2018, com a publicação do DL n.º 83/2018 os sítios Web e aplicações móveis de organismos públicos passaram a estar obrigados a cumprir com os requisitos de acessibilidade da Norma Europeia EN 301 549 - o mesmo é dizer com as Diretrizes de Acessibilidade para Conteúdo Web do W3C, internacionalmente conhecidas por WCAG 2.1 (AA).
 
-O conjunto de requisitos que compõe o Selo foi dividido em 3 grandes grupos. O primeiro com foco no "Conteúdo" (Selo Bronze); o segundo com foco nas componentes transacionais (Selo Prata); o terceiro com foco nos utilizadores (Selo Ouro). Enquanto que no Selo Bronze e Prata estamos no verdadeiro campo aplicacional de requisitos de acessibilidade e de usabilidade já conhecidos, já estabelecidos, o Selo Ouro, permite percecionar até que ponto "os nossos utilizadores" conseguem usar e realizar as tarefas dos serviços públicos postos à disposição.
+Se os requisitos de acessibilidade já são uma obrigação legal porque surgiu o Selo? Após a publicação do DL n.º 83/2018, o Governo Português considerou oportuno adicionar às preocupações com a acessibilidade alguns requisitos de usabilidade. Colocar o utilizador - o cidadão - no centro do desenvolvimento dos serviços públicos online significa isso mesmo: adotar práticas de acessibilidade e de usabilidade digital que elevem a qualidade das interfaces e conteúdos disponibilizados na Internet. Serviços mais inclusivos, mas também mais eficazes, mais eficientes e que satisfaçam as necessidades dos utilizadores.
+
+Foi com este objetivo que a Agência para a Modernização Administrativa (AMA) e o Instituto Nacional para a Reabilitação (INR) criaram o Selo de Usabilidade e Acessibilidade. Um Selo que reúne requisitos de duas esferas técnicas que promovem uma melhor experiência do utilização: a acessibilidade e a usabilidade.
+
+O Selo identifica, distingue e põe em evidência todos aqueles que seguem as boas práticas de acessibilidade, algo a que todos os Estados-Membros da UE estão hoje em dia obrigados por lei, mas também todos os que observam requisitos de usabilidade com vista a promover uma melhor experiência de utilização dos serviços públicos digitais.  
+
+## Esquema de requisitos do Selo
 
 <img style="width:100%" alt="Matriz 3 por 5 representativa do esquema de requisitos do Selo de Usabilidade e Acessibilidade" src="https://github.com/amagovpt/booka11y/assets/27677125/90ca57ed-c515-4ebd-ab0c-e5addd781c76">
 Fig. 1: Esquema de requisitos do Selo de Usabilidade e Acessibilidade.
 
-Em síntese e aproveitando para descrever o diagrama anterior, estamos perante um esquema de requisitos composto por uma matriz de 3 linhas por 5 colunas. Em linha o tipo de Selo: Bronze. Prata e Ouro. Em coluna, os 5 conjuntos de requisitos, representados por círculos, a saber:
+Em síntese, e aproveitando para descrever o diagrama da figura 1, o esquema de requisitos do Selo de Usabilidade e Acessibilidade está organizado em 3 níveis: selo Bronze, selo Prata e selo Ouro.
+
+Na 1ª linha, numa espécie de fileira do Bronze, temos 3 conjuntos de requisitos, a saber:
+
+- requisitos WCAG 2.1 (AA) existentes num validador automatizado;
+- lista de requisitos "10 aspetos críticos de acessibilidade digital"
+- lista de requisitos "Conteúdo" 
+
+A primeira pergunta que se nos assalta é: porquê 3 conjuntos de requisitos? 
+
+
+ é composto por um total de 5 conjuntos de requisitos, organizados em 3 níveis. 
+
+estamos perante um esquema de requisitos composto por uma matriz de 3 linhas por 5 colunas. Em linha o tipo de Selo: Bronze. Prata e Ouro. Em coluna, os 5 conjuntos de requisitos, representados por círculos, a saber:
 - 1º conjunto: requisitos WCAG 2.1 (AA) existentes num validador automatizado;
 - 2º conjunto: lista de requisitos "10 aspetos críticos de acessibilidade digital"
 - 3º conjunto: lista de requisitos "Conteúdo"
