@@ -2,8 +2,8 @@ Países que já usam QualWeb (engine of AccessMonitor)
 - Portugal
 - Dinamarca
 - Noruega
-- Chipre
 - Finlândia
+- Chipre
 - Grécia
 - Eslováquia
 - Brasil (em fase de arranque)
