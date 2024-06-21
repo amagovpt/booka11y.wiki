@@ -34,3 +34,5 @@ O quadro de implementação a 21/06/2024 era o seguinte:
 | QualWeb 3.0.0 | * WCAG 2.1 Level A, AA, AAA<br>* WAI-ARIA 1.2 | 28 Rules<br><br>13 Proposed Rules | [![QualWeb Report](/WAI/content-assets/wcag-act-rules/bar-chart-fill.svg)](./qualweb) |
 | SortSite 6.45 | * WCAG 2.1 Level A, AA, AAA<br>* WAI-ARIA 1.2 | 30 Rules<br><br>12 Proposed Rules | [![SortSite Report](/WAI/content-assets/wcag-act-rules/bar-chart-fill.svg)](./sortsite) |
 | Total Validator (+Browser) 17.4.0 | * WCAG 2.1 Level A, AA, AAA<br>* WAI-ARIA 1.2 | 30 Rules<br><br>9 Proposed Rules | [![Total Validator (+Browser) Report](/WAI/content-assets/wcag-act-rules/bar-chart-fill.svg)](./total-validator-browser) |
+
+Da análise ao quadro anterior dá para concluir que o QualWeb é a 2ª tool com mais regras ACT implementadas (41), só superada pela SortSite (42).
