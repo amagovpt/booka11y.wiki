@@ -12,7 +12,7 @@ Porquê:
 - Grátis
 - OpenSource
 - Implementa [ACT Rules](https://www.w3.org/WAI/standards-guidelines/act/rules/about/)
-  - ACT Rules Implementation in Tools: https://www.w3.org/WAI/standards-guidelines/act/implementations/ [nota 1](#nota_1)
+  - ACT Rules Implementation in Tools: https://www.w3.org/WAI/standards-guidelines/act/implementations/ [nota 1](#nota-1)
  
 Onde está:
 - QualWeb
