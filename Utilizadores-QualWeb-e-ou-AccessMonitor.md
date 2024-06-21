@@ -1,5 +1,8 @@
 Países que já usam QualWeb (engine of AccessMonitor)
+- Portugal
 - Dinamarca
+- Noruega
+- Chipre
 - Finlândia
 - Grécia
 - Eslováquia
@@ -8,7 +11,7 @@ Países que já usam QualWeb (engine of AccessMonitor)
 Porquê:
 - Grátis
 - OpenSource
-- Implementa ACT Rules
+- Implementa [ACT Rules](https://www.w3.org/WAI/standards-guidelines/act/rules/about/)
 
 Onde está:
 - QualWeb
