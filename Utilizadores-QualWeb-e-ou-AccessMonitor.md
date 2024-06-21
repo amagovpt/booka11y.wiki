@@ -26,111 +26,11 @@ Onde está:
 
 O quadro de implementação a 21/06/2024 era o seguinte:
 
-<table class="act-implementations">
-    <thead>
-      <tr>
-        <th>Implementation</th>
-        <th>Standards</th>
-        <th>Consistent Rules</th>
-        <th>Report</th>
-      </tr>
-    </thead>
-    <tbody>
-          <tr>
-            <td>Alfa (fully automated) 0.80.0</td>
-            <td><ul>
-              <li>WCAG 2.2 Level A, AA, AAA</li>
-            
-              <li>WAI-ARIA 1.2</li>
-            </ul></td>
-            <td>
-              <div class="act-approved">24 Rules</div>
-              <div class="act-proposed">6 Proposed Rules</div>
-            </td>
-            <td><a href="./alfa">
-              <img alt="Alfa (fully automated) Report" src="/WAI/content-assets/wcag-act-rules/bar-chart-fill.svg">
-            </a></td>
-          </tr>
-      
-          <tr>
-            <td>Axe-core 4.8.3</td>
-            <td><ul>
-              <li>WCAG 2.1 Level A, AA, AAA</li>
-            
-              <li>WAI-ARIA 1.2</li>
-            </ul></td>
-            <td>
-              <div class="act-approved">26 Rules</div>
-              <div class="act-proposed">4 Proposed Rules</div>
-            </td>
-            <td><a href="./axe-core">
-              <img alt="Axe-core Report" src="/WAI/content-assets/wcag-act-rules/bar-chart-fill.svg">
-            </a></td>
-          </tr>
-      
-          <tr>
-            <td>Equal Access Accessibility Checker 3.1.42-rc.0</td>
-            <td><ul>
-              <li>WCAG 2.1 Level A, AA</li>
-            
-              <li>WAI-ARIA 1.2</li>
-            </ul></td>
-            <td>
-              <div class="act-approved">22 Rules</div>
-              <div class="act-proposed">3 Proposed Rules</div>
-            </td>
-            <td><a href="./equal-access">
-              <img alt="Equal Access Accessibility Checker Report" src="/WAI/content-assets/wcag-act-rules/bar-chart-fill.svg">
-            </a></td>
-          </tr>
-      
-          <tr>
-            <td>QualWeb 3.0.0</td>
-            <td><ul>
-              <li>WCAG 2.1 Level A, AA, AAA</li>
-            
-              <li>WAI-ARIA 1.2</li>
-            </ul></td>
-            <td>
-              <div class="act-approved">28 Rules</div>
-              <div class="act-proposed">13 Proposed Rules</div>
-            </td>
-            <td><a href="./qualweb">
-              <img alt="QualWeb Report" src="/WAI/content-assets/wcag-act-rules/bar-chart-fill.svg">
-            </a></td>
-          </tr>
-      
-          <tr>
-            <td>SortSite 6.45</td>
-            <td><ul>
-              <li>WCAG 2.1 Level A, AA, AAA</li>
-            
-              <li>WAI-ARIA 1.2</li>
-            </ul></td>
-            <td>
-              <div class="act-approved">30 Rules</div>
-              <div class="act-proposed">12 Proposed Rules</div>
-            </td>
-            <td><a href="./sortsite">
-              <img alt="SortSite Report" src="/WAI/content-assets/wcag-act-rules/bar-chart-fill.svg">
-            </a></td>
-          </tr>
-      
-          <tr>
-            <td>Total Validator (+Browser) 17.4.0</td>
-            <td><ul>
-              <li>WCAG 2.1 Level A, AA, AAA</li>
-            
-              <li>WAI-ARIA 1.2</li>
-            </ul></td>
-            <td>
-              <div class="act-approved">30 Rules</div>
-              <div class="act-proposed">9 Proposed Rules</div>
-            </td>
-            <td><a href="./total-validator-browser">
-              <img alt="Total Validator (+Browser) Report" src="/WAI/content-assets/wcag-act-rules/bar-chart-fill.svg">
-            </a></td>
-          </tr>
-      
-    </tbody>
-  </table>
+| Implementation | Standards | Consistent Rules | Report |
+| --- | --- | --- | --- |
+| Alfa (fully automated) 0.80.0 | * WCAG 2.2 Level A, AA, AAA<br>* WAI-ARIA 1.2 | 24 Rules<br><br>6 Proposed Rules | [![Alfa (fully automated) Report](/WAI/content-assets/wcag-act-rules/bar-chart-fill.svg)](./alfa) |
+| Axe-core 4.8.3 | * WCAG 2.1 Level A, AA, AAA<br>* WAI-ARIA 1.2 | 26 Rules<br><br>4 Proposed Rules | [![Axe-core Report](/WAI/content-assets/wcag-act-rules/bar-chart-fill.svg)](./axe-core) |
+| Equal Access Accessibility Checker 3.1.42-rc.0 | * WCAG 2.1 Level A, AA<br>* WAI-ARIA 1.2 | 22 Rules<br><br>3 Proposed Rules | [![Equal Access Accessibility Checker Report](/WAI/content-assets/wcag-act-rules/bar-chart-fill.svg)](./equal-access) |
+| QualWeb 3.0.0 | * WCAG 2.1 Level A, AA, AAA<br>* WAI-ARIA 1.2 | 28 Rules<br><br>13 Proposed Rules | [![QualWeb Report](/WAI/content-assets/wcag-act-rules/bar-chart-fill.svg)](./qualweb) |
+| SortSite 6.45 | * WCAG 2.1 Level A, AA, AAA<br>* WAI-ARIA 1.2 | 30 Rules<br><br>12 Proposed Rules | [![SortSite Report](/WAI/content-assets/wcag-act-rules/bar-chart-fill.svg)](./sortsite) |
+| Total Validator (+Browser) 17.4.0 | * WCAG 2.1 Level A, AA, AAA<br>* WAI-ARIA 1.2 | 30 Rules<br><br>9 Proposed Rules | [![Total Validator (+Browser) Report](/WAI/content-assets/wcag-act-rules/bar-chart-fill.svg)](./total-validator-browser) |
