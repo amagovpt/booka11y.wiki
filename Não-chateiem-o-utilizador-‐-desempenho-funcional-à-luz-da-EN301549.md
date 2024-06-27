@@ -1,0 +1,22 @@
+Inicialmente estranha-se, mas depois, começa a fazer sentido. 
+
+Crie conteúdos, serviços, produtos que:
+
+- Não obriguem o utilizador a ver
+- Não obriguem o utilizador a ouvir
+- Não obriguem o utilizador a usar rato
+- Não obriguem o utilizador a usar teclado
+(...)
+
+Quais são, no mundo, os dois sectores onde se regista um maior grau de inovação? exército e indústria automóvel.
+
+## Exército
+
+No exército não precisamos de ir ao registo de patentes mais recentes para encontrar inovações que tentam responder aos requisitos anteriores. No final do século XIX Napoleão encomendou ao capitão Charles Barbier um sistema de leitura e escrita para usar durante a noite nas trincheiras. **Não obrigar os seus tropas a usarem a visão** para lerem e escreverem as mensagens recepcionadas durante a calada da noite nas trincheiras representava uma vantagem comparativa face ao inimigo. 
+
+O sistema de Barbier é contemporâneo do sistema de Louis Braille, não se sabendo ao certo quem inspirou quem. Uma coisa é certa: vingou na história o de Louis Braille. Eu diria que por uma simples razão: muitos testes de usabilidade. Em conseguência produziu-se um sistema que parece quase um hino à perceção tátil que se materializa numa leitura fluída da informação impressa com velocidades de leitura muito similares à que é proporcionada pela visão humana. Faz da ponta dos dedos uma verdadeira fóvea táctil.
+
+## Indústria automóvel
+
+**"O condutor nunca deve tirar os olhos da estrada."** Se isto é assim, todas as solicitações que lhe são feitas enquanto conduz têm de ser operacionalizadas sem recurso à visão. Tarefas como mudar de posto no rádio ou aumentar o volume têm de ser feitas por componentes que façam uso do tacto, do olfato, da audição, do gosto ou do uso da voz.
+
