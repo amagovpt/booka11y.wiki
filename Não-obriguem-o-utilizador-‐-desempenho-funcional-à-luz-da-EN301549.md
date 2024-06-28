@@ -3,9 +3,12 @@
 NOTA: o presente documento pode transformar-se num Manifesto da Acessibilidade e da Usabilidade e adotar mesmo a 1ª pessoa para a sua redação. Algo como:
 
 - não me obriguem a usar a visão
-- não me obriguem a ter uma acuidade visual de 100%
+- não me obriguem a ter uma visão de 100%
 - não me obriguem a usar a audição
-- não me obriguem a ter uma perceção auditiva de 100%
+- não me obriguem a ter uma audição de 100%
+- não me obriguem a usar a voz
+- não me obriguem a pensar
+
 (...)
 
 Tradução inspirada na letra da música de José Afonso:
@@ -17,11 +20,11 @@ As declarações abaixo também podem ser lidas, na perspetiva do utilizador, co
 Crie conteúdos, serviços, produtos que:
 
 - Não obriguem o utilizador a usar a visão ([4.2.1 WV](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#421-usage-without-vision))
-- Não obriguem o utilizador a ter uma acuidade visual de 100% ([4.2.2 LV](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#422-usage-with-limited-vision))
-- Não obriguem o utilizador a ter uma excelente perceção da cor ([4.2.3 WPC](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#423-usage-without-perception-of-colour))
-- Não obriguem o utilizador a ouvir ([4.2.4 WH](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#424-usage-without-hearing))
-- Não obriguem o utilizador a ter uma percepção auditiva de 100% ([4.2.5 LH](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#424-usage-without-hearing))
-- Não obriguem o utilizador a falar ([4.2.6 WVC](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#426-usage-without-vocal-capability))
+- Não obriguem o utilizador a ter uma visão de 100% ([4.2.2 LV](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#422-usage-with-limited-vision))
+- Não obriguem o utilizador a ter perceção da cor ([4.2.3 WPC](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#423-usage-without-perception-of-colour))
+- Não obriguem o utilizador a usar a audição ([4.2.4 WH](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#424-usage-without-hearing))
+- Não obriguem o utilizador a ter uma audição de 100% ([4.2.5 LH](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#424-usage-without-hearing))
+- Não obriguem o utilizador a usar a voz ([4.2.6 WVC](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#426-usage-without-vocal-capability))
 - Não obriguem o utilizador a usar rato
 - Não obriguem o utilizador a usar teclado
 - Não obriguem o utilizador a pensar ([4.2.10 LC](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#4210-usage-with-limited-cognition)) [Steve Krug](https://sensible.com/dont-make-me-think/)
