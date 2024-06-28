@@ -14,9 +14,9 @@ Crie conteúdos, serviços, produtos que:
 - Não obriguem o utilizador a ouvir ([4.2.4 WH](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#424-usage-without-hearing))
 - Não obriguem o utilizador a ter uma percepção auditiva de 100% ([4.2.5 LH](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#424-usage-without-hearing))
 - Não obriguem o utilizador a falar ([4.2.6 WVC](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#426-usage-without-vocal-capability))
-
 - Não obriguem o utilizador a usar rato
 - Não obriguem o utilizador a usar teclado
+- Não obriguem o utilizador a pensar ([LC](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#4210-usage-with-limited-cognition))
 (...)
 
 Quais são, no mundo, os dois sectores onde se regista um maior grau de inovação? exército e indústria automóvel.
