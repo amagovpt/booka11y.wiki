@@ -2,7 +2,9 @@
 
 Crie conteúdos, serviços, produtos que:
 
-- Não obriguem o utilizador a ver
+- Não obriguem o utilizador a ver,
+- Não obriguem o utilizador a ter uma visão 100%,
+- Não obriguem o utilizador a ter uma excelente perceção da cor
 - Não obriguem o utilizador a ouvir
 - Não obriguem o utilizador a usar rato
 - Não obriguem o utilizador a usar teclado
