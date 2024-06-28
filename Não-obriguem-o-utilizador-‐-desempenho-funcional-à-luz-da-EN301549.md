@@ -19,8 +19,6 @@ NOTA: o presente documento pode transformar-se num Manifesto da Acessibilidade e
 - não me obriguem a pensar
 - não me obriguem a perder a privacidade
 
-(...)
-
 Crie conteúdos, serviços, produtos que:
 
 - Não obriguem o utilizador a usar a visão ([4.2.1 WV](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#421-usage-without-vision))
@@ -35,8 +33,7 @@ Crie conteúdos, serviços, produtos que:
 - Não obriguem o utilizador a ser alto ou baixo e muito menos médio ([4.2.8 LR](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#428-usage-with-limited-reach))
 - Não obriguem o utilizador a expor-se ao risco de desencadear um ataque epilético ([4.2.9 PST](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#429-minimize-photosensitive-seizure-triggers))
 - Não obriguem o utilizador a pensar ([4.2.10 LC](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#4210-usage-with-limited-cognition)) [Steve Krug](https://sensible.com/dont-make-me-think/)
-- Não obriguem o utilizador a perder a privacidade ([4.2.11 P](#))
-(...)
+- Não obriguem o utilizador a perder a privacidade ([4.2.11 P](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#4211-privacy))
 
 Quais são, no mundo, os dois sectores onde se regista um maior grau de inovação? exército e indústria automóvel.
 
