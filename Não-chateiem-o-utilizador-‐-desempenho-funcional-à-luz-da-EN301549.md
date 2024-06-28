@@ -2,7 +2,7 @@
 
 Crie conteúdos, serviços, produtos que:
 
-- Não obriguem o utilizador a ver
+- Não obriguem o utilizador a ver ([WV](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#421-usage-without-vision))
 - Não obriguem o utilizador a ter uma acuidade visual de 100%
 - Não obriguem o utilizador a ter uma excelente perceção da cor
 - Não obriguem o utilizador a ouvir
