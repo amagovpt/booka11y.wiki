@@ -1,4 +1,12 @@
-[As declarações de desempenho funcional da EN 301 549](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#functional-perfomance-statements). Inicialmente estranha-se, mas depois, começa a fazer sentido. 
+[As declarações de desempenho funcional da EN 301 549](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#functional-perfomance-statements). Inicialmente estranha-se, mas depois, começa a fazer sentido.
+
+NOTA: o presente documento pode transformar-se num Manifesto da Acessibilidade e da Usabilidade e adotar mesmo a 1ª pessoa para a sua redação. Algo como:
+
+- não me obriguem a usar a visão
+- não me obriguem a ter uma acuidade visual de 100%
+- não me obriguem a usar a audição
+- não me obriguem a ter uma perceção auditiva de 100%
+(...)
 
 Tradução inspirada na letra da música de José Afonso:
 > "Não me obriguem a vir para a rua gritar!"
@@ -8,7 +16,7 @@ As declarações abaixo também podem ser lidas, na perspetiva do utilizador, co
 
 Crie conteúdos, serviços, produtos que:
 
-- Não obriguem o utilizador a ver ([4.2.1 WV](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#421-usage-without-vision))
+- Não obriguem o utilizador a usar a visão ([4.2.1 WV](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#421-usage-without-vision))
 - Não obriguem o utilizador a ter uma acuidade visual de 100% ([4.2.2 LV](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#422-usage-with-limited-vision))
 - Não obriguem o utilizador a ter uma excelente perceção da cor ([4.2.3 WPC](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#423-usage-without-perception-of-colour))
 - Não obriguem o utilizador a ouvir ([4.2.4 WH](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#424-usage-without-hearing))
