@@ -194,6 +194,6 @@ A TIC deve proporcionar, pelo menos, um modo de funcionamento com característic
 
 ### 4.2.11 Privacidade
 
-Caso a TIC inclua características que assegurem a acessibilidade, deve proporcionar, pelo menos, um modo de funcionamento que preserve a privacidade durante a utilização dessas características. 
+Quando a TIC fornece recursos para a acessibilidade, a TIC mantém a privacidade dos utilizadores destes recursos ao mesmo nível dos outros utilizadores.
 
-**NOTA:** Possibilitar a ligação de auriculares pessoais para escuta privada, não fornecer uma versão falada de caracteres ocultos e permitir o controlo de dados legais, financeiros e pessoais pelo utilizador são exemplos de recursos de design que podem contribuir para atender a esta cláusula.
+**NOTA:** Possibilitar a ligação de auriculares pessoais para audição privada, não fornecer uma versão falada de caracteres mascarados e permitir o controlo de dados legais, financeiros e pessoais pelo utilizador são exemplos de recursos de design que podem contribuir para o cumprimento desta cláusula.
