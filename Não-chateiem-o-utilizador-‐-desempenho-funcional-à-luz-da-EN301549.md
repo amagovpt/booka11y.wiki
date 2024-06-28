@@ -3,7 +3,7 @@
 Tradução inspirada na letra da música de José Afonso:
 > "Não me obriguem a vir para a rua gritar!"
 
-As declarações abaixo se também podem ser lidas, na perspetiva do utilizador, como:
+As declarações abaixo também podem ser lidas, na perspetiva do utilizador, como:
 > "Não me obriguem a ..."
 
 Crie conteúdos, serviços, produtos que:
