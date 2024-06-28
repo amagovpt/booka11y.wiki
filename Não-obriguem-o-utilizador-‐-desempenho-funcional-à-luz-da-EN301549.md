@@ -13,7 +13,7 @@ NOTA: o presente documento pode transformar-se num Manifesto da Acessibilidade e
 - não me obriguem a usar a audição
 - não me obriguem a ter uma audição de 100%
 - não me obriguem a usar a voz
-- não me obriguem a ter destreza manual ou a fazer força com as mãos
+- não me obriguem a ter destreza manual ou força nas mãos
 - não me obriguem a ser alto ou baixo e muito menos médio
 - não me obriguem a expor-me ao risco de desencadear um ataque epilético
 - não me obriguem a pensar
