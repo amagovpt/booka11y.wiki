@@ -29,7 +29,7 @@ Crie conteúdos, serviços, produtos que:
 - Não obriguem o utilizador a usar a voz ([4.2.6 WVC](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#426-usage-without-vocal-capability))
 - Não obriguem o utilizador a usar rato
 - Não obriguem o utilizador a usar teclado
-- Não obriguem o utilizador a ter destreza manual ou a fazer força com as mãos ([4.2.7 LMS](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#427-usage-with-limited-manipulation-or-strength))
+- Não obriguem o utilizador a ter destreza manual ou força nas mãos ([4.2.7 LMS](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#427-usage-with-limited-manipulation-or-strength))
 - Não obriguem o utilizador a ser alto ou baixo e muito menos médio ([4.2.8 LR](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#428-usage-with-limited-reach))
 - Não obriguem o utilizador a expor-se ao risco de desencadear um ataque epilético ([4.2.9 PST](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#429-minimize-photosensitive-seizure-triggers))
 - Não obriguem o utilizador a pensar ([4.2.10 LC](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#4210-usage-with-limited-cognition)) [Steve Krug](https://sensible.com/dont-make-me-think/)
