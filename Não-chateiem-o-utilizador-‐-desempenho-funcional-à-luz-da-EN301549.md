@@ -12,6 +12,7 @@ Crie conteúdos, serviços, produtos que:
 - Não obriguem o utilizador a ter uma acuidade visual de 100% ([4.2.2 LV](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#422-usage-with-limited-vision))
 - Não obriguem o utilizador a ter uma excelente perceção da cor ([4.2.3 WPC](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#423-usage-without-perception-of-colour))
 - Não obriguem o utilizador a ouvir ([4.2.4 WH](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#424-usage-without-hearing))
+- Não obriguem o utilizador a ter uma percepção auditiva de 100% ([4.2.5 ]())
 - Não obriguem o utilizador a usar rato
 - Não obriguem o utilizador a usar teclado
 (...)
