@@ -13,6 +13,7 @@ NOTA: o presente documento pode transformar-se num Manifesto da Acessibilidade e
 - não me obriguem a usar a audição
 - não me obriguem a ter uma audição de 100%
 - não me obriguem a usar a voz
+- não me obriguem a desencadear reações fotossensíveis
 - não me obriguem a ter destreza manual ou a fazer força com as mãos
 - não me obriguem a esticar-me
 - não me obriguem a pensar
@@ -31,6 +32,7 @@ Crie conteúdos, serviços, produtos que:
 - Não obriguem o utilizador a usar teclado
 - Não obriguem o utilizador a ter destreza manual ou a fazer força com as mãos ([4.2.7 LMS](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#427-usage-with-limited-manipulation-or-strength))
 - Não obriguem o utilizador a esticar-se ([4.2.8 LR](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#428-usage-with-limited-reach))
+- Não obriguem o utilizador a desencadear reações fotossensíveis ([4.2.9 ](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#429-minimize-photosensitive-seizure-triggers))
 - Não obriguem o utilizador a pensar ([4.2.10 LC](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#4210-usage-with-limited-cognition)) [Steve Krug](https://sensible.com/dont-make-me-think/)
 
 (...)
