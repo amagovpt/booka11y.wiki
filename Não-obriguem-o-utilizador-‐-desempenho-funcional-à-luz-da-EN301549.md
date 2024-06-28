@@ -1,5 +1,11 @@
 [As declarações de desempenho funcional da EN 301 549](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#functional-perfomance-statements). Inicialmente estranha-se, mas depois, começa a fazer sentido.
 
+Tradução inspirada na letra da música de José Afonso:
+> "Não me obriguem a vir para a rua gritar!"
+
+As declarações abaixo também podem ser lidas, na perspetiva do utilizador, como:
+> "Não me obriguem a ..."
+
 NOTA: o presente documento pode transformar-se num Manifesto da Acessibilidade e da Usabilidade e adotar mesmo a 1ª pessoa para a sua redação. Algo como:
 
 - não me obriguem a usar a visão
@@ -10,12 +16,6 @@ NOTA: o presente documento pode transformar-se num Manifesto da Acessibilidade e
 - não me obriguem a pensar
 
 (...)
-
-Tradução inspirada na letra da música de José Afonso:
-> "Não me obriguem a vir para a rua gritar!"
-
-As declarações abaixo também podem ser lidas, na perspetiva do utilizador, como:
-> "Não me obriguem a ..."
 
 Crie conteúdos, serviços, produtos que:
 
