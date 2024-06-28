@@ -1,4 +1,4 @@
-Inicialmente estranha-se, mas depois, começa a fazer sentido. 
+[As declarações de desempenho funcional da EN 301 549](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#functional-perfomance-statements). Inicialmente estranha-se, mas depois, começa a fazer sentido. 
 
 Crie conteúdos, serviços, produtos que:
 
