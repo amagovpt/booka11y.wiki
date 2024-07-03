@@ -2,7 +2,7 @@ Autor: Jorge Fernandes ([baseado na letra da música "Não me obriguem a vir par
 
 **Nota:** O presente Manifesto é uma expressão simplificada das 11 Declarações de Desempenho Funcional da Norma Europeia EN 301 549 (v.3.2.1)
 
-Como potencial utilizador do seu produto ou serviço:
+Como potencial utilizador do seu produto TIC ou serviço digital:
 - não me obriguem a usar a visão ([4.2.1 WV](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#421-usage-without-vision))
 - não me obriguem a ter uma visão de 100% ([4.2.2 LV](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#422-usage-with-limited-vision))
 - não me obriguem a ter perceção da cor ([4.2.3 WPC](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#423-usage-without-perception-of-colour))
