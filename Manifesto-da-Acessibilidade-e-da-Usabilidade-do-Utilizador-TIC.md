@@ -1,3 +1,5 @@
+Autor: Jorge Fernandes ([baseado na letra da música "Não me obriguem a vir para a rua gritar!", de José Afonso :-)]().)
+
 **Nota:** O presente Manifesto é uma expressão simplificada das 11 Declarações de Desempenho Funcional da Norma Europeia EN 301 549 (v.3.2.1)
 
 Como potencial utilizador do seu produto ou serviço:
