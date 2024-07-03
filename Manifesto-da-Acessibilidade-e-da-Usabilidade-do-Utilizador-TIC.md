@@ -1,4 +1,4 @@
-Autor: Jorge Fernandes ([baseado na letra da música "Não me obriguem a vir para a rua gritar!", de José Afonso :-)]().)
+Autor: Jorge Fernandes ([baseado na letra da música "Não me obriguem a vir para a rua gritar!", de José Afonso :-)](https://github.com/amagovpt/booka11y/wiki/N%C3%A3o-obriguem-o-utilizador-%E2%80%90-desempenho-funcional-%C3%A0-luz-da-EN301549).)
 
 **Nota:** O presente Manifesto é uma expressão simplificada das 11 Declarações de Desempenho Funcional da Norma Europeia EN 301 549 (v.3.2.1)
 
