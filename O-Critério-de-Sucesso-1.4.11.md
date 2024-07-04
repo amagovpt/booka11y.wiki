@@ -32,7 +32,7 @@ Da leitura do parágrafo acima retirado do [Understanding CS 1.4.11](https://www
 
 ![imagem](https://github.com/amagovpt/booka11y/assets/27677125/5953223d-d4b9-45e8-8d7f-438cf0040692)
 
-Fig. Placeholder com contraste >=4.5:1, sem contornos e com caixa de edição com cor de fundo aplicado no fundo de uma página com contraste <= 3:1, passa o CS 1.4.11 (Uau!?)
+Fig. Placeholder com contraste >=4.5:1, caixa de edição sem contornos e sem contraste entre o seu fundo e a página, passa o CS 1.4.11 (Uau!?). É salvo pelo contraste do placeholder.
 
 Inferir se estamos ou não na presença de um elemento interativo, não parece ser fácil de percecionar visualmente. Precisamos de mais estudos com utilizadores nesta matéria. No entanto, parece que (a) o texto contrastante (4.5:1), (b) a iconografia contrastante (3:1), (c) a cor de fundo do componente versus o fundo onde está aplicado (3:1) e (d) o uso de contornos contrastantes (3:1), todos concorrem para identificar um componente interativo. Para os dois primeiros parâmetros parece que as WCAG não suscitam duvidas - aplique-se! Quanto à cor dos botões e ao uso de contornos, olhando à [discusão do tema nas listas da WAI no GitHub]((https://github.com/w3c/wcag/discussions/3826)), parece que há dúvidas. 
 
