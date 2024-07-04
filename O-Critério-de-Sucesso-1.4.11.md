@@ -10,7 +10,7 @@ Ou seja, dos 2 elementos que compõem a imagem anterior (ícone e silhueta do c�
 
 Assim, parece lógico que o ícone tenha de ter um contraste mínimo de 3:1 (entre ele e o círculo) e que o contraste do círculo com o fundo onde se encontra aplicado seja irrelevante.
 
-E se o círculo fosse um elemento interativo (p.e. um botão)? Tudo leva a pensar que neste caso a silhueta do círculo já passa informação ao utilizador - delimita a área de ação. Tudo indica que neste caso o círculo está obrigado a contrastar no mínimo 3:1 com o fundo onde se encontra aplicado.
+E se o círculo fosse um elemento interativo (p.e. um botão)? Tudo leva a crer que neste caso a silhueta do círculo já transmite informação ao utilizador - é indicador dos limites da área de ação. Neste caso o círculo está obrigado a contrastar no mínimo 3:1 com o fundo onde se encontra aplicado. Mas parece que há dúvidas sobre esta assunção! :-) 
 
 ![imagem](https://github.com/amagovpt/booka11y/assets/27677125/2d601ded-9c8d-48ce-81c9-aadbd165b7be)
 
