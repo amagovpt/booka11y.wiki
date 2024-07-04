@@ -4,7 +4,7 @@ Diz a WAI neste excerto que:
 - "(...) o significado pode ser compreendido a partir apenas do ícone", e que; 
 - "(...) o fundo que se encontra por detrás do círculo é irrelevante".
 
-Ou seja, dos 2 elementos que compõe a imagem anterior (ícone e silhueta do círculo):
+Ou seja, dos 2 elementos que compõem a imagem anterior (ícone e silhueta do círculo):
 - o ícone passa informação relevante para perceber a mensagem;
 - a silhueta do círculo não passa informação relevante para perceber a mensagem.
 
