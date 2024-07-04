@@ -1,6 +1,6 @@
 Autor: Jorge Fernandes ([baseado na letra da música "Não me obriguem a vir para a rua gritar!", de José Afonso :-)](https://github.com/amagovpt/booka11y/wiki/N%C3%A3o-obriguem-o-utilizador-%E2%80%90-desempenho-funcional-%C3%A0-luz-da-EN301549).)
 
-**Nota:** O presente Manifesto é uma expressão simplificada das 11 Declarações de Desempenho Funcional da Norma Europeia EN 301 549 (v.3.2.1)
+**Nota:** O presente Manifesto é uma expressão das 11 Declarações de Desempenho Funcional da Norma Europeia EN 301 549 (v.3.2.1)
 
 Como potencial utilizador do seu produto TIC ou serviço digital:
 - não me obriguem a usar a visão ([4.2.1 WV](https://github.com/amagovpt/booka11y/wiki/Declara%C3%A7%C3%B5es-de-desempenho-funcional#421-usage-without-vision))
