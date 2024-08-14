@@ -31,7 +31,9 @@ Na Secção 1, requisitos obrigatórios relativos ao conteúdo, da Decisão de E
 > - <sup>vii</sup> Inserir a referência às normas e/ou especificações técnicas; ou referência à legislação nacional que transpõe a diretiva.
 > - <sup>ix</sup> Inserir a referência às normas e/ou especificações técnicas; ou referência à legislação nacional que transpõe a diretiva.
 
-É de notar que em qualquer nível de conformidade o padrão de requisitos de acessibilidade é sempre o mesmo apesar de o legislador ter colocado um nº de nota de rodapé diferente para cada um deles - <sup>iv</sup>, <sup>vii</sup> e <sup>ix</sup>, o texto de cada nota de rodapé é igual nos três. 
+É de notar que em qualquer nível de conformidade o padrão de requisitos de acessibilidade é sempre o mesmo, apesar do legislador ter colocado um nº de nota de rodapé diferente para cada um dos níveis de conformidade - <sup>iv</sup>, <sup>vii</sup> e <sup>ix</sup> -, o texto de cada nota de rodapé repete-se nos três.
+
+É de notar também que para as alíneas b) e c), ou seja para o "parcialmente conforme" ou o "não conforme", o legislador solicita que se identifique infra, ou a seguir, as não conformidades e/ou isenções. De notar ainda que a unidade de conformidade e/ou isenção é a página Web, o ecrã da aplicação ou o documento não web. Não existem isenções ou cálculo de não conformidades ao nível do requisito.
 
 ## Referências
 
