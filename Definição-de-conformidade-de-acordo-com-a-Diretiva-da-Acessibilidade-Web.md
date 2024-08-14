@@ -19,7 +19,7 @@ Na Secção 1, requisitos obrigatórios relativos ao conteúdo, da Decisão de E
 
 > Estado de conformidade <sup>ii</sup>
 
-> a) <sup>iii</sup> [Este] [Estes] [sítio(s) Web] [aplicação(s) móvel(s)] [é] [são] plenamente conforme(s) com [xxx <sup>iv</sup>].
+> a) <sup>iii</sup> \[Este\] \[Estes\] \[sítio(s) Web\] \[aplicação(s) móvel(s)\] \[é\] \[são\] plenamente conforme(s) com \[xxx <sup>iv</sup>\].
 > b) <sup>v</sup> [Este] [Estes] [sítio(s) Web] [aplicação(s) móvel(s)] [é] [são] parcialmente conforme(s) com [xxx <sup>vii</sup>], em resultado [da(s) não conformidade(s)] [e/ou] [das isenções] indicada(s) infra.
 > c) <sup>viii</sup> [Este] [Estes] [sítio(s) Web] [aplicação(s) móvel(s)] [não é] [não são] conforme(s) com [xxx <sup>ix</sup>]. A(s) [não conformidade(s)] [e/ou] [isenções] são indicada(s) abaixo.
 > ---
