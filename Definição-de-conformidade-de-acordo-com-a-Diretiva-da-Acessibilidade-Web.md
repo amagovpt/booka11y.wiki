@@ -17,7 +17,7 @@ A legislação da UE não abre, em caso algum, a possibilidade de se violar ou s
 
 Na Secção 1, requisitos obrigatórios relativos ao conteúdo, da Decisão de Execução (UE) 2018/1523 lê-se:
 
-> Estado de conformidade ^ii
+> Estado de conformidade ^ii^
 
 > a) iii
 > [Este] [Estes] [sítio(s) Web] [aplicação(s) móvel(s)] [é] [são] plenamente conforme(s) com [xxx iv].
