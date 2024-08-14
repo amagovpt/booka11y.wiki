@@ -15,6 +15,8 @@ Para uma declaração "parcialmente conforme" a legislação da UE induz que tal
 
 A legislação da UE não abre, em caso algum, a possibilidade de se violar ou satisfazer um ou mais requisitos e declarar-se, nestas circunstâncias, "parcialmente conforme". O padrão de requisitos de acessibilidade é **uno** e não pode ser aplicado parcialmente. Não podemos escolher uns requisitos e deixar outros requisitos de fora e, ainda assim, afirmarmos que estamos "parcialmente conformes". Não, neste caso a única coisa que podemos declarar é que os nossos conteúdos "não estão conformes" com o padrão de requisitos definidos na EN301549.
 
+Na Secção 1, requisitos obrigatórios relativos ao conteúdo,  
+
 ## Referências
 
 - [DIRETIVA (UE) 2016/2102 de 26 de outubro de 2016 (versão portuguesa em HTML)](https://eur-lex.europa.eu/legal-content/PT/TXT/HTML/?uri=OJ:L:2016:327:FULL) - relativa à acessibilidade dos sítios Web e das aplicações móveis de organismos do setor público.
