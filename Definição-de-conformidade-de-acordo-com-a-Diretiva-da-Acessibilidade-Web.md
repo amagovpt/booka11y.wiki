@@ -17,14 +17,18 @@ A legislação da UE não abre, em caso algum, a possibilidade de se violar ou s
 
 Na Secção 1, requisitos obrigatórios relativos ao conteúdo, da Decisão de Execução (UE) 2018/1523 lê-se:
 
-> Estado de conformidade ^ii^
+> Estado de conformidade <sup>ii</sup>
 
-> a) iii
-> [Este] [Estes] [sítio(s) Web] [aplicação(s) móvel(s)] [é] [são] plenamente conforme(s) com [xxx iv].
-> b) v
-> [Este] [Estes] [sítio(s) Web] [aplicação(s) móvel(s)] [é] [são] parcialmente conforme(s)vi com [xxx vii], em resultado [da(s) não conformidade(s)] [e/ou] [das isenções] indicada(s) infra.
-> c) viii
-> [Este] [Estes] [sítio(s) Web] [aplicação(s) móvel(s)] [não é] [não são] conforme(s) com [xxx ix]. A(s) [não conformidade(s)] [e/ou] [isenções] são indicada(s) abaixo.  
+> a) <sup>iii</sup> [Este] [Estes] [sítio(s) Web] [aplicação(s) móvel(s)] [é] [são] plenamente conforme(s) com [xxx <sup>iv</sup>].
+> b) <sup>v</sup> [Este] [Estes] [sítio(s) Web] [aplicação(s) móvel(s)] [é] [são] parcialmente conforme(s) com [xxx <sup>vii</sup>], em resultado [da(s) não conformidade(s)] [e/ou] [das isenções] indicada(s) infra.
+> c) <sup>viii</sup> [Este] [Estes] [sítio(s) Web] [aplicação(s) móvel(s)] [não é] [não são] conforme(s) com [xxx <sup>ix</sup>]. A(s) [não conformidade(s)] [e/ou] [isenções] são indicada(s) abaixo.
+> ---
+>
+> - <sup>iv</sup> Inserir a referência às normas e/ou especificações técnicas; ou referência à legislação nacional que transpõe a diretiva.
+> - <sup>vii</sup> Inserir a referência às normas e/ou especificações técnicas; ou referência à legislação nacional que transpõe a diretiva.
+> - <sup>ix</sup> Inserir a referência às normas e/ou especificações técnicas; ou referência à legislação nacional que transpõe a diretiva.
+
+É de notar que em qualquer nível de conformidade o padrão de requisitos de acessibilidade é sempre o mesmo apesar de o legislador ter colocado um nº de nota de rodapé diferente para cada um deles - <sup>iv</sup>, <sup>vii</sup> e <sup>ix</sup>, o texto de cada nota de rodapé é igual nos três. 
 
 ## Referências
 
