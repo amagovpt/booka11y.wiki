@@ -35,6 +35,14 @@ Na Secção 1, requisitos obrigatórios relativos ao conteúdo, da Decisão de E
 
 É de notar também que para as alíneas b) e c), ou seja para o "parcialmente conforme" ou o "não conforme", o legislador solicita que se identifique infra, ou a seguir, as não conformidades e/ou isenções. De notar ainda que a unidade de conformidade e/ou isenção é a página Web, o ecrã da aplicação ou o documento não web. Não existem isenções ou cálculo de não conformidades ao nível do requisito.
 
+## UPDATE 14/08/2024
+
+Se o articulado da documentação legislativa sobre a Diretiva (UE) 2016/2102 parece indicar que a unidade de medida da conformidade é a página Web, o ecrã da aplicação móvel ou o documento não web (PDF, .docx, .xlsx, .pptx, ...), ao ler as 13 notas de rodapé da Decisão de Execução (UE) 2018/1523, a unidade de medida da conformidade passa para os requisitos. Eis as notas de rodapé que me desmontaram por completo o meu relógio suiço :-)
+
+> - iii - Selecionar a alínea a) apenas se todos os requisitos da norma ou da especificação técnica estão plenamente conformes sem exceções.
+> - v - Selecionar a alínea b) se a maioria dos requisitos da norma ou da especificação técnica estão conformes, mas com algumas exceções.
+> - viii - Selecionar a alínea c) se a maioria dos requisitos da norma ou da especificação técnica não estão conformes.
+
 ## Referências
 
 - [DIRETIVA (UE) 2016/2102 de 26 de outubro de 2016 (versão portuguesa em HTML)](https://eur-lex.europa.eu/legal-content/PT/TXT/HTML/?uri=OJ:L:2016:327:FULL) - relativa à acessibilidade dos sítios Web e das aplicações móveis de organismos do setor público.
