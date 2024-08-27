@@ -10,4 +10,4 @@ Referências:
 
 <sup>1</sup> [10 Requisitos Críticos de Acessibilidade para Aplicações Móveis](https://amagovpt.github.io/booka11y/mobile-v2/)
 
-<sup>2</sup> Testes com utilizadores. Testes de usabilidade com 4 utilizadores com necessidades espeicias (uma mesma tipologia) e 2 utilizadores sem necessidades especiais (grupo de controlo).
+<sup>2</sup> Testes com utilizadores. Testes de usabilidade com 4 utilizadores com necessidades espeicias (uma mesma tipologia) e mais 2 utilizadores sem necessidades especiais (grupo de controlo).
