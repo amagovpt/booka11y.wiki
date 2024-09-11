@@ -10,4 +10,4 @@ Referências:
 
 <sup>1</sup> [10 Aspetos Críticos de Acessibilidade Funcional para Aplicações Móveis](https://amagovpt.github.io/kit-selo/checklists/mobile/10aspetos/)
 
-<sup>2</sup> Testes com utilizadores. Testes de usabilidade com 4 utilizadores com necessidades espeicias (uma mesma tipologia da EN301549) e mais 2 utilizadores sem necessidades especiais (grupo de controlo).
+<sup>2</sup> Testes com utilizadores. Testes de usabilidade com 4 utilizadores com necessidades espeicias ([uma mesma tipologia da EN 301 549](https://github.com/amagovpt/booka11y/wiki/Declarações-de-desempenho-funcional)) e mais 2 utilizadores sem necessidades especiais (grupo de controlo).
