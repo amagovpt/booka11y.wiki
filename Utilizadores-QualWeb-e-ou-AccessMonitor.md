@@ -7,6 +7,8 @@ Países que já usam QualWeb (engine of AccessMonitor)
 - Grécia
 - Eslováquia
 - Brasil (em fase de arranque)
+- Holanda (a caminho)
+- Singapura (serviços do governo já estão a usar)
 
 Porquê:
 - Grátis
