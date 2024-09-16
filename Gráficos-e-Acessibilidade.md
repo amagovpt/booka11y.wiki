@@ -10,4 +10,7 @@ Princípios de acessibilidade funcional na consulta de gráficos:
 - Percepção visual: Info transmitida apenas pela cor - importante diferenciar as cores - esse exercício tem de ser feito também por pessoas que não conseguem percepcionar a cor - testar gráficos com escala de cinzentos ajuda a perceber se estamos a cumprir este ponto
 - Teclado+Rato: Navegar pelas partes do gráfico para revelar detalhes tem de ser possível com o uso do rato (dispositivos apontadores) mas também através do teclado e dos dispositivos que emulam teclado (p.e. softwares de varrimento).
 
+## Exploração da FrameWork da Google para gráficos
+
+- Google Charts: https://developers.google.com/chart 
 
