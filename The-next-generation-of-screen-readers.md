@@ -2,7 +2,7 @@
 
 Nota prévia: também é preciso saber perguntar :-), mas a resposta é deliciosa...
 
-Do you have information about the next generation of screen reader to blind people? Actually most, if not all, the screenreader reads the page reading the html code of the page. Do you know any screen reader that recognize the screen page - the text, the different semantic elementos, etc?
+> "Do you have information about the next generation of screen readers for blind people? Currently, most, if not all, screen readers read web pages by interpreting the HTML code. Do you know of any screen readers that recognize the visual layout of the page, including the text and different semantic elements?"
 
 *chatGPT answer:*
 
