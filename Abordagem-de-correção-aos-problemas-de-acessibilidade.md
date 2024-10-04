@@ -1,3 +1,9 @@
+Um relatório de acessibilidade. principalmente os produzidos por validadores automáticos - como é o caso do AccessMonitor -, facilmente chegam às centenas de erros encontrados. A sua leitura facilmente se transforma numa tarefa assustadora.
+
+Há alguma forma de facilitar o processo de análise e correção das questões de acessibilidade usabilidade? Bom, tenho feito várias tentativas e serei um dos principais responsáveis por ter tentado pôr em prática a metodologia, não só nas análises periciais como também na forma como o AccessMonitor debita os seus resultados. Neste último tenho sempre orientado as equipas de desenvolvimento para um débito de erros agrupada por elementos HTML. Responder rapidamente a questões como: quando coloco imagens, que cuidados devo ter? quando coloco formulários, que cuidados devo ter? Quando coloco tabelas de dados, que cuidados devo ter? Ou seja, à medida que vou inserindo novos elementos HTML na minha página para dar significado ao meu documento, que cuidados devo ter com esse mesmo elemento? Por incrível que pareça, a generalidade dos validadores de práticas de acessibilidade Web existentes no mercado, não se arrumam desta forma. 
+
+Mas, a literacia digital em matéria de práticas de acessibilidade é tão fraquinha, que me vejo na necessidade de pegar na mão dos novos aderentes à causa e começar pelo princípio. Qual é o princípio? 3 passos para começar de forma transversal ao *website*. 
+ 
 A abordagem que se apresenta a seguir usa a metodologia dedutiva, partindo do geral para o particular em termos de marcação dos conteúdos numa página digital.
 
 ## 1. As 3 Landmarks principais + 1
