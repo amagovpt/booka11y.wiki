@@ -1,6 +1,6 @@
 A abordagem que se apresenta a seguir usa a metodologia dedutiva, partindo do geral para o particular em termos de marcação dos conteúdos numa página digital.
 
-## 1. Landmarks
+## 1. As 3 Landmarks principais + 1
 
 Verificar se existe uma estrutura de landmarks nas várias páginas do site:
 
@@ -22,7 +22,7 @@ Atribuir um nome a cada um dos landmarks, de preferência não genérico. Deve-s
 - H3 que marca cada subsecção existente na página
 - Não deverá existir uma subsecção que não tenha a correspondente secção
 
-## 3. Identificação dos menus existentes na página
+## 3. Identificação dos menus existentes na página - a landmark <nav>
 
 - todos os menus devem ser marcados como <nav>
 - todos os meus devem ter um nome (p.e <nav ... aria-label="categorias principais do Gov.pt">)
