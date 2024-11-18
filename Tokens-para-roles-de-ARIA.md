@@ -4,12 +4,12 @@ Por exemplo, o elemento <code><nav></code> corresponde ao landmark "navigation",
 
 Usando o atributo <code>aria-roledescription</code>. Por exemplo, <code><div role="region" aria-roledescription="painel de acordeão"</div></code>.
 
-## <code><nav></code>
+## nav
 
 - menu = <code><nav aria-roledescription="menu"></code>
 - breadcrum = <code><nav aria-roledescription="caminho para chegar à página"></code>
 
-## <code><div></code>
+## div
 
 - painel de acordeão = <code><div role="region" aria-roledescription="painel de acordeão"></code>
 
