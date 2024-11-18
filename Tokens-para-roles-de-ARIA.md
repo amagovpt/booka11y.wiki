@@ -6,8 +6,8 @@ Usando o atributo <code>aria-roledescription</code>. Por exemplo, <code><div rol
 
 ## nav
 
-- menu = <code><nav aria-roledescription="menu"></code>
-- breadcrum = <code><nav aria-roledescription="caminho para chegar à página"></code>
+- menu = `<nav aria-roledescription="menu">`
+- breadcrumb = <code><nav aria-roledescription="caminho para chegar à página"></code>
 
 ## div
 
