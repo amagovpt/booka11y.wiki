@@ -7,9 +7,9 @@ Usando o atributo <code>aria-roledescription</code>. Por exemplo, <code><div rol
 ## nav
 
 - menu = `<nav aria-roledescription="menu">`
-- breadcrumb = <code><nav aria-roledescription="caminho para chegar à página"></code>
+- breadcrumb = `<nav aria-roledescription="caminho para chegar à página">`
 
 ## div
 
-- painel de acordeão = <code><div role="region" aria-roledescription="painel de acordeão"></code>
+- painel de acordeão = `<div role="region" aria-roledescription="painel de acordeão">`
 
