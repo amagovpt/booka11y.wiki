@@ -8,9 +8,54 @@ O HTML dispõe de um atributo que disponibiliza teclas de atalho para serem exec
 
 Ao usarmos o atributo `accesskey´, a tecla de atalho é automaticamente reconhecida pelo browser. Mas, cada browser tem a sua própria forma de executar uma tecla de atalho. Para além disso, o mesmo browser tem formas diferentes de executar teclas de atalho em diferentes sistemas operativos.
 
- 
+<table>
+<caption>How to execute an accesskey in a Browser?</caption>
+  <tbody>
+    <tr>
+      <th></th>
+      <th>Windows</th>
+      <th>Linux</th>
+      <th>Mac</th>
+    </tr>
+    <tr>
+      <th>Firefox</th>
+      <td colspan="2"><kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd><em>key</em></kbd></td>
+      <td>
+        <kbd>Control</kbd> + <kbd>Option</kbd> +
+        <kbd><em>key</em></kbd> or <kbd>Control</kbd> + <kbd>Alt</kbd> +
+        <kbd><em>key</em></kbd>
+      </td>
+    </tr>
+    <tr>
+      <th>MS Edge</th>
+      <td rowspan="2"><kbd>Alt</kbd> + <kbd><em>key</em></kbd></td>
+      <td rowspan="2">
+        <kbd>Control</kbd> + <kbd>Option</kbd> + <kbd><em>key</em></kbd><br>or <kbd>Control</kbd> + <kbd>Option</kbd> + <kbd>Shift</kbd> +
+        <kbd><em>key</em></kbd>
+      </td>
+      <td rowspan="2"><kbd>Control</kbd> + <kbd>Option</kbd> + <kbd><em>key</em></kbd></td>
+    </tr>
+    <tr>
+      <th>Google Chrome</th>
+    </tr>
+    <tr>
+      <th>Safari</th>
+      <td colspan="2">n/a</td>
+      <td><kbd>Control</kbd> + <kbd>Option</kbd> + <kbd><em>key</em></kbd></td>
+    </tr>
+    <tr>
+      <th>Opera</th>
+      <td colspan="2"><kbd>Alt</kbd> + <kbd><em>key</em></kbd></td>
+      <td><kbd>Control</kbd> + <kbd>Alt</kbd> + <kbd><em>key</em></kbd></td>
+    </tr>
+  </tbody>
+</table>
 
-Teclas de atalho disponíveis no Youtube:
+Geralmente a diversidade com que os diferentes Browsers executam uma tecla de atalho, leva os developers a tentarem simplificar a execução do atalho para uma função a, rigorosamente, uma tecla.
+
+É o que leva o Youtube a criar as suas próprias teclas de atalho desalinhadas com a linguagem HTML.
+
+Assim, as teclas de atalho disponíveis no Youtube são:
 
 - Reproduzir (k)
 - Seguinte (SHIFT+n)
@@ -20,5 +65,12 @@ Teclas de atalho disponíveis no Youtube:
 - Modo de cinema (t)
 - Ecrã inteiro (f)
 
-As teclas de atalho do Youtube não fazem uso do atributo `accesskey` do HTML, logo elas não são controladas diretamente pelo Browser.
+Ao desalinhar a tecla de atalho com o HTML, faz com que o programador tenha de se preocupar com a atribuição:
+
+- da semântica do elemento (i.e. dizer às tecnologias de apoio de que o elemento tem uma tecla de atalho e de qual é a tecla de atalho;
+- colocar o Browser à escuta do pressionar dessa tecla;
+- definir a ação que deve ser executada assim que a tecla seja pressionada;
+- definir exceções à execução da ação. Por exemplo, quando a tecla é invodada de dentro de um campo de edição, a escuta deve ser ignorada.
+
+  
 
