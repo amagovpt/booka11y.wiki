@@ -72,5 +72,19 @@ Ao desalinhar a tecla de atalho com o HTML, faz com que o programador tenha de s
 - definir a ação que deve ser executada assim que a tecla seja pressionada;
 - definir exceções à execução da ação. Por exemplo, quando a tecla é invodada de dentro de um campo de edição, a escuta deve ser ignorada.
 
-  
+Exemplo do Botão Reproduzir (k)
+
+```html
+<button 
+  class="ytp-play-button ytp-button"
+  aria-keyshortcuts="k"
+  data-title-no-tooltip="Reproduzir"
+  aria-label="Reproduzir atalho de teclado k"
+  title="Reproduzir (k)">
+    <svg height="100%" version="1.1" viewBox="0 0 36 36" width="100%">
+      <use class="ytp-svg-shadow" xlink:href="#ytp-id-140"></use>
+      <path class="ytp-svg-fill" d="M 12,26 18.5,22 18.5,14 12,10 z M 18.5,22 25,18 25,18 18.5,14 z" id="ytp-id-140"></path>
+    </svg>
+</button>
+```  
 
