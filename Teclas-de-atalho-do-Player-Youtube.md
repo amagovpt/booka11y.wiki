@@ -88,3 +88,9 @@ Exemplo do Botão Reproduzir (k)
 </button>
 ```  
 
+O nome acessível do botão vai buscá-lo ao aria-label:
+![imagem](https://github.com/user-attachments/assets/5d21bdf9-1e42-4cd2-93e6-339cbef08a0b)
+
+Para dar conhecimento à tecnologia de apoio de qual é a tecla de atalho que executa o botão:
+![imagem](https://github.com/user-attachments/assets/a023f8fb-9864-4439-afaa-2daf0c605b8d)
+
