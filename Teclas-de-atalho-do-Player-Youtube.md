@@ -1,8 +1,8 @@
----
+<html>
 <style>
   table, td, th {border:1px solid black}
 </style>
----
+</html>
 
 O HTML dispõe de um atributo que disponibiliza teclas de atalho para serem executadas pelo browser. É o atributo `accesskey`:
 
