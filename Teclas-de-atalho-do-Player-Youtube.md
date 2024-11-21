@@ -13,9 +13,9 @@ Ao usarmos o atributo `accesskey´, a tecla de atalho é automaticamente reconhe
   <tbody>
     <tr>
       <th border="1"></th>
-      <th>Windows</th>
-      <th>Linux</th>
-      <th>Mac</th>
+      <th border="1">Windows</th>
+      <th border="1">Linux</th>
+      <th border="1">Mac</th>
     </tr>
     <tr>
       <th>Firefox</th>
