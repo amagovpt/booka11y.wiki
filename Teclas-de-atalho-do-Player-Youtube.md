@@ -11,7 +11,7 @@ Ao usarmos o atributo `accesskey´, a tecla de atalho é automaticamente reconhe
 <table border="1">
 <caption>How to execute an accesskey in a Browser?</caption>
   <tbody>
-    <tr>
+    <tr border="1">
       <th></th>
       <th>Windows</th>
       <th>Linux</th>
