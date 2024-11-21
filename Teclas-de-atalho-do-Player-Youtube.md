@@ -1,9 +1,3 @@
-<html>
-<style>
-  table, td, th {border:1px solid black}
-</style>
-</html>
-
 O HTML dispõe de um atributo que disponibiliza teclas de atalho para serem executadas pelo browser. É o atributo `accesskey`:
 
 ```html
@@ -18,7 +12,7 @@ Ao usarmos o atributo `accesskey´, a tecla de atalho é automaticamente reconhe
 <caption>How to execute an accesskey in a Browser?</caption>
   <tbody>
     <tr>
-      <th></th>
+      <th border="1"></th>
       <th>Windows</th>
       <th>Linux</th>
       <th>Mac</th>
