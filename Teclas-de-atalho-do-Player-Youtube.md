@@ -8,14 +8,18 @@ O HTML dispõe de um atributo que disponibiliza teclas de atalho para serem exec
 
 Ao usarmos o atributo `accesskey´, a tecla de atalho é automaticamente reconhecida pelo browser. Mas, cada browser tem a sua própria forma de executar uma tecla de atalho. Para além disso, o mesmo browser tem formas diferentes de executar teclas de atalho em diferentes sistemas operativos.
 
-<table border="1">
+|ABC|DEF|
+|---|---|
+|a|b|
+
+<table>
 <caption>How to execute an accesskey in a Browser?</caption>
   <tbody>
     <tr>
-      <th border="1"></th>
-      <th border="1">Windows</th>
-      <th border="1">Linux</th>
-      <th border="1">Mac</th>
+      <th></th>
+      <th>Windows</th>
+      <th>Linux</th>
+      <th>Mac</th>
     </tr>
     <tr>
       <th>Firefox</th>
