@@ -1,3 +1,7 @@
+Não faça da sua interface uma caixinha de surpresas! Ajude o utilizador a preparar-se para o tipo de ação que vai despoletar.
+
+Os botões podem revelar e antecipar o tipo de ação que vai acontecer se os utilizadores os pressionarem. Isso ajuda o utilizador a preparar-se para a ação. 
+
 Dividir as ações dos botões pela sua tipologia é o objetivo deste apontamento. Não me conseguem vender que, por exemplo num Player, ou leitor multimédia, o botão para ativar a reprodução de um vídeo ou parar a reprodução de um vídeo é, em tudo, igual ao botão de voltar atrás 10 segundos. Não me parece ser difícil perceber que o primeiro botão tem 2 ações enquanto que o segundo tem apenas uma ação. 
 
 Claro, podemos simplificar, e dizer que o botão "ativar reprodução" ativa o vídeo e configura o Player para um outro estado - algo como estado de reprodução - e que no lugar do botão "ativar reprodução" está agora o botão "parar reprodução". Então não é um botão com 2 ações, mas dois botões com uma ação. É verdade, mas isto das metáforas da vida real ajudarem a construir objetos de interação digitais levam-nos a pensar que no mundo real podemos ter dois botões ou um botão com dois estados/modos.
