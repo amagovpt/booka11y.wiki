@@ -1,6 +1,6 @@
 Dividir as ações dos botões pela sua tipologia é o objetivo deste apontamento. Não me conseguem vender que, por exemplo num Player, ou leitor multimédia, o botão para ativar a reprodução de um vídeo ou parar a reprodução de um vídeo é, em tudo, igual ao botão de voltar atrás 10 segundos. Não me parece ser difícil perceber que o primeiro botão tem 2 ações enquanto que o segundo tem apenas uma ação. 
 
-Claro, podemos simplificar, e dizer que o botão "ativar reprodução" ativa o vídeo e prepara o Player num outro estado - algo como estado de reprodução - e que no lugar do botão "ativar reprodução" está agora o botão "parar reprodução". Então não é um botão com 2 ações, mas dois botões com uma ação. É verdade, mas isto das metáforas da vida real ajudarem a construir objetos de interação digitais levam-nos a pensar que no mundo real podemos ter dois botões ou um botão com dois estados/modos.
+Claro, podemos simplificar, e dizer que o botão "ativar reprodução" ativa o vídeo e configura o Player para um outro estado - algo como estado de reprodução - e que no lugar do botão "ativar reprodução" está agora o botão "parar reprodução". Então não é um botão com 2 ações, mas dois botões com uma ação. É verdade, mas isto das metáforas da vida real ajudarem a construir objetos de interação digitais levam-nos a pensar que no mundo real podemos ter dois botões ou um botão com dois estados/modos.
 
 <img width="70" alt="Botão reproduzir, não pressionado" src="https://github.com/user-attachments/assets/254e1eaa-5c29-45cb-9aa8-208e32098d0d">
 
