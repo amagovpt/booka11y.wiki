@@ -22,10 +22,6 @@
 
 Compreendendo o CS 3.3.1: [Identificação do Erro (Nível A)](https://www.w3.org/WAI/WCAG21/Understanding/error-identification.html)
 
-**Definição do CS 3.3.3**: Se um **erro de inserção** é **automaticamente detetado** e são conhecidas as sugestões para a sua correção então as sugestões são disponibilizadas ao utilizador, unless it would jeopardize the security or purpose of the content.
+**Definição do CS 3.3.3**: Se um **erro de inserção** é **automaticamente detetado** e são conhecidas as sugestões para a sua correção então as sugestões são disponibilizadas ao utilizador, a menos que isso ponha em risco a segurança ou a finalidade do conteúdo.
 
-Understanding SC 3.3.3:
-Error Suggestion (Level AA)
-https://www.w3.org/WAI/WCAG21/Understanding/error-suggestion
-
-
+Compreendendo o CS 3.3.3: [Sugestão para Resolução do Erro (Level AA)](https://www.w3.org/WAI/WCAG21/Understanding/error-suggestion)
