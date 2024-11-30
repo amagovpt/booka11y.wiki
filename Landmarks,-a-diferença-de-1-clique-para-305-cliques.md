@@ -1,4 +1,4 @@
-Sempre ouvi dizer que os datasets, alimento da IA, estão (ou estavam) enviesados relativamente às questões relacionadas com pessoas com deficiência. As minhas "conversas" com o chatGPT não mostram nada disso, antes pelo contrário . Garanto-vos que  não conseguiria manter esta conversa com 90% dos informáticos que conheço.
+Sempre ouvi dizer que os _datasets_, alimento da <abbr title="Inteligência Artificial">IA</abbr>, estão (ou estavam) enviesados relativamente às questões relacionadas com pessoas com deficiência. As minhas "conversas" com o chatGPT não mostram nada disso, antes pelo contrário . Garanto-vos que  não conseguiria manter esta conversa com 90% dos informáticos que conheço.
 
 **Pergunta:**
 
