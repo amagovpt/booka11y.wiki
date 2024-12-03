@@ -1,6 +1,6 @@
 ## Leitor de Voz incorporado lê artigo "Dom Fuas e Rainha Sta. Isabel dão bolinho!"
 
-<img width="889" alt="imagem" src="https://github.com/user-attachments/assets/57928ae9-de7d-4ec9-bd6d-fa006d2744f7">
+<img width="1056" alt="imagem" src="https://github.com/user-attachments/assets/9fdcb38d-633f-43a6-862d-a084016cd4ae">
 
 Fonte: (2024/12/03). https://www.municipio-portodemos.pt/pages/1291?news_id=2427 . 
 
