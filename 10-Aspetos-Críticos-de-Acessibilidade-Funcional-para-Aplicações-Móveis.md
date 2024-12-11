@@ -16,6 +16,7 @@ O próprio DL n.º 83/2018, responde a esta questão. Diz o art.º 8, n.º 3:
 
 Para criar, ou gerar, a Declaração de Acessibilidade para as Apps pode utilizar o [Gerador da Declaração de Acessibilidade](https://www.acessibilidade.gov.pt/gerador/#create). O Gerador da Declaração está preparado para gerar não apenas Declarações para sítios Web mas também para aplicações móveis. A sua publicação como é indicado é indicado no ponto anterior é para ser feita num sítio Web. Não integre o texto da Declaração na sua aplicação!
 
+<hr>
 Referências:
 
 <sup>1</sup> [10 Aspetos Críticos de Acessibilidade Funcional para Aplicações Móveis](https://amagovpt.github.io/kit-selo/checklists/mobile/10aspetos/)
