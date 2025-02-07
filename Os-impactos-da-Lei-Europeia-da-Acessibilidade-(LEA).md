@@ -4,7 +4,7 @@
 - Afeta qualquer organização que venda produtos ou serviços digitais dentro ou para a UE.  
 - Todos os serviços de suporte, incluindo assistência ao cliente, materiais de formação e procedimentos de reclamação, precisam de ser acessíveis.  
 - As informações sobre o serviço devem estar facilmente disponíveis, incluindo como funciona e as suas funcionalidades de acessibilidade.  
-- A norma **WCAG 2.1 AA** foi adotada pela maioria dos Estados-Membros para a web, mas tome nota que o padrão de conformidade esperado para a LEA é a **EN 301 549**. Muitos Estados-Membros têm requisitos adicionais além da conformidade com a WCAG - não o caso de Portugal.  
+- A norma **WCAG 2.1 AA** foi adotada pela maioria dos Estados-Membros para a web, mas tome nota que o padrão de conformidade esperado para a LEA é a **EN 301 549**. Muitos Estados-Membros têm requisitos adicionais além da conformidade com a WCAG - não é o caso de Portugal.  
 - O seu **programa de acessibilidade** precisa de ser sustentável no futuro.  
 
 ## A quem se dirige a LEA?  
