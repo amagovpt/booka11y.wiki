@@ -14,9 +14,11 @@ Como podemos especificar com maior rigor um landmark de acordo com a sua funçã
 
 - menu = `<nav aria-roledescription="menu">`
 - breadcrumb = `<nav aria-roledescription="caminho para chegar à página">`
-- selector = `<nav aria-roledescription="seletor de páginas">`
+- selector de páginas = `<nav aria-roledescription="seletor de páginas">`
+- selector de carrossel = `<nav aria-roledescription="seletor de carrossel">
 
 ## div
 
 - painel de acordeão = `<div role="region" aria-roledescription="painel de acordeão">`
+- diapositivo de carrossel = `<div role="region" aria-roledescription="diapositivo de carrossel">`
 
