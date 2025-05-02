@@ -112,7 +112,7 @@ conteúdo:
 - [4.2.6 - *WVC* - Utilização na ausência de capacidade vocal](#426-utilização-na-ausência-de-capacidade-vocal)
 - [4.2.7 - *LMS* - Utilização com capacidade de manipulação e/ou força limitada](#427-utilização-com-capacidade-de-manipulação-eou-força-limitada)
 - [4.2.8 - *LR* - Utilização com amplitude de movimentos limitada](#428-utilização-com-amplitude-de-movimentos-limitada)
-- [4.2.9 - *PST* - Minimizar o desencadeamento de reações fotossensíveis](#429-minimizar-o-desencadeamento-de-reacções-fotossensíveis)
+- [4.2.9 - *PST* - Minimizar o desencadeamento de reações fotossensíveis](#429-minimizar-o-desencadeamento-de-reações-fotossensíveis)
 - [4.2.10 - *LC* - Utilização com capacidades cognitivas limitadas](#4210-utilização-com-capacidades-cognitivas-limitadas)
 - [4.2.11 - *P* - Privacidade](#4211-privacidade)
 
