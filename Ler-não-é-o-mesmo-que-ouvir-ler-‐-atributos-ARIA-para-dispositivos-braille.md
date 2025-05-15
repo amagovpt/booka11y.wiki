@@ -1,6 +1,6 @@
 Haverá algum axioma que conduz os 4 princípios de acessibilidade: Percetível, Operável, Compreensível e Robusto?
 
-Eu arriscaria que sim. 1 conteúdo que se Transforma Harmoniosamente para ir ao encontro da diversidade humana.
+Eu arriscaria que sim. 1 conteúdo que se Transforma Harmoniosamente para ir ao encontro da diversidade Humana.
 
 Aqui fica um atributo ARIA só para utilizadores de linhas braille - "Porque ler não é o mesmo que ouvir ler".
 
