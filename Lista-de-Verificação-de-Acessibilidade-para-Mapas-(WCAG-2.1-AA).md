@@ -67,7 +67,7 @@
 - [ ] **Informação estruturada acessível por leitores de ecrã**  
   🔗 [WCAG 1.3.1 - Informação e relações](https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html)
 
-- [ ] **Testado com tecnologias de assistência**  
+- [ ] **Testado com tecnologias de apoio**  
   🔗 [WCAG 4.1 - Robusto](https://www.w3.org/WAI/WCAG21/Understanding/robust.html)
 
 ## 📌 Recomendações adicionais
