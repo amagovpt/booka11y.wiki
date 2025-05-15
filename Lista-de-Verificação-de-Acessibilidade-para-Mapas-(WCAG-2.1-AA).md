@@ -57,7 +57,7 @@
 
 ## 🧱 Robusto
 
-- [ ] **Compatibilidade com tecnologias de apoio (leitores de ecrã, etc.)**  
+- [ ] **Compatibilidade com tecnologias de apoio (leitores de ecrã, software de varrimento, etc.)**  
   🔗 [WCAG 4.1.2 - Nome, função, valor](https://www.w3.org/WAI/WCAG21/Understanding/name-role-value.html)
 
 - [ ] **Utilização de APIs acessíveis ou camadas alternativas**  
