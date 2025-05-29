@@ -65,11 +65,3 @@ Se **acessibilidade é uma exigência crítica e inegociável**, **opte por dese
 Frameworks híbridos podem ser viáveis com **muito cuidado e testes constantes**.  
 **WebViews devem ser evitadas** para projetos com foco em conformidade WCAG 2.1.
 
----
-
-Se quiser, posso te ajudar com:
-- Checklist de acessibilidade móvel
-- Boas práticas específicas para React Native, Flutter, Swift ou Kotlin
-- Ferramentas de teste de acessibilidade
-
-É só pedir!
