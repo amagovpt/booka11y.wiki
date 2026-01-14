@@ -29,7 +29,9 @@ Este documento sintetiza essas evidências, com foco em **avaliações reais de 
 Exemplo: Greater Norwich Growth Board  
 https://www.greaternorwichgrowth.org.uk/article/63689/Accessibility-Statement
 
-Identificam explicitamente não conformidades associadas a conteúdos Power BI embebidos.
+Identificam explicitamente não conformidades associadas a conteúdos Power BI embebidos. Dizem:
+
+> "Some pages include or link to Power BI dashboards and reports, which have several issues that might make them difficult for some people to use."
 
 ---
 
