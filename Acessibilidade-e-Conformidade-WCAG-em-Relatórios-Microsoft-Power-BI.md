@@ -1,5 +1,3 @@
-O presente texto sintetiza evidências de Organizações Públicas Utilizadoras do Power BI. Curiosamente localizaram-se Declarações de Acessibilidade de sítios Web de organismos públicos que referem o Power BI como justificação da não conformidade total. Nas Declarações o Power BI é o causador das entidades públicas se declararem como estando parcialmente conformes - todos os conteúdos apresentados com Power BI não se encontram conformes as WCAG.
-
 ## Enquadramento
 
 Apesar de o Microsoft Power BI disponibilizar funcionalidades orientadas para acessibilidade, várias **organizações que o adotaram em contextos regulados por WCAG** (nomeadamente setor público europeu) publicaram **relatórios, declarações de acessibilidade e análises técnicas independentes** que evidenciam **limitações estruturais na obtenção de conformidade total WCAG 2.1 / 2.2 nível AA**.
