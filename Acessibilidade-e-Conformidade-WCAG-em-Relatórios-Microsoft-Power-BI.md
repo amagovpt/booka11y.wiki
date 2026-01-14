@@ -31,7 +31,10 @@ https://www.greaternorwichgrowth.org.uk/article/63689/Accessibility-Statement
 
 Identificam explicitamente não conformidades associadas a conteúdos Power BI embebidos. Dizem:
 
-> "Some pages include or link to Power BI dashboards and reports, which have several issues that might make them difficult for some people to use."
+> "Some pages include or link to Power BI dashboards and reports, which have several issues that might make them difficult for some people to use.
+> (...)
+> Some Power BI reports may have additional accessibility issues. To help mitigate this, we provide further details on accessibility issues and how to request an accessible version alongside each report."
+
 
 ---
 
