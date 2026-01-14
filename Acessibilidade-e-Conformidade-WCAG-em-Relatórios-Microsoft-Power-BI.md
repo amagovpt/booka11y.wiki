@@ -93,8 +93,6 @@ O documento identifica explicitamente que várias não conformidades **não pode
 
 Esta organização declara explicitamente **não conformidade parcial** do seu website devido a conteúdos embebidos em Power BI, identificando problemas como:
 
-> 
-
 - Navegação por teclado incompleta  
 - Conteúdo dependente de hover  
 - Problemas de zoom e reflow  
@@ -105,10 +103,10 @@ Diz a Declaração:
 > We include or link to Power BI dashboards and reports from some web pages. They have the following accessibility issues:
 
 > - Some charts and other data visualisations show information when you hover over them using a mouse. You can't access this information using a keyboard, which means people who can't use a mouse may miss out on information. You also can't hover your mouse over the information without it disappearing. This means people who need to zoom in and/or use large pointers may not be able to see all the information. This fails WCAG 2.1.1 Keyboard and WCAG 1.4.13 Content on Hover or Focus
-- Some charts and other data visualisations use colour coding to communicate information. This information is not explained in another accessible way, which means people who cannot see the colour difference may miss out on the information. This fails WCAG 1.4.1 Use of Color
-- Some text headings are not coded correctly. This means that the way text is organised may be difficult to understand for screen reader users. This fails WCAG 1.3.1 Info and Relationships
-- When using a screen display resolution of 1280 x 1024 and zoomed in up to 400%, you must scroll both horizontally and vertically to see all content. This fails WCAG 1.4.10 Reflow
-- Some Power BI reports may have additional accessibility issues. To help mitigate this, we provide further details on accessibility issues and how to request an accessible version alongside each report.
+> - Some charts and other data visualisations use colour coding to communicate information. This information is not explained in another accessible way, which means people who cannot see the colour difference may miss out on the information. This fails WCAG 1.4.1 Use of Color
+> - Some text headings are not coded correctly. This means that the way text is organised may be difficult to understand for screen reader users. This fails WCAG 1.3.1 Info and Relationships
+> - When using a screen display resolution of 1280 x 1024 and zoomed in up to 400%, you must scroll both horizontally and vertically to see all content. This fails WCAG 1.4.10 Reflow
+> - Some Power BI reports may have additional accessibility issues. To help mitigate this, we provide further details on accessibility issues and how to request an accessible version alongside each report.
 
 Estas declarações constituem **evidência formal**, no contexto legal europeu, de que o Power BI é reconhecido como fonte de não conformidade WCAG quando utilizado como conteúdo embebido essencial.
 
