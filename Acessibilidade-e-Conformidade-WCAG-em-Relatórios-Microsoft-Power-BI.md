@@ -59,7 +59,7 @@ O documento identifica explicitamente que várias não conformidades **não pode
   - Não são persistentes  
   - Não são acessíveis por teclado  
   - Não são corretamente anunciados por leitores de ecrã
-  - Não são corretamente vistas por utilizadores que usam softwares de ampliação de ecrã
+  - São parcial ou totalmente escondidos a quem faz uso de softwares de ampliação de ecrã
 
 **Impacto:** utilizadores de leitores de ecrã, utilizadores com baixa visão e de teclado.
 
