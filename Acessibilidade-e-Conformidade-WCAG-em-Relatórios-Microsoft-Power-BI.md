@@ -1,4 +1,4 @@
-O presente texto sintetiza evidências de Organizações Públicas Utilizadoras do Power BI. Curiosamente foram localizadas Declarações de Acessibilidade de organismos públicos que referenciam o Power BI como justificativo para se declararem parcialmente conforme: cumprimos as WCAG exceotp nos conteúdos apresentados em Power BI.
+O presente texto sintetiza evidências de Organizações Públicas Utilizadoras do Power BI. Curiosamente localizaram-se Declarações de Acessibilidade de sítios Web de organismos públicos que referem o Power BI como justificação da não conformidade total. Nas Declarações o Power BI é o causador das entidades públicas se declararem como estando parcialmente conformes - todos os conteúdos apresentados com Power BI não se encontram conformes as WCAG.
 
 ## Enquadramento
 
