@@ -58,9 +58,9 @@ Ao nível da gestão, deve ser designada a unidade organizacional responsável p
 ### 3.1 Normas de conformidade
 
 O setor das TIC orienta-se, nomeadamente, pelos seguintes referenciais:
-- EN 301 549:2021
-- WCAG 2.x – nível AA
-- Diretrizes nacionais aplicáveis ao setor audiovisual
+- [EN 301 549:2021](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/03.02.01_60/en_301549v030201p.pdf)
+- [WCAG 2.x – nível AA](https://www.w3.org/TR/WCAG21/)
+- [Diretrizes nacionais - Letónia - aplicáveis ao setor audiovisual](https://www.neplp.lv/lv/media/9324/download?attachment)
 
 ### 3.2 Critério para definição de responsabilidade
 
