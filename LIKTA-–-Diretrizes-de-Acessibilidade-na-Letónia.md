@@ -1,6 +1,6 @@
 **Versão 2.0 – Maio de 2025**
 
-nota: o presente documento é uma tradução para pt-PT do documento original [LKTA. (05/2025). Diretrizes de acessibilidade para a EAA na Letónia](https://likta.lv/wp-content/uploads/2025/05/LIKTA-pieklustamibas-vadlinijas_projekts-05.2025.pdf?utm_source=chatgpt.com)
+nota: o presente documento é uma tradução para pt-PT do documento original [LKTA. (05/2025). Diretrizes de acessibilidade para a EAA na Letónia. PDF. 212KB](https://likta.lv/wp-content/uploads/2025/05/LIKTA-pieklustamibas-vadlinijas_projekts-05.2025.pdf?utm_source=chatgpt.com)
 
 ## 1. Fundamentação da elaboração
 
