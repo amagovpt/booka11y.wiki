@@ -1,5 +1,3 @@
-# Interpretação dos dados de experiência real dos utilizadores (PageSpeed Insights)
-
 Esta página explica como interpretar as métricas de **experiência real dos utilizadores** (*Field Data*) apresentadas pela ferramenta [PageSpeed Insights](https://pagespeed.web.dev/), com base em dados do **Chrome User Experience Report (CrUX)**.
 
 Os dados refletem a experiência de utilizadores reais nos últimos ~28 dias e são apresentados, regra geral, com base no **percentil 75**.
