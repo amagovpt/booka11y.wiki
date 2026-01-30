@@ -1,5 +1,5 @@
 
-Esta página descreve as principais métricas disponibilizadas pelo **Moz Link Explorer** e como devem ser interpretadas, em particular no contexto de **Findability**, SEO comparativo e estudos de benchmark (ex.: eGov Benchmark).
+Esta página descreve as principais métricas disponibilizadas pelo **[Moz Link Explorer](https://moz.com/link-explorer)** e como devem ser interpretadas, em particular no contexto de **Findability**, SEO comparativo e estudos de benchmark (ex.: eGov Benchmark).
 
 ---
 
