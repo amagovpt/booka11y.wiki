@@ -1,6 +1,6 @@
 Toda a informação existente na presente wiki é para uso **exclusivo da Equipa de Acessibilidade Digital** da <abbr title="Agência para a Reforma Tecnológica do Estado">ARTE</abbr>. 
 
-Tratam-se apenas, de apontamentos e racunhos da equipa.
+Tratam-se apenas, de apontamentos e rascunhos da equipa.
 
 Nada nesta wiki é vinculativo da ARTE ou da Equipa de Acessibilidade da ARTE.
 
