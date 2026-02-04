@@ -1,23 +1,43 @@
-Este exemplo demonstra como implementar um padrão de navegação por abas
-(*tablist*) em Flutter com:
+Este padrão demonstra como implementar uma navegação por abas
+(*tablist*) em Flutter com comportamento semântico robusto, compatível
+com leitores de ecrã, navegação por teclado e boas práticas de
+acessibilidade.
 
--   Semântica correta para leitores de ecrã\
--   Gestão explícita de foco\
--   Navegação por teclado (← → Enter Espaço)\
--   Separação clara entre abas e painel de conteúdo
-
-O comportamento é funcionalmente equivalente ao padrão ARIA
-`tablist/tab/tabpanel` da web.
+É o equivalente funcional ao padrão **ARIA Tabs** usado na web
+(`tablist`, `tab`, `tabpanel`), mas usando a árvore semântica do
+Flutter.
 
 ------------------------------------------------------------------------
 
 ## Objetivos de acessibilidade
 
--   Cada aba é exposta como elemento semântico do tipo `tab`
--   O estado ativo é anunciado (`selected`)
--   O conteúdo é exposto como `tabPanel`
--   O foco acompanha a aba ativa
--   A navegação é previsível para tecnologias de apoio
+Este exemplo garante:
+
+-   Exposição semântica correta de cada aba como `tab`
+-   Indicação de estado ativo (`selected`)
+-   Associação clara entre abas e painel de conteúdo (`tabPanel`)
+-   Gestão explícita de foco
+-   Navegação por teclado previsível
+-   Compatibilidade com TalkBack e VoiceOver
+
+------------------------------------------------------------------------
+
+## Comportamento esperado
+
+### Leitores de ecrã anunciam:
+
+> "Perfil, aba, selecionada"
+
+> "Conteúdo da aba Perfil"
+
+### Teclado:
+
+  Tecla    Ação
+  -------- --------------
+  ←        Aba anterior
+  →        Próxima aba
+  Enter    Ativar aba
+  Espaço   Ativar aba
 
 ------------------------------------------------------------------------
 
@@ -174,7 +194,7 @@ class _AccessibleTabsState extends State<AccessibleTabs> {
 
 ------------------------------------------------------------------------
 
-## Mapeamento conceptual
+## Mapeamento conceptual ARIA ↔ Flutter
 
   Web (ARIA)         Flutter
   ------------------ ---------------------------
@@ -186,19 +206,23 @@ class _AccessibleTabsState extends State<AccessibleTabs> {
 
 ------------------------------------------------------------------------
 
-## Armadilhas comuns evitadas
+## Armadilhas comuns
 
--   Uso exclusivo de GestureDetector sem semântica
--   Falta de foco explícito
--   Ausência de estado selecionado
+-   Construir tabs só com GestureDetector
+-   Não expor estado selecionado
+-   Ignorar foco
 -   Ordem de navegação inconsistente
--   Ícones sem rótulo acessível
+-   Ícones sem label acessível
 
 ------------------------------------------------------------------------
 
 ## Referências
 
--   Flutter Accessibility Overview --- docs.flutter.dev\
--   SemanticsRole API --- api.flutter.dev\
--   TPGi: Mobile Tabs Accessibility in Flutter\
--   WAI-ARIA Authoring Practices --- Tabs Pattern
+-   Flutter Accessibility Overview:
+    https://docs.flutter.dev/ui/accessibility\
+-   SemanticsRole API:
+    https://api.flutter.dev/flutter/dart-ui/SemanticsRole.html\
+-   TPGi -- Mobile Tabs Accessibility in Flutter:
+    https://www.tpgi.com/mobile-tabs-part-3-flutter/\
+-   WAI-ARIA Tabs Pattern:
+    https://www.w3.org/WAI/ARIA/apg/patterns/tabs/
