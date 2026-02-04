@@ -28,7 +28,7 @@ Este exemplo garante:
 
 > "Perfil, aba, selecionada"
 
-> "Conteúdo da aba Perfil"
+> "Perfil, Conteúdo da aba"
 
 ### Teclado:
 
@@ -223,6 +223,6 @@ class _AccessibleTabsState extends State<AccessibleTabs> {
 -   SemanticsRole API:
     https://api.flutter.dev/flutter/dart-ui/SemanticsRole.html\
 -   TPGi -- Mobile Tabs Accessibility in Flutter:
-    https://www.tpgi.com/mobile-tabs-part-3-flutter/\
+    https://www.tpgi.com/mobile-tabs-part-3-flutter/
 -   WAI-ARIA Tabs Pattern:
     https://www.w3.org/WAI/ARIA/apg/patterns/tabs/
