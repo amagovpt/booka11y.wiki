@@ -1,7 +1,7 @@
 ## Auditoria de páginas Web com VoiceOver
 
-
-|----|---|
+| Teclas | Ação |
+|:-------|:-----|
 | VO+ seta esquerda/direita | Navega elemento a elemento |
 | VO+U | Visualizar listagem por tipo de elementos: links, títulos, botões, ... |
 | VO+COMANDO+H | Salta para próximo título |
