@@ -1,7 +1,7 @@
 # Um gráfico acessível. O que tem de ter?
 
 ## Nota preambular
-Depois de ter construído esta solução [Gráfico de Barras Acessível](files/graphic_accessible.html), lembrei-me de uma frase do Prof. Luís Magalhães, então presidente da UMIC - Agência para a Sociedade do Conhecimento, I:P. depois de, sem destruir a estrutura de design do Portal "Diploma de Competências Básicas", implementei práticas de acessibilidade.
+Depois de ter construído esta solução [Gráfico de Barras Acessível](https://amagovpt.github.io/booka11y/files/graphic_accessible.html), lembrei-me de uma frase do Prof. Luís Magalhães, então presidente da UMIC - Agência para a Sociedade do Conhecimento, I:P. depois de, sem destruir a estrutura de design do Portal "Diploma de Competências Básicas", implementei práticas de acessibilidade.
 
 Disse ele: 
 
