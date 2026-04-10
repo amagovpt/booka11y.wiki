@@ -7,7 +7,7 @@ Disse ele:
 
 > A reestruturação tem tantos pormenores e técnicas que a sua explicação dava um livro.
 
-Hoje, depois de agarrar na framework de construção de gráficos D3.JS e ter chegado a uma solução acessível - e nem sequer cheguei a tratar os contrastes - pedi ao ChatGPT que a analisásse e elaborasse uma nota técnica para quem a queira replicar nos seus gráficos. 
+Hoje, depois de agarrar na framework de construção de gráficos D3.JS e ter chegado a uma solução acessível - e nem sequer cheguei a tratar os contrastes - pedi ao ChatGPT que a analisasse e elaborasse uma nota técnica para quem a queira replicar nos seus gráficos. 
 
 Deixo abaixo a resposta integral. Adorei o último parágrafo e juro que nesta conversa nem sequer falei com ele sobre o tema "[AccessMonitor](https://accessmonitor.acessibilidade.gov.pt)" - mas ele conhece-me! :-) 
 
