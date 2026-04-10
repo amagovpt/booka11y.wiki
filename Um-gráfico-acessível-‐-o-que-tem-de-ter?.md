@@ -1,7 +1,7 @@
 # Um gráfico acessível. O que tem de ter?
 
 ## Nota preambular
-Depois de ter construído esta solução [Gráfico de Barras Acessível][files/graphic_accessible.html], lembrei-me de uma frase do Prof. Luís Magalhães, então presidente da UMIC - Agência para a Sociedade do Conhecimento, I:P. depois de, sem destruir a estrutura de design do Portal "Diploma de Competências Básicas", implementei práticas de acessibilidade.
+Depois de ter construído esta solução [Gráfico de Barras Acessível](files/graphic_accessible.html), lembrei-me de uma frase do Prof. Luís Magalhães, então presidente da UMIC - Agência para a Sociedade do Conhecimento, I:P. depois de, sem destruir a estrutura de design do Portal "Diploma de Competências Básicas", implementei práticas de acessibilidade.
 
 Disse ele: 
 
@@ -9,7 +9,7 @@ Disse ele:
 
 Hoje, depois de agarrar na framework de construção de gráficos D3.JS e ter chegado a uma solução acessível - e nem sequer cheguei a tratar os contrastes - pedi ao ChatGPT que a analisásse e elaborasse uma nota técnica para quem a queira replicar nos seus gráficos. 
 
-Deixo abaixo a resposta integral. Adorei o último parágrafo e juro que nesta conversa nem sequer falei com ele sobre aquele tema - mas ele conhece-me! :-) 
+Deixo abaixo a resposta integral. Adorei o último parágrafo e juro que nesta conversa nem sequer falei com ele sobre o tema "[AccessMonitor](https://accessmonitor.acessibilidade.gov.pt)" - mas ele conhece-me! :-) 
 
 ## Nota técnica para quem quiser replicar a solução   
 
