@@ -1,4 +1,4 @@
-Em regra, não. Uma estrutura ARIA do tipo&#x20;**`treeview`**&#x20;não é a escolha apropriada para implementar o menu de navegação principal de um sítio Web.**
+**Em regra, não. Uma estrutura ARIA do tipo&#x20;**`treeview`**&#x20;não é a escolha apropriada para implementar o menu de navegação principal de um sítio Web.**
 
 Embora visualmente possa parecer adequada — sobretudo quando existe uma hierarquia de categorias e subcategorias —, o padrão `treeview` foi concebido para um contexto de interação diferente daquele que caracteriza a navegação habitual de um sítio Web.
 
