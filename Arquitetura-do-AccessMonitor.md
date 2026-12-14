@@ -1,4 +1,4 @@
-![AccessMonitor - Infraestrutura](amp-img/access-monitor.infra.ppr.png)
+![AccessMonitor - Infraestrutura](https://github.com/amagovpt/booka11y/tree/main/amp-img/access-monitor.infra.ppr.png)
 
 
 
