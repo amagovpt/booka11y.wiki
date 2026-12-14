@@ -1,4 +1,5 @@
-![AccessMonitor - Infraestrutura](https://github.com/amagovpt/booka11y/tree/main/amp-img/access-monitor.infra.ppr.png)
+![AccessMonitor - Diagrama da Infraestrutura #encontra-se descritto, em texto, ao longo do artigo](https://amagovpt.github.io/booka11y/amp-img/access-monitor.infra.ppr.png)
+)
 
 
 
